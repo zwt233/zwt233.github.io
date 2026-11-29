@@ -24,8 +24,30 @@ author_profile: true
 
 <script defer src="/assets/js/publications-interactive.js?v=20260516-dcai"></script>
 
+2027
+====
+1.  *SQLGovernor: An LLM-Powered Framework for SQL Lifecycle Governance.* [[Paper](https://www.vldb.org/pvldb/vol20/p424-xie.pdf)] <br>
+    Jie Jiang, Siqi Shen, Haining Xie, Ziwei Wang, Defeng Xie, Chunyou Li, Yang Li, Yu Shen, Yinjun Wu, **Wentao Zhang**, Bin Cui, Peng Chen<br>
+    ***VLDB 2027, PVLDB 20(2), 424–437 (2026)***.
+
 2026
 ====
+1.  *G-OSR: A Comprehensive Benchmark for Graph Open-Set Recognition.* [[Preprint](https://arxiv.org/abs/2503.00476)] <br>
+    Yicong Dong, Rundong He<sup>#</sup>, Guangyao Chen, **Wentao Zhang**, Zhongyi Han, Jieming Shi, Yilong Yin<sup>#</sup><br>
+    ***IEEE TKDE, Regular Paper, accepted 2026***.
+
+1.  *Mitigating Error Propagation in LLM Mathematical Reasoning via Disambiguation and Back-Verification.* [[Paper](https://jcst.ict.ac.cn/article/doi/10.1007/s11390-026-6633-7)] <br>
+    Linzhuang Sun, Hao Liang, Sizhe Qiu, Bihui Yu, Jingxuan Wei, **Wentao Zhang<sup>#</sup>**, Bin Cui<br>
+    ***Journal of Computer Science and Technology 2026, Accepted Manuscript***.
+
+1.  *MAMF-Syn: Integrating Motif-Aware Heterogeneous Graph Learning and Mixer-Based Fusion Network for Synergistic Drug Combination Prediction.* <br>
+    Xidan Lan, Yunteng Geng, Minghao Xu, Bin Cui, **Wentao Zhang**<br>
+    ***IEEE BIBM 2026, DLB2H Workshop, accepted***.
+
+1.  *PIAP-Mamba: a physics-informed efficient Mamba model for robust reconstruction of intracellular action potentials.* [[Paper](https://www3.cs.stonybrook.edu/~bibm2026/documents/MainConference/sec6/papers/B1559.pdf)] <br>
+    Xidan Lan, Yunteng Geng, Minghao Xu, Bin Cui<sup>#</sup>, **Wentao Zhang<sup>#</sup>**<br>
+    ***IEEE BIBM 2026, Short Paper***.
+
 1.  *Towards Automated Kernel Generation in the Era of LLMs.* [[Paper](https://arxiv.org/abs/2601.15727)] [[Code](https://github.com/flagos-ai/awesome-LLM-driven-kernel-generation)] <br>
     Yang Yu, Peiyu Zang, Chi Hsu Tsai, Haiming Wu, Yixin Shen, Jialing Zhang, Haoyu Wang, Zhiyou Xiao, Jingze Shi, Yuyu Luo, **Wentao Zhang**, Chunlei Men, Guang Liu, Yonghua Lin<br>
     ***IJCAI-ECAI 2026, Survey Track***.
@@ -62,8 +84,9 @@ author_profile: true
     Qiahao Zheng, Hancong Jin, Junbo Niu, Yinjie Wang, **Wentao Zhang**, Ruixun Zhang<br>
     ***COLM 2026***.
 
-1.  *Aligning Condensed Graph via Hashing: A New Insight for Federated Graph Learning.* <br>
-    ***IEEE TPAMI 2026, CCF-A***.
+1.  *Aligning Condensed Graph via Hashing: A New Insight for Federated Graph Learning.* [[Paper](https://doi.org/10.1109/TPAMI.2026.3711847)] <br>
+    Yeyu Yan, Shuai Zheng, Zhenfeng Zhu, Dong Chen, **Wentao Zhang**, Yawei Zhao, Kunlun He, Yao Zhao<br>
+    ***IEEE TPAMI 2026, 48(11), 14105–14120, CCF-A***.
 
 1.  *CoF-T2I: Video Models as Pure Visual Reasoners for Text-to-Image Generation.* <br>
     Chengzhuo Tong, Mingkun Chang, ..., Yuanxing Zhang, **Wentao Zhang<sup>#</sup>**<br>

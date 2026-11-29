@@ -389,7 +389,7 @@ var publicationCorrespondence = {
   "aligningcondensedgraphviahashinganewinsightforfederatedgraphlearning": {
     "title": "Aligning Condensed Graph via Hashing: A New Insight for Federated Graph Learning",
     "lastAuthorsByEntry": {
-      "2026|IEEE TPAMI 2026, CCF-A": {
+      "2026|IEEE TPAMI, vol. 48, no. 11, pp. 14105–14120, November 2026, CCF-A": {
         "name": "Yao Zhao",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -1265,15 +1265,15 @@ var publicationCorrespondence = {
       }
     }
   },
-  "unisynergybridgingunderstandingandgenerationforpersonalizedreasoning": {
-    "title": "Uni-Synergy: Bridging Understanding and Generation for Personalized Reasoning",
+  "syncr1bridgingunderstandingandgenerationforpersonalizedreasoningviacooperativereinforcementlearning": {
+    "title": "Sync-R1: Bridging Understanding and Generation for Personalized Reasoning via Co-operative Reinforcement Learning",
     "wentaoCorresponding": true,
     "basis": "homepage-owner-2026-09-25-author-position-rule",
     "authorPositionFromEnd": 1,
     "source": "https://openreview.net/forum?id=SkKUoQjWc7"
   },
-  "trainingwithharnessesonpolicyharnessselfdistillationforcomplexreasoning": {
-    "title": "Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning",
+  "trainingwithharnessonpolicyharnessselfdistillationforcomplexreasoning": {
+    "title": "Training with Harness: On-Policy Harness Self-Distillation for Complex Reasoning",
     "wentaoCorresponding": true,
     "basis": "homepage-owner-2026-09-25-author-position-rule",
     "authorPositionFromEnd": 1,
