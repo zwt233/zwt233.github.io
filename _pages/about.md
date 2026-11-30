@@ -8,7 +8,7 @@ redirect_from:
 ---
 <!--[中文简介](https://zwt233.github.io/about-cn/)-->
 
-Wentao Zhang is an assistant professor (Principal Investigator/PhD Advisor) in the [Center of Machine Learning Research](https://cmlr.pku.edu.cn/People/Faculty/5ce37bd8e3244030ae3f34e01d23e761.htm) at [Peking University (PKU)](https://www.pku.edu.cn/), and he serves as Director of the PKU-Tencent Joint Laboratory for Large-Model Data and leads the Data-centric Artificial Intelligence (DCAI) group. He is a National Young Talent and a Boya Young Scholar at Peking University, with over 18,000 Google Scholar citations. Wentao’s research focuses on Data-Centric AI, LLM Data Infrastructure, Data Agents, and AI4Science. He has been selected multiple times among Elsevier’s top 2% scientists worldwide and ranks #1 among Peking University scholars in AI/ML and AI+Data in CSRankings 2026. He currently serves as Area Chair for leading international conferences including NeurIPS, ICLR, AAAI, ACL, WWW, and SIGKDD. Wentao has published 100+ papers in the top DB (SIGMOD, VLDB, ICDE), DM (KDD, WWW), and ML (ICML, NeurIPS, ICLR) venues.
+Wentao Zhang is an assistant professor (Principal Investigator/PhD Advisor) in the [Center of Machine Learning Research](https://cmlr.pku.edu.cn/People/Faculty/5ce37bd8e3244030ae3f34e01d23e761.htm) at [Peking University (PKU)](https://www.pku.edu.cn/), and he serves as Director of the PKU-Tencent Joint Laboratory for Large-Model Data and leads the Data-centric Artificial Intelligence (DCAI) group. He is a National Young Talent and a Boya Young Scholar at Peking University, with over 19,000 Google Scholar citations and an h-index of 60. Wentao’s research focuses on Data-Centric AI, LLM Data Infrastructure, Data Agents, and AI4Science. He has been selected multiple times among Elsevier’s top 2% scientists worldwide and ranks #1 among Peking University scholars in AI/ML and AI+Data in CSRankings 2026. He has served as an Area Chair for leading international conferences including NeurIPS, ICLR, AAAI, ACL, WWW, and SIGKDD. Wentao has published 100+ papers in the top DB (SIGMOD, VLDB, ICDE), DM (KDD, WWW), and ML (ICML, NeurIPS, ICLR) venues.
 His group builds open-source systems including [DataFlow](https://github.com/OpenDCAI/DataFlow), [DataFlex](https://github.com/OpenDCAI/DataFlex), [MinerU](https://github.com/opendatalab/MinerU), and [Angel](https://github.com/Angel-ML/angel). Open-source projects led by or involving him and his team have collectively earned over 100,000 GitHub Stars. His research works have been powering several billion-scale applications in Tencent, and some of them have been recognized by multiple best paper awards (e.g., WWW'22, APWeb'23 and CIKM'24).
 
 Before joining PKU, wentao worked as a research fellow with Prof.[Jian Tang](https://jian-tang.com/) at [Montreal Institute for Learning Algorithms](https://mila.quebec/en/) (Mila, led by Prof.[Yoshua Bengio](https://yoshuabengio.org/)), and he received his Ph.D. degree in CS at PKU, supervised by Prof. [Bin Cui](https://cuibinpku.github.io/).
@@ -16,7 +16,7 @@ He worked with Prof. [Lei Chen](http://home.cse.ust.hk/~leichen/) as a visiting 
 
 张文涛，北京大学国际机器学习研究中心助理教授、研究员、博士生导师，国家级青年人才、北京大学博雅青年学者，北大—腾讯大模型数据联合实验室主任、Data-Centric AI Group 负责人。博士毕业于北京大学并师从崔斌教授，曾任职于腾讯机器学习平台部、Apple AIML 和加拿大 Mila 人工智能实验室。主要研究方向为以数据为中心的人工智能（Data-Centric AI）、大模型数据基础设施（LLM Data Infra）、数据智能体（Data Agent）与 AI4Science，聚焦大模型时代的数据基础设施，探索可复用、可扩展、可验证的下一代 AI 基础设施。
 
-近五年以第一作者或通讯作者发表 CCF-A 类论文 100 余篇，谷歌学术引用 18,000+ 次，多次入选 Elsevier 世界前 2% 顶尖科学家，位列 CSRankings 2026 北京大学 AI/ML 及 AI+Data 方向学者首位。现任 NeurIPS、ICLR、AAAI、ACL、WWW 和 SIGKDD 等国际顶级会议领域主席，主持国家自然科学基金、科技部、教育部、北京市科委及校企合作科研项目 20 余项。
+近五年以第一作者或通讯作者发表 CCF-A 类论文 100 余篇，谷歌学术引用 19,000+ 次，h 指数为 60，多次入选 Elsevier 世界前 2% 顶尖科学家，位列 CSRankings 2026 北京大学 AI/ML 及 AI+Data 方向学者首位。担任 NeurIPS、ICLR、AAAI、ACL、WWW 和 SIGKDD 等国际顶级会议领域主席，主持国家自然科学基金、科技部、教育部、北京市科委及校企合作科研项目 20 余项。
 
 曾获广东省科技进步特等奖、中国电子学会科技进步一等奖、世界互联网大会领先科技成果奖，三次获得最佳论文奖：WWW 2022、APWeb 2023、CIKM 2024。入选智源学者、浦江青年学者、ACM SIGMOD China 新星奖、世界人工智能大会云帆奖等。课题组构建 DataFlow、DataFlex、MinerU 和 Angel 等开源系统，形成面向 Data-Centric AI 的系统化工具链和基础设施。本人及团队主导或参与的开源项目累计获 GitHub Stars 超 10 万。
 
@@ -135,7 +135,7 @@ Research Interests
 * **2026-05**: 4 Papers are accepted by ***ICML 2026***.
 * **2026-04**: One survey paper is accepted by the ***IJCAI-ECAI 2026 Survey Track***: ***[Towards Automated Kernel Generation in the Era of LLMs](https://arxiv.org/abs/2601.15727)***.
 * **2026-04**: 1 Papers is accepted by ***ACL 2026 Industry Track***.
-* **2026-04**: 11 Papers are accepted by ***ACL 2026 Findings***.
+* **2026-04**: 10 papers were accepted by ***ACL 2026 Findings***.
 * **2026-04**: 8 Papers are accepted by ***ACL 2026 MainConference***.
 * **2026-02**: I am awared ***[Pujiang Young Scholar](https://www.shlab.org.cn/news/5444242)（浦江青年学者）***.
 * **2026-02**: Two Papers are accepted by ***ICDE 2026***.

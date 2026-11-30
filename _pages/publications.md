@@ -22,16 +22,188 @@ author_profile: true
   </div>
 </div>
 
-<script defer src="/assets/js/publications-interactive.js?v=20260516-dcai"></script>
+<script defer src="/assets/js/publications-interactive.js?v=0c166649335f"></script>
 
 2027
 ====
+1.  *Fine-Grained Seed Quality-Aware Unsupervised Multimodal Entity Alignment Method（细粒度种子质量感知的无监督多模态实体对齐方法）.* [[Paper](https://rjxb.alljournals.cn/jos/article/abstract/7796)] <br>
+    Runhao Zhao, Zhongjing Zhou, Weixin Zeng<sup>#</sup>, Zhengpin Li, **Wentao Zhang<sup>#</sup>**, Jiuyang Tang, Xiang Zhao<br>
+    ***软件学报 / Journal of Software 38(3) (2027), published online November 11, 2026***.
+
+1.  *REAL: A Reasoning-Enhanced Graph Framework for Long-Term Memory Management of LLMs.* [[Preprint](https://arxiv.org/abs/2606.10694)] [[Code](https://github.com/8023looker/REAL)] <br>
+    Keer Lu, Liwei Chen, Guoqing Jiang, Zhiheng Qin, Yunhuai Liu<sup>#</sup>, **Wentao Zhang<sup>#</sup>**<br>
+    ***ICDE 2027, Research Track, CCF-A***.
+
+1.  *PhyWorld-Align: A World Knowledge Model Framework for Heterogeneous Spatio-temporal Entity Alignment.* <br>
+    Runhao Zhao, Weixin Zeng, Jiuyang Tang, Zhengpin Li, **Wentao Zhang<sup>#</sup>**, Xiang Zhao<br>
+    ***ICDE 2027, Research Track, CCF-A***.
+
+1.  *CITBench: A Comprehensive Benchmark for Interactive Tabular Data Processing with LLMs.* [[Code](https://github.com/SSndot/CITBench)] <br>
+    Zihan Nan, Yang Gu, Wei Liu, Xi Yan, Zhou Liu, Hao Liang, **Wentao Zhang<sup>#</sup>**<br>
+    ***ICDE 2027, Research Track, CCF-A***.
+
+1.  *DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI.* [[Preprint](https://arxiv.org/abs/2512.16676)] <br>
+    Hao Liang, Xiaochen Ma, Zhou Liu, Zhen Hao Wong, Zhengyang Zhao, Zimo Meng, Runming He, Chengyu Shen, Qifeng Cai, Zhaoyang Han, Meiyi Qiang, Yalin Feng, Tianyi Bai, Zewei Pan, Ziyi Guo, Yizhen Jiang, Jingwen Deng, Qijie You, Peichao Lai, Tianyu Guo, Chi Hsu Tsai, Hengyi Feng, Rui Hu, Wenkai Yu, Junbo Niu, Bohan Zeng, Ruichuan An, Lu Ma, Jihao Huang, Yaowei Zheng, Conghui He, Linpeng Tang, Bin Cui, Weinan E, **Wentao Zhang<sup>#</sup>**<br>
+    ***ACM SIGMOD 2027, accepted · PACMMOD 4(6), Article 331, scheduled for December 2026, CCF-A***.
+
+1.  *Retrofitting Temporal GNN Training with Decoder-Only Transformers on Large-Scale Graphs.* [[Paper](https://doi.org/10.1016/j.eswa.2026.133466)] <br>
+    Qiang Huang, Ke Liu, Liang Deng, Xiao Yan, Chuang Hu, Quanqing Xu, **Wentao Zhang**, Jiawei Jiang<sup>#</sup><br>
+    ***Expert Systems with Applications (ESWA) 332, Article 133466 (2027)***.
+
 1.  *SQLGovernor: An LLM-Powered Framework for SQL Lifecycle Governance.* [[Paper](https://www.vldb.org/pvldb/vol20/p424-xie.pdf)] <br>
     Jie Jiang, Siqi Shen, Haining Xie, Ziwei Wang, Defeng Xie, Chunyou Li, Yang Li, Yu Shen, Yinjun Wu, **Wentao Zhang**, Bin Cui, Peng Chen<br>
     ***VLDB 2027, PVLDB 20(2), 424–437 (2026)***.
 
 2026
 ====
+1.  *Efficient Distributed Mini-Batch GNN Training With Decentralized Batch Processing.* [[Paper](https://doi.org/10.1109/TKDE.2026.3721629)] <br>
+    Hongzheng Li<sup>&#42;</sup>, Siyu Lou<sup>&#42;</sup>, Yingxia Shao<sup>#</sup>, Yawen Li, Lixing Zhang, Hongbo Yin, **Wentao Zhang**<br>
+    ***IEEE TKDE 38(11), 7430–7444 (2026)***.
+
+1.  *Paper2SysArch: Structure-Constrained System Architecture Generation from Scientific Papers.* [[Paper](https://openaccess.thecvf.com/content/CVPR2026F/html/Guo_Paper2SysArch_Structure-Constrained_System_Architecture_Generation_from_Scientific_Papers_CVPRF_2026_paper.html)] <br>
+    Ziyi Guo<sup>&#42;</sup>, Zhou Liu<sup>&#42;</sup>, **Wentao Zhang<sup>#</sup>**<br>
+    ***CVPR 2026 Findings, pp. 1996–2006***.
+
+1.  *VADE: Variance-Aware Dynamic Sampling via Online Sample-Level Difficulty Estimation for Multimodal Reinforcement Learning.* [[Paper](https://openaccess.thecvf.com/content/CVPR2026F/html/Hu_VADE_Variance-Aware_Dynamic_Sampling_via_Online_Sample-Level_Difficulty_Estimation_for_CVPRF_2026_paper.html)] <br>
+    Zengjie Hu<sup>&#42;</sup>, Jiantao Qiu<sup>&#42;</sup>, Tianyi Bai<sup>&#42;</sup>, Haojin Yang, Binhang Yuan, Qi Jing<sup>#</sup>, Conghui He<sup>#</sup>, **Wentao Zhang<sup>#</sup>**<br>
+    ***CVPR 2026 Findings, pp. 9846–9855***.
+
+1.  *MathDebugger: A Benchmark for Type-Aware Error Detection in Synthetic Math Data.* [[Paper](https://aclanthology.org/2026.emnlp-main.608/)] <br>
+    Hao Liang, Meiyi Qiang, Yuying Li, Zefeng He, Xiaochen Ma, Ruichuan An, Yongzhen Guo, Zhengzhou Zhu, Bin Cui, **Wentao Zhang<sup>#</sup>**<br>
+    ***EMNLP 2026 Main Conference, pp. 14001–14018***.
+
+1.  *Source-Grounded Semantic Reinforcement Learning for Low-Resource Target-Language Generation.* [[Paper](https://aclanthology.org/2026.emnlp-main.674/)] <br>
+    Zeli Su, Ziyin Zhang, Zewei Pan, Zhou Liu, Dingcheng Huang, Dehan Li, Zhankai Xu, Longfei Zheng, Xiaolu Zhang, Jun Zhou, **Wentao Zhang<sup>#</sup>**<br>
+    ***EMNLP 2026 Main Conference, pp. 15521–15534***.
+
+1.  *Towards Agentic Document-Grounded Information Seeking.* [[Paper](https://aclanthology.org/2026.emnlp-main.954/)] <br>
+    Qintong Zhang, Xinjie Lv, Jialong Wu, Baixuan Li, Zhengwei Tao, Guochen Yan, Huanyao Zhang, Bin Wang, Jiahao Xu, Haitao Mi, **Wentao Zhang<sup>#</sup>**<br>
+    ***EMNLP 2026 Main Conference, pp. 21988–22013***.
+
+1.  *ID-Align: RoPE-Conscious Position Remapping for Dynamic High-Resolution Adaptation in Vision-Language Models.* [[Paper](https://aclanthology.org/2026.findings-emnlp.87/)] <br>
+    Bozhou Li, **Wentao Zhang<sup>#</sup>**<br>
+    ***Findings of EMNLP 2026, pp. 1787–1804***.
+
+1.  *xVerify: Efficient Answer Verifier for Reasoning Model Evaluations.* [[Paper](https://aclanthology.org/2026.findings-emnlp.159/)] <br>
+    Ding Chen, Qingchen Yu, Pengyuan Wang, Mengting Hu, **Wentao Zhang**, Zhengren Wang, Bo Tang, Feiyu Xiong, Xinchi Li, Chao Wang, Mingchuan Yang, Zhiyu Li<sup>#</sup><br>
+    ***Findings of EMNLP 2026, pp. 3335–3371***.
+
+1.  *SA-Bench: Evaluating Semantic Alignment in LLM-Based Paper Reproduction.* [[Paper](https://aclanthology.org/2026.findings-emnlp.170/)] <br>
+    Xue Hu, Zewei Pan, Zeli Su, Zhou Liu, **Wentao Zhang<sup>#</sup>**<br>
+    ***Findings of EMNLP 2026, pp. 3578–3607***.
+
+1.  *ReproAgent: Contract-Guided Paper-to-Code Reproduction.* [[Paper](https://aclanthology.org/2026.findings-emnlp.175/)] <br>
+    Xue Hu, Zewei Pan, Zhongyuan Wang, Zhou Liu, Zeli Su, **Wentao Zhang<sup>#</sup>**<br>
+    ***Findings of EMNLP 2026, pp. 3681–3702***.
+
+1.  *Seeing Before Agreeing: Aligning Multi-Agent Consensus with Visual Evidence.* [[Paper](https://aclanthology.org/2026.findings-emnlp.473/)] <br>
+    Yuhan Wang, Shuochen Chang, Yalin Feng, Dongsheng Ma, Yuanzi Li, Zhengren Wang, Yinglong Yang, Yufei Chen, Yikang Wang, Shaoxu Sun, **Wentao Zhang<sup>#</sup>**<br>
+    ***Findings of EMNLP 2026, pp. 9925–9952***.
+
+1.  *Exploring Information Seeking Agent Consolidation.* [[Paper](https://aclanthology.org/2026.findings-emnlp.967/)] <br>
+    Guochen Yan, Jialong Wu, Zhengwei Tao, Bo Li, Qintong Zhang, Jiahao Xu, Haitao Mi, Yuejian Fang, Qingni Shen, **Wentao Zhang<sup>#</sup>**, Zhonghai Wu<sup>#</sup><br>
+    ***Findings of EMNLP 2026, pp. 20445–20470***.
+
+1.  *CapGeo-Bench: Decoupling Visual Perception from Reasoning and Evaluating Geometric Understanding.* [[Paper](https://aclanthology.org/2026.findings-emnlp.1062/)] <br>
+    Yuying Li, Siyi Qian, Hao Liang, Leqi Zheng, Ruichuan An, Linzhuang Sun, Jiajun Zhang, **Wentao Zhang<sup>#</sup>**<br>
+    ***Findings of EMNLP 2026, pp. 22475–22494***.
+
+1.  *DataCross: A Unified Benchmark and Agent Framework for Cross-Modal Heterogeneous Data Analysis.* [[Paper](https://aclanthology.org/2026.findings-emnlp.1229/)] <br>
+    Ruyi Qi, Zhou Liu, Yang Gu, Zeli Su, Zewei Pan, Xing Chen, Yuanfeng Song, Wangxiaoyue, **Wentao Zhang<sup>#</sup>**<br>
+    ***Findings of EMNLP 2026, pp. 26006–26027***.
+
+1.  *GIFT: Reconciling Post-Training Objectives via Variational Finite-Temperature Gibbs Initialization.* [[Paper](https://aclanthology.org/2026.findings-emnlp.1285/)] <br>
+    Zhengyang Zhao, Lu Ma, Yizhen Jiang, Xiaochen Ma, Zimo Meng, Chengyu Shen, Lexiang Tang, Haoze Sun, Peng Pei, **Wentao Zhang<sup>#</sup>**<br>
+    ***Findings of EMNLP 2026, pp. 27215–27230***.
+
+1.  *SteerVTE: Seamless Video Text Editing with Style and Glyph Control.* <br>
+    Kai Zeng, Moran Li, Zhengwei Wang, Yingchen Yu, Yiheng Lin, Ruichuan An, Ming Lu, Qi She, **Wentao Zhang<sup>#</sup>**<br>
+    ***NeurIPS 2026, Main Track, Poster***.
+
+1.  *LatentOmni: Rethinking Omni-Modal Understanding via Unified Audio-Visual Latent Reasoning.* <br>
+    Yifan Dai, zhenhua wu, Bohan Zeng, Daili Hua, Jialing Liu, Bozhou Li, Yuran Wang, Chengzhuo Tong, Hao Liang, Xiaochen Ma, Junbo Niu, Tianyu Guo, Yang Shi, Yue Ding, Yiyan Ji, Bingyin Mei, Yushuo Guan, Yuanxing Zhang, Pengfei Wan, Fangcheng Fu, **Wentao Zhang<sup>#</sup>**<br>
+    ***NeurIPS 2026, Main Track, Poster***.
+
+1.  *Semantic Routing: Exploring Multi-Layer LLM Feature Weighting for Diffusion Transformers.* <br>
+    Bozhou Li, Yushuo Guan, Haolin Li, Bohan Zeng, Yiyan Ji, Yue Ding, Pengfei Wan, Kun Gai, Yuanxing Zhang, **Wentao Zhang<sup>#</sup>**<br>
+    ***NeurIPS 2026, Main Track, Poster***.
+
+1.  *AgenticOCR: Parsing Only What You Need for Efficient Retrieval-Augmented Generation.* <br>
+    Zhengren Wang, Dongsheng Ma, Huaping Zhong, Jiayu Li, Yijie Wang, Tianyao He, **Wentao Zhang**, Bin Wang, Conghui He<br>
+    ***NeurIPS 2026, Main Track, Poster***.
+
+1.  *UNICOM: Unified Multimodal Modeling via Compressed Continuous Semantic Representations.* <br>
+    Yaqi Zhao, Wang Lin, Zijian Zhang, Miles Yang, Zhao Zhong, Liefeng Bo, Jingyuan Chen, **Wentao Zhang<sup>#</sup>**<br>
+    ***NeurIPS 2026, Main Track, Poster***.
+
+1.  *MaPP: A Unified Marginalized Posterior-Predictive Framework for Data-Efficient RLVR.* <br>
+    Yangyang Ren, Haodong Zhu, Sheng Xu, Yanjing Li, Nikolai Yu. Zolotykh, **Wentao Zhang<sup>#</sup>**, Baochang Zhang<sup>#</sup><br>
+    ***NeurIPS 2026, Main Track, Poster***.
+
+1.  *Sync-R1: Bridging Understanding and Generation for Personalized Reasoning via Co-operative Reinforcement Learning.* [[Paper](https://neurips.cc/virtual/2026/loc/sydney/poster/152486)] <br>
+    Zijun Shen, Ruichuan An, Sihan Yang, Ziyu Guo, Hao Liang, Ming Lu, Renrui Zhang, **Wentao Zhang<sup>#</sup>**<br>
+    ***NeurIPS 2026, Main Track, Poster***.
+
+1.  *Training with Harness: On-Policy Harness Self-Distillation for Complex Reasoning.* [[Paper](https://neurips.cc/virtual/2026/loc/sydney/poster/149380)] <br>
+    Zhengyang Zhao, Lu Ma, **Wentao Zhang<sup>#</sup>**<br>
+    ***NeurIPS 2026, Main Track, Poster***.
+
+1.  *MinerU2.5-Pro: Pushing the Limit of Document Parsing via a Calibrated Evaluation-Data Flywheel.* <br>
+    Bin Wang, Tianyao He, Linke Ouyang, Fan Wu, Zhiyuan Zhao, Tao Chu, Yuan Qu, Zhenjiang Jin, Weijun Zeng, Ziyang Miao, Bangrui Xu, Junbo Niu, Wei Li, Mengzhang Cai, Qiu Jiantao, Qintong Zhang, Dongsheng Ma, Yuefeng Sun, Hejun Dong, Wenzheng Zhang, Jutao Xiao, shi Jia yong, Pengyu Liao, Xiaomeng Zhao, Huaping Zhong, Zhengren Wang, Liqun Wei, Jing Yu, Jie Yang, Shasha Wang, Qianqian Wu, Xuanhe Zhou, Weijia Li, Zhenxiang Li, Zhongying Tu, Jiang Wu, Lijun Wu, Chao Xu, Kai Chen, **Wentao Zhang**, Yu Qiao, Bowen Zhou, Dahua Lin, Conghui He<br>
+    ***NeurIPS 2026, Evaluations and Datasets Track, Spotlight***.
+
+1.  *MCPHallu: Benchmarking Reasoning, Execution, and Memory Hallucinations in MCP Agents.* <br>
+    Yizhen Jiang, Haowei Guo, Tianyi Bai, Zengjie Hu, Lu Ma, Zhengyang Zhao, Haoze Sun, Peng Pei, **Wentao Zhang<sup>#</sup>**<br>
+    ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
+
+1.  *DataFlex: A Unified Benchmark and Evaluation Platform for Data-Centric Training of Large Language Models.* <br>
+    Hao Liang, Zhengyang Zhao, Mingrui Chen, Meiyi Qiang, Lu Ma, Rongyi YU, Hengyi Feng, Shixuan Sun, Zimo Meng, Xiaochen Ma, Xuanlin Yang, Qifeng Cai, Ruichuan An, Bohan Zeng, Zhen Hao Wong, Chengyu Shen, Runming He, ZhaoYang Han, Yaowei Zheng, Fangcheng Fu, Conghui He, Bin CUI, Zhiyu li, Weinan E, **Wentao Zhang<sup>#</sup>**<br>
+    ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
+
+1.  *ProtGlycanDock: Towards Accurate Protein-Glycan Docking with Tailored Dataset, Benchmark and Model.* <br>
+    Minghao Xu, Jiaze Song, Jinyu Wang, **Wentao Zhang<sup>#</sup>**<br>
+    ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
+
+1.  *FLARE: Full-Modality Long-Video Audiovisual Retrieval Benchmark with User-Simulated Queries.* <br>
+    Qijie You, Hao Liang, Mingrui Chen, Bohan Zeng, Meiyi Qiang, Zhen Hao Wong, **Wentao Zhang<sup>#</sup>**<br>
+    ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
+
+1.  *MMFineReason: Closing the Multimodal Reasoning Gap via Open Data-Centric Methods.* <br>
+    Honglin Lin, Zheng Liu, Yun Zhu, Chonghan Qin, Juekai Lin, Xiaoran Shang, Conghui He, Bin CUI, **Wentao Zhang<sup>#</sup>**, Lijun Wu<sup>#</sup><br>
+    ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
+
+1.  *K12-KGraph: A Curriculum-Aligned Knowledge Graph for Benchmarking and Training Educational LLMs.* <br>
+    Hao Liang, Qihan Lin, Mingrui Chen, Hengyi Feng, ZhaoYang Han, Xiaochen Ma, Zhen Hao Wong, Meiyi Qiang, Linzhuang Sun, **Wentao Zhang<sup>#</sup>**<br>
+    ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
+
+1.  *Slide P2V-Bench: A Cross-Domain Benchmark for Slide-Centric Scientific Paper-to-Presentation Video Generation.* <br>
+    Ligang Huang, Zhou Liu, **Wentao Zhang<sup>#</sup>**<br>
+    ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
+
+1.  *SAS-bench: A fine-grained benchmark for evaluating short answer scoring with large language models.* [[Paper](https://doi.org/10.1016/j.neunet.2026.109199)] <br>
+    Peichao Lai, Kexuan Zhang, Yi Lin, Linyihan Zhang, Feiyang Ye, Jinhao Yan, Yanwei Xu, Conghui He, **Wentao Zhang**, Yilei Wang, Bin Cui<sup>#</sup><br>
+    ***Neural Networks 203, Article 109199 (2026)***.
+
+1.  *A comprehensive survey on imbalanced data learning.* [[Paper](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-025-50274-7)] <br>
+    Xinyi Gao, Dongting Xie, Yihang Zhang, Zhengren Wang, Chong Chen, Conghui He, Hongzhi Yin, **Wentao Zhang<sup>#</sup>**<br>
+    ***Frontiers of Computer Science (FCS) 20(11), Article 2011622 (2026)***.
+
+1.  *MinerU-Diffusion: Rethinking Document OCR as Inverse Rendering via Diffusion Decoding.* [[Paper](https://link.springer.com/chapter/10.1007/978-3-032-37577-3_24)] <br>
+    Hejun Dong, Junbo Niu, Bin Wang, Weijun Zeng, **Wentao Zhang<sup>#</sup>**, Conghui He<sup>#</sup><br>
+    ***ECCV 2026, LNCS 17044, pp. 439–456, CCF-A***.
+
+1.  *Scientific Image Synthesis: Benchmarking, Methodologies, and Downstream Utility.* [[Paper](https://doi.org/10.1007/978-3-032-37258-1_2)] <br>
+    Honglin Lin, Chonghan Qin, Zheng Liu, Qizhi Pei, Yu Li, Zhanping Zhong, Xin Gao, Wei Li, **Wentao Zhang**, Yanfeng Wang, Conghui He, Lijun Wu<sup>#</sup><br>
+    ***ECCV 2026, LNCS 17054, pp. 19–37, CCF-A***.
+
+1.  *Concept-as-Tree: A Controllable Synthetic Data Framework Makes Stronger Personalized VLMs.* [[Paper](https://doi.org/10.1007/978-3-032-37095-2_26)] <br>
+    Ruichuan An, Kai Zeng, Ming Lu, Sihan Yang, Renrui Zhang, Huitong Ji, Hao Liang, **Wentao Zhang<sup>#</sup>**<br>
+    ***ECCV 2026, LNCS 17061, pp. 474–491, CCF-A***.
+
+1.  *GRAN-TED: Generating Robust, Aligned, and Nuanced Text Embedding for Diffusion Models.* [[Paper](https://doi.org/10.1007/978-3-032-37174-4_29)] <br>
+    Bozhou Li, Sihan Wang, Yushuo Guan, Ruichuan An, Xinlong Chen, Yang Shi, Pengfei Wang, **Wentao Zhang<sup>#</sup>**, Yuanxing Zhang<sup>#</sup><br>
+    ***ECCV 2026, LNCS 17067, pp. 492–510, CCF-A***.
+
 1.  *G-OSR: A Comprehensive Benchmark for Graph Open-Set Recognition.* [[Preprint](https://arxiv.org/abs/2503.00476)] <br>
     Yicong Dong, Rundong He<sup>#</sup>, Guangyao Chen, **Wentao Zhang**, Zhongyi Han, Jieming Shi, Yilong Yin<sup>#</sup><br>
     ***IEEE TKDE, Regular Paper, accepted 2026***.
@@ -48,37 +220,37 @@ author_profile: true
     Xidan Lan, Yunteng Geng, Minghao Xu, Bin Cui<sup>#</sup>, **Wentao Zhang<sup>#</sup>**<br>
     ***IEEE BIBM 2026, Short Paper***.
 
-1.  *Towards Automated Kernel Generation in the Era of LLMs.* [[Paper](https://arxiv.org/abs/2601.15727)] [[Code](https://github.com/flagos-ai/awesome-LLM-driven-kernel-generation)] <br>
-    Yang Yu, Peiyu Zang, Chi Hsu Tsai, Haiming Wu, Yixin Shen, Jialing Zhang, Haoyu Wang, Zhiyou Xiao, Jingze Shi, Yuyu Luo, **Wentao Zhang**, Chunlei Men, Guang Liu, Yonghua Lin<br>
-    ***IJCAI-ECAI 2026, Survey Track***.
+1.  *Towards Automated Kernel Generation in the Era of LLMs.* [[Paper](https://ijcai.org/proceedings/2026/895)] [[Preprint](https://arxiv.org/abs/2601.15727)] [[Code](https://github.com/flagos-ai/awesome-LLM-driven-kernel-generation)] <br>
+    Yang Yu, Peiyu Zang, Chi Hsu Tsai, Haiming Wu, Yixin Shen, Jialing Zhang, Haoyu Wang, Zhiyou Xiao, Jingze Shi, Yuyu Luo, **Wentao Zhang**, Chunlei Men, Guang Liu, Yonghua Lin<sup>#</sup><br>
+    ***IJCAI–ECAI 2026 Survey Track, pp. 8069–8077***.
 
 1.  *Retrieval-Augmented Generation for AI-Generated Content: A Survey.* [[Paper](https://link.springer.com/article/10.1007/s41019-025-00335-5)] <br>
-    Penghao Zhao, Hailin Zhang, Qinhan Yu, Zhengren Wang, Yunteng Geng, Fangcheng Fu, Ling Yang, **Wentao Zhang**, Jie Jiang, Bin Cui<br>
-    ***Data Science and Engineering 2026***.
+    Penghao Zhao, Hailin Zhang, Qinhan Yu, Zhengren Wang, Yunteng Geng, Fangcheng Fu, Ling Yang, **Wentao Zhang**, Jie Jiang, Bin Cui<sup>#</sup><br>
+    ***Data Science and Engineering 11(1), 1–29 (2026)***.
 
-1.  *Data Preparation for Large Language Models.* [[Paper](https://jcst.ict.ac.cn/cn/article/cstr/32374.14.s11390-026-5948-8)] <br>
+1.  *Data Preparation for Large Language Models.* [[Paper](https://jcst.ict.ac.cn/article/doi/10.1007/s11390-026-5948-8)] <br>
     Hao Liang, Zhen Hao Wong, Ruitong Liu, Yuhan Wang, Meiyi Qiang, Zhengyang Zhao, Chengyu Shen, Conghui He, **Wentao Zhang<sup>#</sup>**, Bin Cui<sup>#</sup><br>
-    ***Journal of Computer Science and Technology 2026***.
+    ***Journal of Computer Science and Technology (JCST) 41(1), 289–317 (2026)***.
 
 1.  *The Data Frontier for Large Language Models: Selection, Synthesis, and Tools.* [[Paper](https://aclanthology.org/2026.acl-tutorials.2/)] <br>
     Lijun Wu, **Wentao Zhang**, Conghui He<br>
     ***ACL 2026, Tutorial Abstract***.
 
-1.  *DeltaUI: Framework-Normalized UI State Transition Modeling for Multi-Task Front-End Engineering.* <br>
-    Jiaye Lin, Zhongxu Guan, Huanyao Zhang, Zonghao Ying, Yuehan Zhang, Bohan Zeng, Jiepeng Zhou, Peilin Zhao, **Wentao Zhang**<br>
-    ***ACM MM 2026, CCF-A***.
+1.  *DeltaUI: Framework-Normalized UI State Transition Modeling for Multi-Task Front-End Engineering.* [[Paper](https://doi.org/10.1145/3767308.3835449)] <br>
+    Jiaye Lin, Zhongxu Guan, Huanyao Zhang, Zonghao Ying, Yuehan Zhang, Bohan Zeng, Jiepeng Zhou, Peilin Zhao, **Wentao Zhang<sup>#</sup>**<br>
+    ***ACM Multimedia 2026, pp. 5972–5981, CCF-A***.
 
-1.  *Human-Centric Image Captioning with Subject-Centered Spatial Understanding.* <br>
-    Bozhou Li, Jiahang Zhang, Yue Ding, Yushuo Guan, Bohan Zeng, Yiyan Ji, Xinlong Chen, Yang Shi, Yifan Dai, Yuran Wang, Chengzhuo Tong, Pengfei Wan, Yuanxing Zhang, **Wentao Zhang**<br>
-    ***ACM MM 2026, CCF-A***.
+1.  *Human-Centric Image Captioning with Subject-Centered Spatial Understanding.* [[Paper](https://doi.org/10.1145/3767308.3835525)] <br>
+    Bozhou Li, Jiahang Zhang, Yue Ding, Yushuo Guan, Bohan Zeng, Yiyan Ji, Xinlong Chen, Yang Shi, Yifan Dai, Yuran Wang, Chengzhuo Tong, Pengfei Wan, Yuanxing Zhang, **Wentao Zhang<sup>#</sup>**<br>
+    ***ACM Multimedia 2026, pp. 4337–4346, CCF-A***.
 
-1.  *EduFlow: Advancing MLLMs' Problem-Solving Proficiency through Multi-Stage, Multi-Perspective Critique.* <br>
+1.  *EduFlow: Advancing MLLMs' Problem-Solving Proficiency through Multi-Stage, Multi-Perspective Critique.* [[Paper](https://doi.org/10.1145/3767308.3835546)] <br>
     ChengLin Zhu, Tao Zhang, Chong Li, Mingan Lin, **Wentao Zhang**, Zenan Zhou<br>
-    ***ACM MM 2026, CCF-A***.
+    ***ACM Multimedia 2026, pp. 16199–16208, CCF-A***.
 
-1.  *Canvas-of-Thought: Grounding Mathematical Reasoning via Mutable Structured States.* <br>
-    Linzhuang Sun, Yuxia Zhu, Ruitong Liu, Hao Liang, Sizhe Qiu, Zheng Sun, Caijun Jia, Honghao He, Yuchen Wu, Siyuan Li, Jingxuan Wei, Xiangxiang Zhang, Bihui Yu, **Wentao Zhang**<br>
-    ***ACM MM 2026, CCF-A***.
+1.  *Canvas-of-Thought: Grounding Mathematical Reasoning via Mutable Structured States.* [[Conference Program](https://2026.acmmm.org/site/technical-programme.html)] <br>
+    Linzhuang Sun, Yuxia Zhu, Ruitong Liu, Hao Liang, Sizhe Qiu, Zheng Sun, Caijun Jia, Honghao He, Yuchen Wu, Siyuan Li, Jingxuan Wei, Xiangxiang Zhang, Bihui Yu, **Wentao Zhang<sup>#</sup>**<br>
+    ***ACM Multimedia 2026, pp. 9215–9224, CCF-A***.
 
 1.  *Variational Co-Evolution via Reinforcement Learning.* <br>
     Qiahao Zheng, Hancong Jin, Junbo Niu, Yinjie Wang, **Wentao Zhang**, Ruixun Zhang<br>
@@ -88,132 +260,129 @@ author_profile: true
     Yeyu Yan, Shuai Zheng, Zhenfeng Zhu, Dong Chen, **Wentao Zhang**, Yawei Zhao, Kunlun He, Yao Zhao<br>
     ***IEEE TPAMI 2026, 48(11), 14105–14120, CCF-A***.
 
-1.  *CoF-T2I: Video Models as Pure Visual Reasoners for Text-to-Image Generation.* <br>
+1.  *CoF-T2I: Video Models as Pure Visual Reasoners for Text-to-Image Generation.* [[Paper](https://proceedings.mlr.press/v306/tong26a.html)] <br>
     Chengzhuo Tong, Mingkun Chang, ..., Yuanxing Zhang, **Wentao Zhang<sup>#</sup>**<br>
-    ***ICML 2026, regular, CCF-A***.
+    ***ICML 2026 Main Track, PMLR 306, pp. 121483–121498, CCF-A***.
 
-2.  *Synthesizing Multimodal Geometry Datasets from Scratch and Enabling Visual Alignment via Plotting Code.* <br>
+2.  *Synthesizing Multimodal Geometry Datasets from Scratch and Enabling Visual Alignment via Plotting Code.* [[Paper](https://proceedings.mlr.press/v306/lin26c.html)] <br>
     Haobo Lin, Tianyi Bai, Chen Chen, Jiajun Zhang, Bohan Zeng, **Wentao Zhang<sup>#</sup>**, **Binhang Yuan<sup>#</sup>**<br>
-    ***ICML 2026, regular, CCF-A***.
+    ***ICML 2026 Main Track, PMLR 306, pp. 74107–74158, CCF-A***.
 
-3.  *AD-MIR: Bridging the Gap from Perception to Persuasion in Advertising Video Understanding via Structured Reasoning.* <br>
+3.  *AD-MIR: Bridging the Gap from Perception to Persuasion in Advertising Video Understanding via Structured Reasoning.* [[Paper](https://proceedings.mlr.press/v306/xu26n.html)] <br>
     Binxiao Xu, Junyu Feng, Xiaopeng Lin, Haodong Li, ZhiYuan Feng, Bohan Zeng, Ruichuan An, Ming Lu, Qi She, **Wentao Zhang<sup>#</sup>**<br>
-    ***ICML 2026, regular, CCF-A***.
+    ***ICML 2026 Main Track, PMLR 306, pp. 140940–140963, CCF-A***.
 
-4.  *Position: Reasoning After Perception Means Reasoning Without Vision.* <br>
+4.  *Position: Reasoning After Perception Means Reasoning Without Vision.* [[Paper](https://proceedings.mlr.press/v306/gao26ar.html)] <br>
     Hongcheng Gao, Zihao Huang, ..., Zhiqi Huang, **Wentao Zhang<sup>#</sup>**<br>
-    ***ICML 2026, Position Paper Track regular, CCF-A***.
+    ***ICML 2026 Position Track, PMLR 306, pp. 170217–170238, CCF-A***.
 
-1.  *MinerU2.5: A Decoupled Vision-Language Model for Efficient High-Resolution Document Parsing.* <br>
+1.  *MinerU2.5: A Decoupled Vision-Language Model for Efficient High-Resolution Document Parsing.* [[Paper](https://aclanthology.org/2026.acl-industry.3/)] <br>
     Junbo Niu, Zheng Liu, Zhuangcheng Gu,..., Dahua Lin, **Wentao Zhang<sup>#</sup>**, **Conghui He<sup>#</sup>**<br>
-    ***ACL 2026, Industry Track, CCF-A***.
+    ***ACL 2026 Industry Track, pp. 13–42, CCF-A***.
     
-1.  *LEASH: Adaptive Length Penalty and Reward Shaping for Efficient Large Reasoning Model.* <br>
-    Yanhao Li, Lu Ma, Jiaran Zhang, Lexiang Tang, **Wentao Zhang<sup>#</sup>**, Guibo Luo<br>
-    ***ACL 2026, CCF-A***.
+1.  *LEASH: Adaptive Length Penalty and Reward Shaping for Efficient Large Reasoning Model.* [[Paper](https://aclanthology.org/2026.acl-long.129/)] <br>
+    Yanhao Li, Lu Ma, Jiaran Zhang, Lexiang Tang, **Wentao Zhang<sup>#</sup>**, Guibo Luo<sup>#</sup><br>
+    ***ACL 2026 Main Conference, pp. 2846–2856, CCF-A***.
 
-2.  *CodeFlowBench: A Multi-turn, Iterative Benchmark for Complex Code Generation.* <br>
+2.  *CodeFlowBench: A Multi-turn, Iterative Benchmark for Complex Code Generation.* [[Paper](https://aclanthology.org/2026.acl-long.201/)] <br>
     Sizhe Wang, Zhengren Wang, Dongsheng Ma, Yongan Yu, Rui ling, Zhiyu li, Feiyu Xiong, **Wentao Zhang<sup>#</sup>**<br>
-    ***ACL 2026, CCF-A***.
+    ***ACL 2026 Main Conference, pp. 4369–4402, CCF-A***.
 
-3.  *Look Less, Reason More: Rollout-Guided Adaptive Pixel-Space Reasoning.* <br>
+3.  *Look Less, Reason More: Rollout-Guided Adaptive Pixel-Space Reasoning.* [[Paper](https://aclanthology.org/2026.acl-long.225/)] <br>
     Xuchen Li, Xuzhao Li, Jiahui Gao, Renjie Pi, Shiyu Hu, **Wentao Zhang<sup>#</sup>**<br>
-    ***ACL 2026, CCF-A***.
+    ***ACL 2026 Main Conference, pp. 4948–4967, CCF-A***.
 
-4.  *Heterogeneous Adaptive Policy Optimization: Tailoring Optimization to Every Token's Nature.* <br>
+4.  *Heterogeneous Adaptive Policy Optimization: Tailoring Optimization to Every Token's Nature.* [[Paper](https://aclanthology.org/2026.acl-long.272/)] <br>
     Zheng Liu, Mengjie Liu, Siwei Wen, Mengzhang Cai, Bin CUI, Conghui He, **Wentao Zhang<sup>#</sup>**<br>
-    ***ACL 2026, CCF-A***.
+    ***ACL 2026 Main Conference, pp. 6023–6045, CCF-A***.
 
-5.  *ChartVerse: Scaling Chart Reasoning via Reliable Programmatic Synthesis from Scratch.* <br>
-    Zheng Liu, Honglin Lin, Xiaoyang Wang, Xin Gao, Yu Li, Mengzhang Cai, Yun Zhu, Zhanping Zhong, Qizhi Pei, Zhuoshi Pan, Xiaoran Shang, Conghui He, Bin CUI, **Wentao Zhang<sup>#</sup>**, Lijun Wu<br>
-    ***ACL 2026, CCF-A***.
+5.  *ChartVerse: Scaling Chart Reasoning via Reliable Programmatic Synthesis from Scratch.* [[Paper](https://aclanthology.org/2026.acl-long.344/)] <br>
+    Zheng Liu, Honglin Lin, Xiaoyang Wang, Xin Gao, Yu Li, Mengzhang Cai, Yun Zhu, Zhanping Zhong, Qizhi Pei, Zhuoshi Pan, Xiaoran Shang, Conghui He, Bin CUI, **Wentao Zhang<sup>#</sup>**, Lijun Wu<sup>#</sup><br>
+    ***ACL 2026 Main Conference, pp. 7551–7577, CCF-A***.
 
-6.  *SciFlow-Bench: Evaluating Structure-Aware Scientific Diagram Generation via Inverse Parsing.* <br>
+6.  *SciFlow-Bench: Evaluating Structure-Aware Scientific Diagram Generation via Inverse Parsing.* [[Paper](https://aclanthology.org/2026.acl-long.807/)] <br>
     Tong Zhang, Honglin Lin, Zhou Liu, Chong Chen, **Wentao Zhang<sup>#</sup>**<br>
-    ***ACL 2026, CCF-A***.
+    ***ACL 2026 Main Conference, pp. 17747–17765, CCF-A***.
 
-7.  *Nested Browser-Use Learning for Agentic Information Seeking.* <br>
+7.  *Nested Browser-Use Learning for Agentic Information Seeking.* [[Paper](https://aclanthology.org/2026.acl-long.1049/)] <br>
     Baixuan Li, Jialong Wu, Wenbiao Yin, Kuan Li, Zhongwang Zhang, Huifeng Yin, Zhengwei Tao, Liwen Zhang, Pengjun Xie, Jingren Zhou, **Wentao Zhang<sup>#</sup>**, Zhiqiang Gao<sup>#</sup>, Yong Jiang<sup>#</sup><br>
-    ***ACL 2026, CCF-A***.
+    ***ACL 2026 Main Conference, pp. 22911–22923, CCF-A***.
 
-8.  *UniDataBench: Evaluating Data Analytics Agents Across Structured and Unstructured Data.* <br>
+8.  *UniDataBench: Evaluating Data Analytics Agents Across Structured and Unstructured Data.* [[Paper](https://aclanthology.org/2026.acl-long.1556/)] <br>
     Han Weng, Zhou Liu, Yuanfeng SONG, Xiaoming Yin, Xing Chen, **Wentao Zhang<sup>#</sup>**<br>
-    ***ACL 2026, CCF-A***.
+    ***ACL 2026 Main Conference, pp. 33755–33780, CCF-A***.
 
-1.  *AgenticRAGTracer: A Clear and Stepwise-Process Benchmark for Agentic RAG.* <br>
+1.  *AgenticRAGTracer: A Hop-Aware Benchmark for Diagnosing Multi-Step Retrieval Reasoning in Agentic RAG.* [[Paper](https://aclanthology.org/2026.findings-acl.66/)] <br>
     Qijie You, Wenkai Yu, Hao Liang, Zhen Hao Wong, **Wentao Zhang<sup>#</sup>**<br>
-    ***Findings of ACL 2026***.
+    ***ACL 2026 Findings, pp. 1301–1335***.
 
-2.  *Data-Centric Perspectives on Agentic Retrieval-Augmented Generation: A Survey.* <br>
+2.  *Data-Centric Perspectives on Agentic Retrieval-Augmented Generation: A Survey.* [[Paper](https://aclanthology.org/2026.findings-acl.78/)] <br>
     Jingwen Deng, Jihao Huang, Zhen Hao Wong, Hao Liang, Quanqing Xu, Bin CUI, **Wentao Zhang<sup>#</sup>**<br>
-    ***Findings of ACL 2026***.
+    ***ACL 2026 Findings, pp. 1570–1588***.
 
-3.  *MathMixup: Boosting LLM Mathematical Reasoning with Difficulty-Controllable Data Synthesis and Curriculum Learning.* <br>
+3.  *MathMixup: Boosting LLM Mathematical Reasoning with Difficulty-Controllable Data Synthesis and Curriculum Learning.* [[Paper](https://aclanthology.org/2026.findings-acl.118/)] <br>
     Xuchen Li, Jing Chen, Xuzhao Li, Hao Liang, Xiaohuan Zhou, Taifeng Wang, **Wentao Zhang<sup>#</sup>**<br>
-    ***Findings of ACL 2026***.
+    ***ACL 2026 Findings, pp. 2497–2513***.
 
-4.  *InsightBenchMaker: Towards Generating Evolving and High-Fidelity Benchmarks for Data-Analysis Agents.* <br>
-    Zhou Liu, ZhaoYang Han, Zeli Su, Xing Chen, Yuanfeng SONG, **Wentao Zhang<sup>#</sup>**<br>
-    ***Findings of ACL 2026***.
-
-5.  *Generative Giants, Retrieval Weaklings: Why do Multimodal Large Language Models Fail at Multimodal Retrieval?* <br>
+5.  *Generative Giants, Retrieval Weaklings: Why do Multimodal Large Language Models Fail at Multimodal Retrieval?* [[Paper](https://aclanthology.org/2026.findings-acl.781/)] <br>
     Hengyi Feng, Zeang Sheng, Meiyi Qiang, Yang Li, **Wentao Zhang<sup>#</sup>**<br>
-    ***Findings of ACL 2026***.
+    ***ACL 2026 Findings, pp. 15917–15933***.
 
-6.  *Towards General Agentic Intelligence via Environment Scaling.* <br>
+6.  *Towards General Agentic Intelligence via Environment Scaling.* [[Paper](https://aclanthology.org/2026.findings-acl.872/)] <br>
     Runnan Fang, Shihao Cai, Baixuan Li, Jialong Wu, Guangyu Li, Wenbiao Yin, Xinyu Wang, Xiaobin Wang, Liangcai Su, Zhen Zhang, Shibin Wu, Zhengwei Tao, Yong Jiang, Pengjun Xie, Ningyu Zhang, **Wentao Zhang<sup>#</sup>**, et al.<br>
-    ***Findings of ACL 2026***.
+    ***ACL 2026 Findings, pp. 17610–17621***.
 
-7.  *Reinforcement Learning with Semantic Rewards Enables Low-Resource Language Expansion without Alignment Tax.* <br>
+7.  *Reinforcement Learning with Semantic Rewards Enables Low-Resource Language Expansion without Alignment Tax.* [[Paper](https://aclanthology.org/2026.findings-acl.880/)] <br>
     Zeli Su, Ziyin Zhang, Zhou Liu, Xuexian Song, Zhankai Xu, Longfei Zheng, Xiaolu Zhang, Rong Fu, Guixian Xu, **Wentao Zhang<sup>#</sup>**<br>
-    ***Findings of ACL 2026***.
+    ***ACL 2026 Findings, pp. 17772–17786***.
 
-8.  *LongInsightBench: A Comprehensive Benchmark for Evaluating Omni-Modal Models on Human-Centric Long-Video Understanding.* <br>
+8.  *LongInsightBench: A Comprehensive Benchmark for Evaluating Omni-Modal Models on Human-Centric Long-Video Understanding.* [[Paper](https://aclanthology.org/2026.findings-acl.965/)] <br>
     ZhaoYang Han, Qihan Lin, Hao Liang, Bowen Chen, Zhou Liu, **Wentao Zhang<sup>#</sup>**<br>
-    ***Findings of ACL 2026***.
+    ***ACL 2026 Findings, pp. 19332–19358***.
 
-9.  *MorphoBench: A Benchmark with Difficulty Adaptive to Model Reasoning.* <br>
+9.  *MorphoBench: A Benchmark with Difficulty Adaptive to Model Reasoning.* [[Paper](https://aclanthology.org/2026.findings-acl.1171/)] <br>
     Xukai Wang, Xuanbo Liu, Mingrui Chen, Haitian Zhong, Xuanlin Yang, Bohan Zeng, Jinbo Hu, Hao Liang, Junbo Niu, Xuchen Li, Ruitao Wu, Ruichuan An, Yang Shi, Liu Liu, Qiang Liu, **Wentao Zhang<sup>#</sup>**, et al.<br>
-    ***Findings of ACL 2026***.
+    ***ACL 2026 Findings, pp. 23387–23411***.
 
-10. *Training Verifier to Assessing Complex Real-World Tool-Use Trajectories.* <br>
+10. *Training Verifier to Assessing Complex Real-World Tool-Use Trajectories.* [[Paper](https://aclanthology.org/2026.findings-acl.1647/)] <br>
     Linzhuang Sun, Mingyang Chen, Hao Liang, Tianpeng Li, ZhouYijie, Chenzheng Zhu, Tianyu Guo, Huanyao Zhang, Jingxuan Wei, Bihui Yu, Fan Yang, **Wentao Zhang<sup>#</sup>**<br>
-    ***Findings of ACL 2026***.
+    ***ACL 2026 Findings, pp. 32922–32936***.
 
-11. *Rethinking Text-to-SQL: Dynamic Multi-turn SQL Interaction for Real-world Database Exploration.* <br>
-    Linzhuang Sun, Tianyu Guo, Hao Liang, Ruitong Liu, Yuying Li, Qifeng Cai, Jingxuan Wei, Yuchen Wu, Bihui Yu, Xiangxiang Zhang, **Wentao Zhang<sup>#</sup>**, Bin CUI<br>
-    ***Findings of ACL 2026***.
-1.  *Text2VectorSQL: Towards a Unified Interface for Vector Search and SQL Queries.*  <br>
-Zhengren Wang, Dongwen Yao, Bozhou Li, Dongsheng Ma, Bo Li, Zhiyu Li, Feiyu Xiong, Bin Cui, Linpeng Tang, **Wentao Zhang<sup>#</sup>***<br>
-***ICDE 2026, CCF-A***.
+11. *Rethinking Text-to-SQL: Dynamic Multi-turn SQL Interaction for Real-world Database Exploration.* [[Paper](https://aclanthology.org/2026.findings-acl.1654/)] <br>
+    Linzhuang Sun, Tianyu Guo, Hao Liang, Ruitong Liu, Yuying Li, Qifeng Cai, Jingxuan Wei, Yuchen Wu, Bihui Yu, Xiangxiang Zhang, **Wentao Zhang<sup>#</sup>**, Bin CUI<sup>#</sup><br>
+    ***ACL 2026 Findings, pp. 33047–33069***.
 
-1.  *Text2SQL-Flow: A Robust SQL-Aware Data Augmentation Framework for Text-to-SQL.*  <br>
-Qifeng Cai, Hao Liang, Chang Xu, Tao Xie, **Wentao Zhang<sup>#</sup>**, Bin Cui<br>
-***ICDE 2026, CCF-A***.
+1.  *Text2VectorSQL: Towards a Unified Interface for Vector Search and SQL Queries.* [[Paper](https://doi.org/10.1109/ICDE65706.2026.00109)] <br>
+Zhengren Wang, Dongwen Yao, Bozhou Li, Dongsheng Ma, Bo Li, Zhiyu Li, Feiyu Xiong, Bin Cui, Linpeng Tang, **Wentao Zhang<sup>#</sup>**<br>
+***ICDE 2026, pp. 1406–1419, CCF-A***.
 
-1.  *QA-GraphRAG: Query-Adaptive Plug-and-Play Retrieval Integration for Graph-based Retrieval-Augmented Generation.*  <br>
+1.  *Text2SQL-Flow: A Robust SQL-Aware Data Augmentation Framework for Text-to-SQL.* [[Paper](https://doi.org/10.1109/icde65706.2026.00267)] <br>
+Qifeng Cai, Hao Liang, Chang Xu, Tao Xie, **Wentao Zhang<sup>#</sup>**, Bin Cui<sup>#</sup><br>
+***ICDE 2026, pp. 3308–3321, CCF-A***.
+
+1.  *QA-GraphRAG: Query-Adaptive Plug-and-Play Retrieval Integration for Graph-based Retrieval-Augmented Generation.* [[Paper](https://doi.org/10.14778/3819518.3819546)] <br>
 Zeang Sheng, Ruihong Sun, Jiahao Xu, Hanmei Luo, Peng Chen, **Wentao Zhang<sup>#</sup>**, Bin CUI<sup>#</sup><br>
-***VLDB 2026, CCF-A***.
+***PVLDB 19(9), 2224–2233 (2026), CCF-A***.
 
-1.  *VABench: A Comprehensive Benchmark for Audio-Video Generation.*  <br>
+1.  *VABench: A Comprehensive Benchmark for Audio-Video Generation.* [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Hua_VABench_A_Comprehensive_Benchmark_for_Audio-Video_Generation_CVPR_2026_paper.html)] <br>
 Daili Hua, Xizhi Wang, Bohan Zeng, Xinyi Huang, Hao Liang, Junbo Niu, Xinlong Chen, Quanqing Xu, **Wentao Zhang<sup>#</sup>**<br>
-***CVPR 2026, CCF-A***.
+***CVPR 2026 Main Conference, pp. 23345–23355, CCF-A***.
 
-1.  *Scone: Bridging Composition and Distinction in Subject-Driven Image Generation via Unified Understanding-Generation Modeling.*  <br>
+1.  *Scone: Bridging Composition and Distinction in Subject-Driven Image Generation via Unified Understanding-Generation Modeling.* [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Scone_Bridging_Composition_and_Distinction_in_Subject-Driven_Image_Generation_via_CVPR_2026_paper.html)] <br>
 Yuran Wang, Bohan Zeng, Chengzhuo Tong, Wenxuan Liu, Yang Shi, Xiaochen Ma, Hao Liang, Yuanxing Zhang, **Wentao Zhang<sup>#</sup>**<br>
-***CVPR 2026, CCF-A***.
+***CVPR 2026 Main Conference, pp. 7773–7783, CCF-A***.
 
-1.  *Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation.*  <br>
-Yiwen Tang, Ziyu Guo, Kaixin Zhu, Renrui Zhang, Qizhi Chen, Dongzhi Jiang, Junli Liu, Bohan Zeng, Haoming Song, Delin Qu, Tianyi Bai, Dan Xu, Wentao Zhang, Bin Zhao<br>
-***CVPR 2026, CCF-A***.
+1.  *Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation.* [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Are_We_Ready_for_RL_in_Text-to-3D_Generation_A_Progressive_CVPR_2026_paper.html)] <br>
+Yiwen Tang, Ziyu Guo, Kaixin Zhu, Renrui Zhang, Qizhi Chen, Dongzhi Jiang, Junli Liu, Bohan Zeng, Haoming Song, Delin Qu, Tianyi Bai, Dan Xu, Wentao Zhang<sup>#</sup>, Bin Zhao<sup>#</sup><br>
+***CVPR 2026 Main Conference, pp. 3197–3207, CCF-A***.
 
-1.  *UniMERNet: A Universal Network for Real-World Mathematical Expression Recognition.*  <br>
-Zhuangcheng Gu, Guang Liang, Bin Wang, Zhiyuan Zhao, Qintong Zhang, Weijia Li, Chao Xu, Bo Zhang, Botian Shi, Jiang Wu, Wentao Zhang, Conghui He<br>
-***CVPR 2026, CCF-A***.
+1.  *UniMERNet: A Universal Network for Real-World Mathematical Expression Recognition.* [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_UniMERNet_A_Universal_Network_for_Real-World_Mathematical_Expression_Recognition_CVPR_2026_paper.html)] <br>
+Zhuangcheng Gu, Guang Liang, Bin Wang, Zhiyuan Zhao, Qintong Zhang, Weijia Li, Chao Xu, Bo Zhang, Botian Shi, Jiang Wu, Wentao Zhang<sup>#</sup>, Conghui He<sup>#</sup><br>
+***CVPR 2026 Main Conference, pp. 34106–34115, CCF-A***.
 
-1.  *VCU-Bridge: Hierarchical Visual Connotation Understanding via Semantic Bridging.*  <br>
+1.  *VCU-Bridge: Hierarchical Visual Connotation Understanding via Semantic Bridging.* [[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_VCU-Bridge_Hierarchical_Visual_Connotation_Understanding_via_Semantic_Bridging_CVPR_2026_paper.html)] <br>
 Ming Zhong, Yuanlei Wang, Liuzhou Zhang, Ruichuan An, Renrui Zhang, Hao Liang, Ming Lu, Ying Shen, **Wentao Zhang<sup>#</sup>**<br>
-***CVPR 2026, CCF-A***.
+***CVPR 2026 Main Conference, pp. 26187–26197, CCF-A***.
 
 1.  *Learning What Reinforcement Learning Can't: Interleaved Online Fine-Tuning for Hardest Questions.*  <br>
 Lu Ma, Hao Liang, Meiyi Qiang, Lexiang Tang, Xiaochen Ma, Zhen Hao Wong, Junbo Niu, Chengyu Shen, Runming He, Yanhao Li,  **Wentao Zhang<sup>#</sup>**, Bin CUI<br>
@@ -239,29 +408,29 @@ Zhengwei Tao, Jialong Wu, Wenbiao Yin, Pu Wu, Junkai Zhang, Baixuan Li, Haiyang 
 Bozhou Li, Xinda Xue, Sihan Yang, Yang Shi, Xinlong Chen, Yushuo Guan, Yuanxing Zhang, **Wentao Zhang<sup>#</sup>**<br>
 ***ICLR 2026, CCF-A***.
 
-1.  *Med-R2: Crafting Trustworthy LLM Physicians through Retrieval and Reasoning of Evidence-Based Medicine.*  <br>
+1.  *Med-R²: Crafting Trustworthy LLM Physicians via Retrieval and Reasoning of Evidence-Based Medicine.* [[Paper](https://doi.org/10.1145/3774904.3792076)] <br>
 Keer Lu, Zheng Liang, Da Pan, Shusen Zhang, Xin Wu, Weipeng Chen, Zenan Zhou, Guosheng Dong, Bin Cui, **Wentao Zhang<sup>#</sup>**<br>
-***WWW 2026, CCF-A***.
+***The Web Conference (WWW) 2026, pp. 1864–1875, CCF-A***.
 
-1.  *LoVR: A Benchmark for Long Video Retrieval in Multimodal Contexts.*  <br>
+1.  *LoVR: A Benchmark for Long Video Retrieval in Multimodal Contexts.* [[Paper](https://doi.org/10.1145/3774904.3792099)] <br>
 Qifeng Cai, Hao Liang, Hejun Dong, Meiyi Qiang, Ruichuan An, Zhaoyang Han, Zhengzhou Zhu, Bin Cui, **Wentao Zhang<sup>#</sup>**<br>
-***WWW 2026, CCF-A***.
+***The Web Conference (WWW) 2026, pp. 1911–1922, CCF-A***.
 
 1.  *Let's Verify Math Questions Step by Step.*  <br>
 Chengyu Shen, Zhen Hao Wong, Runming He, Hao Liang, Meiyi Qiang, Zimo Meng, Zhengyang Zhao, Bohan Zeng, Zhengzhou Zhu, Bin CUI, Wentao Zhang<br>
 ***SIGKDD 2026, CCF-A***.
 
-1.  *RARE: Retrieval-Augmented Reasoning Modeling.*  <br>
+1.  *RARE: Retrieval-Augmented Reasoning Modeling.* [[Paper](https://doi.org/10.1145/3770855.3817899)] <br>
 Zhengren Wang, Jiayang Yu, Dongsheng Ma, Zhe Chen, Yu Wang, Zhiyu Li, Feiyu Xiong, Yanfeng Wang, Weinan E, Linpeng Tang, **Wentao Zhang<sup>#</sup>**<br>
-***SIGKDD 2026, CCF-A***.
+***SIGKDD 2026 Research Track, pp. 5220–5231, CCF-A***.
 
-1.  *Dripper: Token-Efficient Main HTML Extraction with a Lightweight LM.*  <br>
+1.  *Dripper: Token-Efficient Main HTML Extraction with a Lightweight LM.* [[Paper](https://doi.org/10.1145/3770855.3817915)] <br>
 Mengjie Liu, Jiahui Peng, Wenchang Ning, Pei Chu, Qiu Jiantao, Ren Ma, He Zhu, Rui Min, Lindong Lu, Linfeng Hou, Kaiwen Liu, Yuan Qu, Zhenxiang Li, Chao Xu, Zhongying Tu, **Wentao Zhang<sup>#</sup>**, Conghui He<sup>#</sup><br>
-***SIGKDD 2026, CCF-A***.
+***SIGKDD 2026 Research Track, pp. 3258–3269, CCF-A***.
 
-1.  *ProfiliTable: Profiling-Driven Tabular Data Processing via Agentic Workflows.*  <br>
+1.  *ProfiliTable: Profiling-Driven Tabular Data Processing via Agentic Workflows.* [[Paper](https://doi.org/10.1145/3770855.3817982)] <br>
 Wei Liu, Yang Gu, Xi Yan, Zihan Nan, Beicheng Xu, Keyao Ding, Bin CUI, **Wentao Zhang<sup>#</sup>**<br>
-***SIGKDD 2026, CCF-A***.
+***SIGKDD 2026 Research Track, pp. 3306–3317, CCF-A***.
 
 1.  *VerifyBench: A Systematic Benchmark for Evaluating Reasoning Verifiers Across Domains.*  <br>
 Xuzhao Li, Xuzhao_Li1, Xuchen Li, Shiyu Hu, Yongzhen Guo, **Wentao Zhang<sup>#</sup>**<br>

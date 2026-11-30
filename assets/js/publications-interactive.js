@@ -144,11 +144,11 @@
 
   function normalize(text) {
     return (text || "")
+      .normalize("NFKC")
       .toLowerCase()
       .replace(/<[^>]+>/g, " ")
       .replace(/&[a-z0-9#]+;/g, " ")
-      .replace(/[^a-z0-9#+]+/g, " ")
-      .replace(/\s+/g, " ")
+      .replace(/[^\p{L}\p{N}#+]+/gu, " ")
       .trim();
   }
 

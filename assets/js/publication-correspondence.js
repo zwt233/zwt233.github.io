@@ -8,7 +8,7 @@ var publicationCorrespondence = {
     "wentaoCorresponding": false,
     "basis": "homepage-owner-confirmed-not-corresponding",
     "lastAuthorsByEntry": {
-      "2027|ESWA 2027": {
+      "2027|Expert Systems with Applications (ESWA) 332, Article 133466 (2027)": {
         "name": "Jiawei Jiang",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -62,7 +62,7 @@ var publicationCorrespondence = {
     "basis": "author-provided-last-two-author-rule",
     "authorPositionFromEnd": 2,
     "lastAuthorsByEntry": {
-      "2026|Findings of EMNLP 2026": {
+      "2026|Findings of EMNLP 2026, pp. 20445–20470": {
         "name": "Zhonghai Wu",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -164,7 +164,7 @@ var publicationCorrespondence = {
     "basis": "author-provided-last-two-author-rule",
     "authorPositionFromEnd": 2,
     "lastAuthorsByEntry": {
-      "2026|CVPR 2026, CCF-A": {
+      "2026|CVPR 2026 Main Conference, pp. 3197–3207, CCF-A": {
         "name": "Bin Zhao",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -176,7 +176,7 @@ var publicationCorrespondence = {
     "basis": "author-provided-last-two-author-rule",
     "authorPositionFromEnd": 2,
     "lastAuthorsByEntry": {
-      "2026|CVPR 2026, CCF-A": {
+      "2026|CVPR 2026 Main Conference, pp. 34106–34115, CCF-A": {
         "name": "Conghui He",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -398,7 +398,7 @@ var publicationCorrespondence = {
   "sasbenchafinegrainedbenchmarkforevaluatingshortanswerscoringwithlargelanguagemodels": {
     "title": "SAS-bench: A fine-grained benchmark for evaluating short answer scoring with large language models",
     "lastAuthorsByEntry": {
-      "2026|Neural Networks 2026": {
+      "2026|Neural Networks 203, Article 109199 (2026)": {
         "name": "Bin Cui",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -407,7 +407,7 @@ var publicationCorrespondence = {
   "leashadaptivelengthpenaltyandrewardshapingforefficientlargereasoningmodel": {
     "title": "LEASH: Adaptive Length Penalty and Reward Shaping for Efficient Large Reasoning Model",
     "lastAuthorsByEntry": {
-      "2026|ACL 2026, CCF-A": {
+      "2026|ACL 2026 Main Conference, pp. 2846–2856, CCF-A": {
         "name": "Guibo Luo",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -416,7 +416,7 @@ var publicationCorrespondence = {
   "chartversescalingchartreasoningviareliableprogrammaticsynthesisfromscratch": {
     "title": "ChartVerse: Scaling Chart Reasoning via Reliable Programmatic Synthesis from Scratch",
     "lastAuthorsByEntry": {
-      "2026|ACL 2026, CCF-A": {
+      "2026|ACL 2026 Main Conference, pp. 7551–7577, CCF-A": {
         "name": "Lijun Wu",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -425,7 +425,7 @@ var publicationCorrespondence = {
   "rethinkingtexttosqldynamicmultiturnsqlinteractionforrealworlddatabaseexploration": {
     "title": "Rethinking Text-to-SQL: Dynamic Multi-turn SQL Interaction for Real-world Database Exploration",
     "lastAuthorsByEntry": {
-      "2026|Findings of ACL 2026": {
+      "2026|ACL 2026 Findings, pp. 33047–33069": {
         "name": "Bin CUI",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -434,7 +434,7 @@ var publicationCorrespondence = {
   "text2sqlflowarobustsqlawaredataaugmentationframeworkfortexttosql": {
     "title": "Text2SQL-Flow: A Robust SQL-Aware Data Augmentation Framework for Text-to-SQL",
     "lastAuthorsByEntry": {
-      "2026|ICDE 2026, CCF-A": {
+      "2026|ICDE 2026, pp. 3308–3321, CCF-A": {
         "name": "Bin Cui",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -1184,7 +1184,7 @@ var publicationCorrespondence = {
   "xverifyefficientanswerverifierforreasoningmodelevaluations": {
     "title": "xVerify: Efficient Answer Verifier for Reasoning Model Evaluations",
     "lastAuthorsByEntry": {
-      "2026|Findings of EMNLP 2026": {
+      "2026|Findings of EMNLP 2026, pp. 3335–3371": {
         "name": "Zhiyu Li",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -1193,7 +1193,7 @@ var publicationCorrespondence = {
   "towardsautomatedkernelgenerationintheeraofllms": {
     "title": "Towards Automated Kernel Generation in the Era of LLMs",
     "lastAuthorsByEntry": {
-      "2026|IJCAI-ECAI 2026, Survey Track": {
+      "2026|IJCAI–ECAI 2026 Survey Track, pp. 8069–8077": {
         "name": "Yonghua Lin",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -1202,7 +1202,7 @@ var publicationCorrespondence = {
   "retrievalaugmentedgenerationforaigeneratedcontentasurvey": {
     "title": "Retrieval-Augmented Generation for AI-Generated Content: A Survey",
     "lastAuthorsByEntry": {
-      "2026|Data Science and Engineering 2026": {
+      "2026|Data Science and Engineering 11(1), 1–29 (2026)": {
         "name": "Bin Cui",
         "basis": "homepage-owner-provided-last-author-rule"
       }
@@ -1340,5 +1340,12 @@ var publicationCorrespondence = {
     "basis": "homepage-owner-2026-09-25-author-position-rule",
     "authorPositionFromEnd": 1,
     "source": "https://openreview.net/forum?id=TG4XUYItHE"
+  },
+  "efficientdistributedminibatchgnntrainingwithdecentralizedbatchprocessing": {
+    "title": "Efficient Distributed Mini-Batch GNN Training With Decentralized Batch Processing",
+    "confirmedCorrespondingAuthors": [
+      "Yingxia Shao"
+    ],
+    "source": "https://lihongzheng.duolife.cc/"
   }
 };
