@@ -4,26 +4,26 @@
   "source": "flagcounter-history",
   "host": "zwt233.github.io",
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-16T05:56:49.392Z",
-  "updatedLabel": "12-16 13:56",
+  "generatedAt": "2026-12-16T16:31:00.330Z",
+  "updatedLabel": "12-17 00:31",
   "detailsUrl": "https://flagcounter.com/more30/z9BD",
   "periods": {
     "today": {
       "label": "Today",
-      "pageviews": 23,
-      "visits": 18,
-      "date": "2026-12-16"
+      "pageviews": 130,
+      "visits": 107,
+      "date": "2026-12-17"
     },
     "month": {
       "label": "This month",
-      "pageviews": 1570,
-      "visits": 1074,
+      "pageviews": 1677,
+      "visits": 1163,
       "days": 16
     },
     "total": {
       "label": "Total",
-      "pageviews": 17990,
-      "visits": 13110
+      "pageviews": 18097,
+      "visits": 13199
     }
   },
   "message": "Pageviews are generated from FlagCounter History using the Flag Counter Views column."
