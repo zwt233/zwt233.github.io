@@ -1316,16 +1316,10 @@ var publicationCorrespondence = {
   },
   "mmfinereasonclosingthemultimodalreasoninggapviaopendatacentricmethods": {
     "title": "MMFineReason: Closing the Multimodal Reasoning Gap via Open Data-Centric Methods",
-    "wentaoCorresponding": true,
-    "basis": "homepage-owner-2026-09-25-author-position-rule",
-    "authorPositionFromEnd": 2,
-    "source": "https://openreview.net/forum?id=Z3ctdgrbBf",
-    "lastAuthorsByEntry": {
-      "2026|NeurIPS 2026, Evaluations and Datasets Track, Poster": {
-        "name": "Lijun Wu",
-        "basis": "homepage-owner-provided-co-corresponding-rule"
-      }
-    }
+    "confirmedCorrespondingAuthors": [
+      "Lijun Wu"
+    ],
+    "source": "https://openreview.net/pdf?id=Z3ctdgrbBf"
   },
   "k12kgraphacurriculumalignedknowledgegraphforbenchmarkingandtrainingeducationalllms": {
     "title": "K12-KGraph: A Curriculum-Aligned Knowledge Graph for Benchmarking and Training Educational LLMs",

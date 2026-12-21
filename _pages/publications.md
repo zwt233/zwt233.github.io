@@ -26,6 +26,30 @@ author_profile: true
 
 2027
 ====
+1.  *OmniaBench: Benchmarking General AI Agents Across Diverse Scenarios.* [[OpenReview](https://openreview.net/forum?id=ca865DhnmA)] [[Preprint](https://arxiv.org/abs/2607.14989)] <br>
+    Chengyu Shen<sup>&#42;</sup>, Yujie Fu<sup>&#42;</sup>, Gangtao Xin<sup>&#42;</sup>, Yanheng Hou, Wenlong Fei, Guojie Zhu, Jiawei Li, Hongcheng Gao, Runming He, Zhen Hao Wong, Meiyi Qiang, Hao Liang, Zhao Cao, Hao Jiang, Chong Chen<sup>#</sup>, **Wentao Zhang<sup>#</sup>**<br>
+    ***ICLR 2027, accepted***.
+
+1.  *BrowseComp-V³: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents.* [[OpenReview](https://openreview.net/forum?id=sWeIACQ9IK)] <br>
+    Huanyao Zhang, Jiepeng Zhou, Bo Li, Bowen Zhou, Yanzhe Shan, Haishan Lu, Zhiyong Cao, Jiaoyang Chen, Yuqian Han, Zinan Sheng, Zhengwei Tao, Hao Liang, Jialong Wu, Yuanpeng He, Jiaye Lin, Qintong Zhang, Guochen Yan, Runhao Zhao, Zhengpin Li, Xiaohan Yu, Lang Mei, Chong Chen<sup>#</sup>, **Wentao Zhang<sup>#</sup>**, Bin Cui<sup>#</sup><br>
+    ***ICLR 2027, accepted***.
+
+1.  *ACE: Lifting Data Attribution from Samples to Clusters via Intrinsic Gradient Similarity.* [[OpenReview](https://openreview.net/forum?id=6wGCmRrlUF)] <br>
+    Rongyi Yu, Hao Liang, Mingrui Chen, Weile Chen, Xinran Gu, Runming He, Ruitong Liu, Lydell Huang, **Wentao Zhang<sup>#</sup>**<br>
+    ***ICLR 2027, accepted***.
+
+1.  *Execute–Verify–Commit: Action-level Verification for Long-Horizon Agents.* [[OpenReview](https://openreview.net/forum?id=lYdjPNeLFn)] <br>
+    Zhaoyang Han, Daoyuan Chen, Zhenqing Ling, Weirui Kuang, Liuyi Yao, Zhou Liu, Fengrui Zhang, Yaliang Li, **Wentao Zhang<sup>#</sup>**<br>
+    ***ICLR 2027, accepted***.
+
+1.  *MC-LLaVA: Multi-Concept Personalized Vision-Language Model.* [[Preprint](https://arxiv.org/abs/2411.11706)] [[Code](https://github.com/arctanxarc/MC-LLaVA)] <br>
+    Ruichuan An, Sihan Yang, Renrui Zhang, Ming Lu, Tianyi Jiang, Kai Zeng, Yulin Luo, Jiajun Cao, Hao Liang, Ziyu Guo, Ying Chen, Qi She, **Wentao Zhang<sup>#</sup>**<br>
+    ***AAAI 2027, Main Technical Track, accepted***.
+
+1.  *DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents.* [[Preprint](https://arxiv.org/abs/2608.01827)] <br>
+    Huanyao Zhang<sup>&#42;</sup>, Jiepeng Zhou<sup>&#42;</sup>, Runhao Zhao<sup>&#42;</sup>, Yanzhe Shan, Jiaoyang Chen, Bowen Zhou, Bo Li, Fang Wang, Jialong Wu, Zhengwei Tao, Lang Mei, Xiaohan Yu, Liyan Liu, Chong Chen<sup>#</sup>, **Wentao Zhang<sup>#</sup>**<br>
+    ***AAAI 2027, Main Technical Track, accepted***.
+
 1.  *Fine-Grained Seed Quality-Aware Unsupervised Multimodal Entity Alignment Method（细粒度种子质量感知的无监督多模态实体对齐方法）.* [[Paper](https://rjxb.alljournals.cn/jos/article/abstract/7796)] <br>
     Runhao Zhao, Zhongjing Zhou, Weixin Zeng<sup>#</sup>, Zhengpin Li, **Wentao Zhang<sup>#</sup>**, Jiuyang Tang, Xiang Zhao<br>
     ***软件学报 / Journal of Software 38(3) (2027), published online November 11, 2026***.
@@ -42,9 +66,9 @@ author_profile: true
     Zihan Nan, Yang Gu, Wei Liu, Xi Yan, Zhou Liu, Hao Liang, **Wentao Zhang<sup>#</sup>**<br>
     ***ICDE 2027, Research Track, CCF-A***.
 
-1.  *DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI.* [[Preprint](https://arxiv.org/abs/2512.16676)] <br>
-    Hao Liang, Xiaochen Ma, Zhou Liu, Zhen Hao Wong, Zhengyang Zhao, Zimo Meng, Runming He, Chengyu Shen, Qifeng Cai, Zhaoyang Han, Meiyi Qiang, Yalin Feng, Tianyi Bai, Zewei Pan, Ziyi Guo, Yizhen Jiang, Jingwen Deng, Qijie You, Peichao Lai, Tianyu Guo, Chi Hsu Tsai, Hengyi Feng, Rui Hu, Wenkai Yu, Junbo Niu, Bohan Zeng, Ruichuan An, Lu Ma, Jihao Huang, Yaowei Zheng, Conghui He, Linpeng Tang, Bin Cui, Weinan E, **Wentao Zhang<sup>#</sup>**<br>
-    ***ACM SIGMOD 2027, accepted · PACMMOD 4(6), Article 331, scheduled for December 2026, CCF-A***.
+1.  *DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI.* [[Paper](https://doi.org/10.1145/3856326)] [[Preprint](https://arxiv.org/abs/2512.16676)] [[Code](https://github.com/OpenDCAI/DataFlow)] <br>
+    Xiaochen Ma<sup>&#42;</sup>, Hao Liang<sup>&#42;</sup>, Zhou Liu<sup>&#42;</sup>, Zhen Hao Wong<sup>&#42;</sup>, Zhengyang Zhao<sup>&#42;</sup>, Zimo Meng<sup>&#42;</sup>, Runming He<sup>&#42;</sup>, Chengyu Shen<sup>&#42;</sup>, Qifeng Cai<sup>&#42;</sup>, Zhaoyang Han<sup>&#42;</sup>, Meiyi Qiang<sup>&#42;</sup>, Yalin Feng<sup>&#42;</sup>, Tianyi Bai<sup>&#42;</sup>, Zewei Pan, Ziyi Guo, Yizhen Jiang, Jingwen Deng, Qijie You, Peichao Lai, Tianyu Guo, Chi Hsu Tsai, Hengyi Feng, Junzhu Liang, Rui Hu, Wenkai Yu, Junbo Niu, Bohan Zeng, Ruichuan An, Lu Ma, Jihao Huang, Yaowei Zheng, Conghui He, Linpeng Tang, Bin Cui, Weinan E, **Wentao Zhang<sup>#</sup>**<br>
+    ***ACM SIGMOD 2027 · PACMMOD 4(6), Article 331, pp. 1–28 (2026), CCF-A***.
 
 1.  *Retrofitting Temporal GNN Training with Decoder-Only Transformers on Large-Scale Graphs.* [[Paper](https://doi.org/10.1016/j.eswa.2026.133466)] <br>
     Qiang Huang, Ke Liu, Liang Deng, Xiao Yan, Chuang Hu, Quanqing Xu, **Wentao Zhang**, Jiawei Jiang<sup>#</sup><br>
@@ -56,6 +80,10 @@ author_profile: true
 
 2026
 ====
+1.  *Hierarchical Compression for Efficient and Scalable Graph Neural Network Training.* <br>
+    Zheng Chen, Feng Zhang, Yifei Xia, **Wentao Zhang**, Xiaowei Zhu, Wenguang Chen, Xiaoyong Du, Jidong Zhai<br>
+    ***IEEE TKDE, Regular Paper, accepted 2026***.
+
 1.  *Efficient Distributed Mini-Batch GNN Training With Decentralized Batch Processing.* [[Paper](https://doi.org/10.1109/TKDE.2026.3721629)] <br>
     Hongzheng Li<sup>&#42;</sup>, Siyu Lou<sup>&#42;</sup>, Yingxia Shao<sup>#</sup>, Yawen Li, Lixing Zhang, Hongbo Yin, **Wentao Zhang**<br>
     ***IEEE TKDE 38(11), 7430–7444 (2026)***.
@@ -116,67 +144,67 @@ author_profile: true
     Zhengyang Zhao, Lu Ma, Yizhen Jiang, Xiaochen Ma, Zimo Meng, Chengyu Shen, Lexiang Tang, Haoze Sun, Peng Pei, **Wentao Zhang<sup>#</sup>**<br>
     ***Findings of EMNLP 2026, pp. 27215–27230***.
 
-1.  *SteerVTE: Seamless Video Text Editing with Style and Glyph Control.* <br>
+1.  *SteerVTE: Seamless Video Text Editing with Style and Glyph Control.* [[OpenReview](https://openreview.net/forum?id=vMuUnsiZxf)] <br>
     Kai Zeng, Moran Li, Zhengwei Wang, Yingchen Yu, Yiheng Lin, Ruichuan An, Ming Lu, Qi She, **Wentao Zhang<sup>#</sup>**<br>
     ***NeurIPS 2026, Main Track, Poster***.
 
-1.  *LatentOmni: Rethinking Omni-Modal Understanding via Unified Audio-Visual Latent Reasoning.* <br>
+1.  *LatentOmni: Rethinking Omni-Modal Understanding via Unified Audio-Visual Latent Reasoning.* [[OpenReview](https://openreview.net/forum?id=hEYx8OEE6v)] <br>
     Yifan Dai, zhenhua wu, Bohan Zeng, Daili Hua, Jialing Liu, Bozhou Li, Yuran Wang, Chengzhuo Tong, Hao Liang, Xiaochen Ma, Junbo Niu, Tianyu Guo, Yang Shi, Yue Ding, Yiyan Ji, Bingyin Mei, Yushuo Guan, Yuanxing Zhang, Pengfei Wan, Fangcheng Fu, **Wentao Zhang<sup>#</sup>**<br>
     ***NeurIPS 2026, Main Track, Poster***.
 
-1.  *Semantic Routing: Exploring Multi-Layer LLM Feature Weighting for Diffusion Transformers.* <br>
+1.  *Semantic Routing: Exploring Multi-Layer LLM Feature Weighting for Diffusion Transformers.* [[OpenReview](https://openreview.net/forum?id=bRpXPKp716)] <br>
     Bozhou Li, Yushuo Guan, Haolin Li, Bohan Zeng, Yiyan Ji, Yue Ding, Pengfei Wan, Kun Gai, Yuanxing Zhang, **Wentao Zhang<sup>#</sup>**<br>
     ***NeurIPS 2026, Main Track, Poster***.
 
-1.  *AgenticOCR: Parsing Only What You Need for Efficient Retrieval-Augmented Generation.* <br>
+1.  *AgenticOCR: Parsing Only What You Need for Efficient Retrieval-Augmented Generation.* [[OpenReview](https://openreview.net/forum?id=NtBkgEhEww)] <br>
     Zhengren Wang, Dongsheng Ma, Huaping Zhong, Jiayu Li, Yijie Wang, Tianyao He, **Wentao Zhang**, Bin Wang, Conghui He<br>
     ***NeurIPS 2026, Main Track, Poster***.
 
-1.  *UNICOM: Unified Multimodal Modeling via Compressed Continuous Semantic Representations.* <br>
+1.  *UNICOM: Unified Multimodal Modeling via Compressed Continuous Semantic Representations.* [[OpenReview](https://openreview.net/forum?id=0iUmETfbJj)] <br>
     Yaqi Zhao, Wang Lin, Zijian Zhang, Miles Yang, Zhao Zhong, Liefeng Bo, Jingyuan Chen, **Wentao Zhang<sup>#</sup>**<br>
     ***NeurIPS 2026, Main Track, Poster***.
 
-1.  *MaPP: A Unified Marginalized Posterior-Predictive Framework for Data-Efficient RLVR.* <br>
+1.  *MaPP: A Unified Marginalized Posterior-Predictive Framework for Data-Efficient RLVR.* [[OpenReview](https://openreview.net/forum?id=JPWppGw2ut)] <br>
     Yangyang Ren, Haodong Zhu, Sheng Xu, Yanjing Li, Nikolai Yu. Zolotykh, **Wentao Zhang<sup>#</sup>**, Baochang Zhang<sup>#</sup><br>
     ***NeurIPS 2026, Main Track, Poster***.
 
-1.  *Sync-R1: Bridging Understanding and Generation for Personalized Reasoning via Co-operative Reinforcement Learning.* [[Paper](https://neurips.cc/virtual/2026/loc/sydney/poster/152486)] <br>
+1.  *Sync-R1: Bridging Understanding and Generation for Personalized Reasoning via Co-operative Reinforcement Learning.* [[OpenReview](https://openreview.net/forum?id=SkKUoQjWc7)] [[Poster](https://neurips.cc/virtual/2026/loc/sydney/poster/152486)] <br>
     Zijun Shen, Ruichuan An, Sihan Yang, Ziyu Guo, Hao Liang, Ming Lu, Renrui Zhang, **Wentao Zhang<sup>#</sup>**<br>
     ***NeurIPS 2026, Main Track, Poster***.
 
-1.  *Training with Harness: On-Policy Harness Self-Distillation for Complex Reasoning.* [[Paper](https://neurips.cc/virtual/2026/loc/sydney/poster/149380)] <br>
+1.  *Training with Harness: On-Policy Harness Self-Distillation for Complex Reasoning.* [[OpenReview](https://openreview.net/forum?id=qUygKjKWMJ)] [[Poster](https://neurips.cc/virtual/2026/loc/sydney/poster/149380)] <br>
     Zhengyang Zhao, Lu Ma, **Wentao Zhang<sup>#</sup>**<br>
     ***NeurIPS 2026, Main Track, Poster***.
 
-1.  *MinerU2.5-Pro: Pushing the Limit of Document Parsing via a Calibrated Evaluation-Data Flywheel.* <br>
+1.  *MinerU2.5-Pro: Pushing the Limit of Document Parsing via a Calibrated Evaluation-Data Flywheel.* [[OpenReview](https://openreview.net/forum?id=JfJ4tqahba)] <br>
     Bin Wang, Tianyao He, Linke Ouyang, Fan Wu, Zhiyuan Zhao, Tao Chu, Yuan Qu, Zhenjiang Jin, Weijun Zeng, Ziyang Miao, Bangrui Xu, Junbo Niu, Wei Li, Mengzhang Cai, Qiu Jiantao, Qintong Zhang, Dongsheng Ma, Yuefeng Sun, Hejun Dong, Wenzheng Zhang, Jutao Xiao, shi Jia yong, Pengyu Liao, Xiaomeng Zhao, Huaping Zhong, Zhengren Wang, Liqun Wei, Jing Yu, Jie Yang, Shasha Wang, Qianqian Wu, Xuanhe Zhou, Weijia Li, Zhenxiang Li, Zhongying Tu, Jiang Wu, Lijun Wu, Chao Xu, Kai Chen, **Wentao Zhang**, Yu Qiao, Bowen Zhou, Dahua Lin, Conghui He<br>
     ***NeurIPS 2026, Evaluations and Datasets Track, Spotlight***.
 
-1.  *MCPHallu: Benchmarking Reasoning, Execution, and Memory Hallucinations in MCP Agents.* <br>
+1.  *MCPHallu: Benchmarking Reasoning, Execution, and Memory Hallucinations in MCP Agents.* [[OpenReview](https://openreview.net/forum?id=6XKGOgVQft)] <br>
     Yizhen Jiang, Haowei Guo, Tianyi Bai, Zengjie Hu, Lu Ma, Zhengyang Zhao, Haoze Sun, Peng Pei, **Wentao Zhang<sup>#</sup>**<br>
     ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
 
-1.  *DataFlex: A Unified Benchmark and Evaluation Platform for Data-Centric Training of Large Language Models.* <br>
+1.  *DataFlex: A Unified Benchmark and Evaluation Platform for Data-Centric Training of Large Language Models.* [[OpenReview](https://openreview.net/forum?id=Uaf41CPesH)] <br>
     Hao Liang, Zhengyang Zhao, Mingrui Chen, Meiyi Qiang, Lu Ma, Rongyi YU, Hengyi Feng, Shixuan Sun, Zimo Meng, Xiaochen Ma, Xuanlin Yang, Qifeng Cai, Ruichuan An, Bohan Zeng, Zhen Hao Wong, Chengyu Shen, Runming He, ZhaoYang Han, Yaowei Zheng, Fangcheng Fu, Conghui He, Bin CUI, Zhiyu li, Weinan E, **Wentao Zhang<sup>#</sup>**<br>
     ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
 
-1.  *ProtGlycanDock: Towards Accurate Protein-Glycan Docking with Tailored Dataset, Benchmark and Model.* <br>
+1.  *ProtGlycanDock: Towards Accurate Protein-Glycan Docking with Tailored Dataset, Benchmark and Model.* [[OpenReview](https://openreview.net/forum?id=90gsNmRJos)] <br>
     Minghao Xu, Jiaze Song, Jinyu Wang, **Wentao Zhang<sup>#</sup>**<br>
     ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
 
-1.  *FLARE: Full-Modality Long-Video Audiovisual Retrieval Benchmark with User-Simulated Queries.* <br>
+1.  *FLARE: Full-Modality Long-Video Audiovisual Retrieval Benchmark with User-Simulated Queries.* [[OpenReview](https://openreview.net/forum?id=VwiAEEv0xh)] <br>
     Qijie You, Hao Liang, Mingrui Chen, Bohan Zeng, Meiyi Qiang, Zhen Hao Wong, **Wentao Zhang<sup>#</sup>**<br>
     ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
 
-1.  *MMFineReason: Closing the Multimodal Reasoning Gap via Open Data-Centric Methods.* <br>
-    Honglin Lin, Zheng Liu, Yun Zhu, Chonghan Qin, Juekai Lin, Xiaoran Shang, Conghui He, Bin CUI, **Wentao Zhang<sup>#</sup>**, Lijun Wu<sup>#</sup><br>
+1.  *MMFineReason: Closing the Multimodal Reasoning Gap via Open Data-Centric Methods.* [[OpenReview](https://openreview.net/forum?id=Z3ctdgrbBf)] <br>
+    Honglin Lin<sup>&#42;</sup>, Yun Zhu<sup>&#42;</sup>, Zheng Liu<sup>&#42;</sup>, Chonghan Qin, Juekai Lin, Xiaoran Shang, Conghui He, Bin Cui, **Wentao Zhang**, Lijun Wu<sup>#</sup><br>
     ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
 
-1.  *K12-KGraph: A Curriculum-Aligned Knowledge Graph for Benchmarking and Training Educational LLMs.* <br>
+1.  *K12-KGraph: A Curriculum-Aligned Knowledge Graph for Benchmarking and Training Educational LLMs.* [[OpenReview](https://openreview.net/forum?id=BrK1BNCYNO)] <br>
     Hao Liang, Qihan Lin, Mingrui Chen, Hengyi Feng, ZhaoYang Han, Xiaochen Ma, Zhen Hao Wong, Meiyi Qiang, Linzhuang Sun, **Wentao Zhang<sup>#</sup>**<br>
     ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
 
-1.  *Slide P2V-Bench: A Cross-Domain Benchmark for Slide-Centric Scientific Paper-to-Presentation Video Generation.* <br>
+1.  *Slide P2V-Bench: A Cross-Domain Benchmark for Slide-Centric Scientific Paper-to-Presentation Video Generation.* [[OpenReview](https://openreview.net/forum?id=TG4XUYItHE)] <br>
     Ligang Huang, Zhou Liu, **Wentao Zhang<sup>#</sup>**<br>
     ***NeurIPS 2026, Evaluations and Datasets Track, Poster***.
 
@@ -204,9 +232,9 @@ author_profile: true
     Bozhou Li, Sihan Wang, Yushuo Guan, Ruichuan An, Xinlong Chen, Yang Shi, Pengfei Wang, **Wentao Zhang<sup>#</sup>**, Yuanxing Zhang<sup>#</sup><br>
     ***ECCV 2026, LNCS 17067, pp. 492–510, CCF-A***.
 
-1.  *G-OSR: A Comprehensive Benchmark for Graph Open-Set Recognition.* [[Preprint](https://arxiv.org/abs/2503.00476)] <br>
+1.  *G-OSR: A Comprehensive Benchmark for Graph Open-Set Recognition.* [[Paper](https://doi.org/10.1109/TKDE.2026.3762537)] [[Preprint](https://arxiv.org/abs/2503.00476)] <br>
     Yicong Dong, Rundong He<sup>#</sup>, Guangyao Chen, **Wentao Zhang**, Zhongyi Han, Jieming Shi, Yilong Yin<sup>#</sup><br>
-    ***IEEE TKDE, Regular Paper, accepted 2026***.
+    ***IEEE TKDE, Early Access (2026)***.
 
 1.  *Mitigating Error Propagation in LLM Mathematical Reasoning via Disambiguation and Back-Verification.* [[Paper](https://jcst.ict.ac.cn/article/doi/10.1007/s11390-026-6633-7)] <br>
     Linzhuang Sun, Hao Liang, Sizhe Qiu, Bihui Yu, Jingxuan Wei, **Wentao Zhang<sup>#</sup>**, Bin Cui<br>
