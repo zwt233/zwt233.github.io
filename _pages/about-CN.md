@@ -200,6 +200,26 @@ Selected Competitions
 1. Rank \#1 in [Open Graph Benchmark](https://ogb.stanford.edu/docs/leader_nodeprop/\#ogbn-mag), 2021
 1. Outstanding Winner of the BDIC Big Data Competition **(1/575)**, 2018
 
+教学与学生培养
+------
+
+新开研究生课程《以数据为中心的机器学习》和面向低年级本科生的《数据科学导引 B》，每门课每学期 48 学时，累计授课 4 门次，共 192 学时。研究生课程教材[《大模型数据：原理、技术与实战》](/#books)随课程内容持续更新。
+
+### 主持的校级教学建设项目
+
+- **2025** · 《数据科学导引 B》，北京大学本科教学改革项目
+- **2024** · 《基于大模型的数据科学课程建设》，北京大学第四批人工智能助推课程建设项目
+
+### 学生荣誉与代表性成果
+
+所指导的学生多次获得国家自然科学基金青年学生基础研究项目（博士研究生）资助、北京大学博士生校长奖学金和国家奖学金。
+
+- **2026** · 博士生徐明皓获[首届腾讯青云奖学金](https://mp.weixin.qq.com/s/3hHWkPc75njWA-R5GNAQyg)。
+- **2026** · 强美伊、梁昊、徐畅凭 DataFlow-Agent 获[世界人工智能开源大赛（GOAI）冠军](https://developer.aliyun.com/article/1781652)。
+- **2025** · 梁昊等的《高效视频文本和视频问答数据质量评估方法》获 [NDBC 萨师煊优秀学生论文奖](https://haolpku.github.io/zh/publications/#:~:text=NDBC%202025)。
+- **2025** · 梁昊等获 [ICML 多模态物理推理挑战赛冠军](https://arxiv.org/abs/2509.06079)。
+- **2024** · 硕士生江威等关于城市流量预测的研究获 [CIKM 最佳学生长文奖](https://arxiv.org/abs/2407.13605)。
+
 学术兼职
 ------
 

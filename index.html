@@ -1151,53 +1151,176 @@
       text-underline-offset: 3px;
     }
 
-    .service-card {
-      grid-column: 1 / -1;
+    .academic-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: minmax(0, 46fr) minmax(0, 54fr);
+      margin-top: 26px;
       scroll-margin-top: inherit;
     }
 
+    .academic-grid .dense-card {
+      display: flex;
+      flex-direction: column;
+      font-size: 0.86rem;
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+      scroll-margin-top: inherit;
+    }
+
+    .academic-grid h3 {
+      border-bottom: 2px solid var(--navy);
+      font-size: 1.18rem;
+      margin: 0;
+      padding-bottom: 10px;
+    }
+
+    .academic-grid a {
+      color: var(--navy);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: #a6b6c6;
+      text-underline-offset: 3px;
+    }
+
+    .academic-grid a:hover,
+    .academic-grid a:focus-visible {
+      color: var(--pku);
+      text-decoration-color: currentColor;
+    }
+
+    .teaching-card {
+      container-type: inline-size;
+    }
+
+    .teaching-block {
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      display: flex;
+      flex: 1 0 auto;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 15px 0;
+    }
+
+    .teaching-block:last-child {
+      flex-grow: 3;
+    }
+
+    .teaching-block h4 {
+      align-items: baseline;
+      color: var(--navy);
+      display: flex;
+      flex-wrap: wrap;
+      font-size: 1rem;
+      gap: 2px 10px;
+      justify-content: space-between;
+      margin: 0;
+    }
+
+    .teaching-block h4 small {
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+
+    .teaching-block p {
+      margin: 0;
+      text-wrap: pretty;
+    }
+
+    .teaching-block strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .course-list {
+      display: grid;
+      gap: 8px 12px;
+      grid-template-columns: minmax(0, 1fr) auto auto;
+    }
+
+    .course-list p {
+      align-items: baseline;
+      display: grid;
+      grid-column: 1 / -1;
+      grid-template-columns: subgrid;
+    }
+
+    .course-book {
+      align-items: center;
+      display: flex;
+      gap: 12px;
+    }
+
+    .course-book img {
+      height: auto;
+      width: 54px;
+    }
+
+    .teaching-entry {
+      align-items: baseline;
+      display: grid;
+      gap: 12px;
+      grid-template-columns: max-content minmax(0, 1fr);
+    }
+
+    .teaching-entry time {
+      color: var(--pku);
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .teaching-entry p > :first-child,
+    .course-book a {
+      display: block;
+      margin-bottom: 2px;
+    }
+
     .service-list {
-      border-top: 1px solid var(--line);
       display: flex;
       flex: 1;
       flex-direction: column;
-      margin-top: 12px;
     }
 
     .service-row {
-      align-items: start;
+      align-items: baseline;
+      align-content: center;
       border-bottom: 1px solid var(--line);
       display: grid;
-      flex: 1;
-      gap: 7px 10px;
-      grid-template-columns: minmax(150px, 0.32fr) minmax(0, 1fr);
-      padding: 5px 0;
-    }
-
-    .service-row b {
-      color: var(--ink);
-      display: block;
-      font-size: 0.78rem;
-      line-height: 1.32;
+      flex: 1 0 auto;
+      gap: 3px 12px;
+      grid-template-columns: minmax(0, 1fr) fit-content(45%);
+      padding: 8px 0;
     }
 
     .service-detail {
+      color: var(--muted);
       display: grid;
       gap: 2px;
+      text-wrap: pretty;
     }
 
-    .service-detail span {
-      color: var(--muted);
-      display: block;
-      font-size: 0.72rem;
-      line-height: 1.28;
+    .service-overview {
+      grid-template-columns: minmax(0, 1fr);
     }
 
-    .service-detail a {
-      color: #0b63ce;
-      font-weight: 800;
-      text-decoration: underline;
-      text-underline-offset: 3px;
+    @media (min-width: 721px) {
+      .service-row:not(.service-overview) .service-detail {
+        text-align: right;
+      }
+    }
+
+    @container (max-width: 465px) {
+      .course-list {
+        grid-template-columns: minmax(0, 1fr) auto;
+      }
+
+      .course-list strong {
+        grid-column: 1 / -1;
+      }
     }
 
     .video-link {
@@ -2237,7 +2360,8 @@
     }
 
     @media (max-width: 960px) {
-      .awards-grid {
+      .awards-grid,
+      .academic-grid {
         grid-template-columns: minmax(0, 1fr);
       }
     }
@@ -2302,12 +2426,12 @@
         grid-template-columns: 1fr;
       }
 
-      .service-row {
-        grid-template-columns: 1fr;
+      .academic-grid .dense-card {
+        padding: 14px;
       }
 
-      .service-detail {
-        grid-column: auto;
+      .service-row {
+        grid-template-columns: minmax(0, 1fr);
       }
 
       .book-card {
@@ -2768,7 +2892,7 @@
                 </article>
                 <article class="full-news-card">
                   <time>2026-01</time>
-                  <p class="zh">博士生徐铭浩获 <strong><a href="https://mp.weixin.qq.com/s/3hHWkPc75njWA-R5GNAQyg" target="_blank" rel="noopener">腾讯青云奖学金</a></strong>。</p>
+                  <p class="zh">博士生徐明皓获 <strong><a href="https://mp.weixin.qq.com/s/3hHWkPc75njWA-R5GNAQyg" target="_blank" rel="noopener">腾讯青云奖学金</a></strong>。</p>
                   <p class="en">PhD student Minghao Xu received the <strong><a href="https://mp.weixin.qq.com/s/3hHWkPc75njWA-R5GNAQyg" target="_blank" rel="noopener">Tencent Qingyun Scholarship</a></strong>.</p>
                 </article>
                 <article class="full-news-card">
@@ -3682,31 +3806,96 @@
                 <li><time datetime="2022">2022</time><div><a href="https://www2022.thewebconf.org/awards/" target="_blank" rel="noopener"><span class="zh">WWW 最佳学生论文奖</span><span class="en">WWW · Best Student Paper Award</span></a></div></li>
               </ul>
             </article>
+          </div>
+          <div class="academic-grid">
+            <article class="dense-card teaching-card" id="teaching">
+              <h3><span class="zh">教学与学生培养</span><span class="en">Teaching and Student Mentoring</span></h3>
+              <div class="teaching-block">
+                <h4>
+                  <span class="zh">新开课程与教材</span><span class="en">Courses and textbook</span>
+                  <small class="zh">累计授课 4 门次，共 192 学时</small><small class="en">4 course offerings · 192 teaching hours</small>
+                </h4>
+                <div class="course-list">
+                  <p class="zh"><strong>以数据为中心的机器学习</strong><span>研究生</span><span>48 学时/学期</span></p>
+                  <p class="en"><strong>Data-Centric Machine Learning</strong><span>Graduate students</span><span>48 hours/term</span></p>
+                  <p class="zh"><strong>数据科学导引 B</strong><span>低年级本科生</span><span>48 学时/学期</span></p>
+                  <p class="en"><strong>Introduction to Data Science B</strong><span>Lower-division students</span><span>48 hours/term</span></p>
+                </div>
+                <div class="course-book">
+                  <img src="homepage-book-llm-data.jpg" width="591" height="760" loading="lazy" alt="">
+                  <p class="zh"><a href="#books">《大模型数据：原理、技术与实战》</a>研究生课程教材，随课程内容持续更新。</p>
+                  <p class="en"><a href="#books">LLM Data: Principles, Technologies, and Practice</a>Graduate textbook, updated alongside the course.</p>
+                </div>
+              </div>
+              <div class="teaching-block">
+                <h4><span class="zh">主持的校级教学建设项目</span><span class="en">Teaching projects led at PKU</span></h4>
+                <div class="teaching-entry">
+                  <time datetime="2025">2025</time>
+                  <p class="zh"><strong>数据科学导引 B</strong>北京大学本科教学改革项目</p>
+                  <p class="en"><strong>Introduction to Data Science B</strong>PKU Undergraduate Teaching Reform Program</p>
+                </div>
+                <div class="teaching-entry">
+                  <time datetime="2024">2024</time>
+                  <p class="zh"><strong>基于大模型的数据科学课程建设</strong>北京大学第四批人工智能助推课程建设项目</p>
+                  <p class="en"><strong>Developing a Data Science Course with Large Language Models</strong>PKU AI-Assisted Course Development Program, fourth cohort</p>
+                </div>
+              </div>
+              <div class="teaching-block">
+                <h4><span class="zh">学生荣誉与代表性成果</span><span class="en">Selected student achievements</span></h4>
+                <p class="zh">所指导的学生多次获得国家自然科学基金青年学生基础研究项目（博士研究生）资助、北京大学博士生校长奖学金和国家奖学金。</p>
+                <p class="en">Students I advise have received NSFC research grants for PhD students, the PKU President’s Scholarship for Doctoral Students, and the National Scholarship.</p>
+                <div class="teaching-entry">
+                  <time datetime="2026">2026</time>
+                  <p class="zh"><a href="https://mp.weixin.qq.com/s/3hHWkPc75njWA-R5GNAQyg" target="_blank" rel="noopener">首届腾讯青云奖学金</a>博士生徐明皓 · AI for Science</p>
+                  <p class="en"><a href="https://mp.weixin.qq.com/s/3hHWkPc75njWA-R5GNAQyg" target="_blank" rel="noopener">Inaugural Tencent Qingyun Scholarship</a>Minghao Xu, PhD student · AI for Science</p>
+                </div>
+                <div class="teaching-entry">
+                  <time datetime="2026">2026</time>
+                  <p class="zh"><a href="https://developer.aliyun.com/article/1781652" target="_blank" rel="noopener">世界人工智能开源大赛（GOAI）冠军</a>强美伊、梁昊、徐畅 · DataFlow-Agent 智能数据治理</p>
+                  <p class="en"><a href="https://developer.aliyun.com/article/1781652" target="_blank" rel="noopener">GOAI Champion</a>Meiyi Qiang, Hao Liang, and Chang Xu · DataFlow-Agent</p>
+                </div>
+                <div class="teaching-entry">
+                  <time datetime="2025">2025</time>
+                  <p class="zh"><a href="https://haolpku.github.io/zh/publications/#:~:text=NDBC%202025" target="_blank" rel="noopener">NDBC 萨师煊优秀学生论文奖</a>梁昊等 ·《高效视频文本和视频问答数据质量评估方法》</p>
+                  <p class="en"><a href="https://haolpku.github.io/publications/#:~:text=NDBC%202025" target="_blank" rel="noopener">NDBC Sa Shixuan Outstanding Student Paper Award</a>Hao Liang et al. · Evaluating video-text and video QA data quality</p>
+                </div>
+                <div class="teaching-entry">
+                  <time datetime="2025">2025</time>
+                  <p class="zh"><a href="https://arxiv.org/abs/2509.06079" target="_blank" rel="noopener">ICML 多模态物理推理挑战赛冠军</a>梁昊等 · SeePhys 冠军方案与技术报告</p>
+                  <p class="en"><a href="https://arxiv.org/abs/2509.06079" target="_blank" rel="noopener">ICML SeePhys Challenge Champion</a>Hao Liang et al. · Technical report on the winning solution</p>
+                </div>
+                <div class="teaching-entry">
+                  <time datetime="2024">2024</time>
+                  <p class="zh"><a href="https://arxiv.org/abs/2407.13605" target="_blank" rel="noopener">CIKM 最佳学生长文奖</a>硕士生江威等 · 基于样本重加权的城市流量预测</p>
+                  <p class="en"><a href="https://arxiv.org/abs/2407.13605" target="_blank" rel="noopener">CIKM Best Student Full Paper Award</a>Wei Jiang et al. · Physics-guided Active Sample Reweighting for Urban Flow Prediction</p>
+                </div>
+              </div>
+            </article>
             <article class="dense-card service-card" id="academic-service">
               <h3><span class="zh">学术组织兼职与服务</span><span class="en">Academic Appointments and Service</span></h3>
               <div class="service-list">
-                <div class="service-row">
+                <div class="service-row service-overview">
                   <b><span class="zh">1. 中国计算机学会（CCF）</span><span class="en">1. China Computer Federation (CCF)</span></b>
                   <div class="service-detail">
                     <span class="zh">CCF 数据库专委会执行委员；CCF 软件工程专委会执行委员。</span>
                     <span class="en">Executive member, CCF Technical Committee on Databases; Executive member, CCF Technical Committee on Software Engineering.</span>
                   </div>
                 </div>
-                <div class="service-row">
+                <div class="service-row service-overview">
                   <b><span class="zh">2. 中国中文信息学会</span><span class="en">2. Chinese Information Processing Society of China</span></b>
                   <div class="service-detail">
                     <span class="zh">社会媒体处理专业委员会执行委员。</span>
                     <span class="en">Executive member, Technical Committee on Social Media Processing.</span>
                   </div>
                 </div>
-                <div class="service-row">
+                <div class="service-row service-overview">
                   <b><span class="zh">3. 国际学术会议主席</span><span class="en">3. International Conference Chairing Roles</span></b>
                   <div class="service-detail">
                     <span class="zh">Tutorial & Workshop Chair: ADC 2024；领域主席 Area Chair: WWW 2025-2026, NeurIPS 2025-2026, ACL 2025-2026, SIGKDD 2025-2026。</span>
                     <span class="en">Tutorial & Workshop Chair: ADC 2024; Area Chair: WWW 2025-2026, NeurIPS 2025-2026, ACL 2025-2026, SIGKDD 2025-2026.</span>
                   </div>
                 </div>
-                <div class="service-row">
+                <div class="service-row service-overview">
                   <b><span class="zh">4. 国际国内学术会议程序委员会委员</span><span class="en">4. Program Committee Member</span></b>
                   <div class="service-detail">
                     <span class="zh">数据库国际会议: VLDB 2024-2026, ICDE 2023-2026, DASFAA 2022。</span>
@@ -3719,7 +3908,7 @@
                     <span class="en">Computer vision and NLP conferences: ICCV/ECCV 2023-2026, CVPR 2023-2025, ACL 2023-2026.</span>
                   </div>
                 </div>
-                <div class="service-row">
+                <div class="service-row service-overview">
                   <b><span class="zh">5. 国际国内期刊审稿人/Action Editor</span><span class="en">5. Journal Reviewer / Action Editor</span></b>
                   <div class="service-detail">
                     <span class="zh">国际期刊: JMLR, TMLR, VLDBJ, IEEE TKDE, IEEE TNNLS, WWWJ, SCIS, DSE, Cell Patterns, Nature Communications。</span>
@@ -3944,6 +4133,7 @@
       langButtons.forEach(function (button) {
         button.classList.toggle("active", button.dataset.lang === lang);
       });
+      updateSectionOffset();
       localStorage.setItem("homepage-preview-lang", lang);
       renderPapers();
       renderDetail();

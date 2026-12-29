@@ -313,6 +313,26 @@ Selected Competitions
 -->
 
 
+Teaching and Student Mentoring
+------
+
+I introduced **Data-Centric Machine Learning** for graduate students and **Introduction to Data Science B** for lower-division undergraduates. Each course runs for 48 hours per term. I have taught 192 hours across four offerings and update the graduate textbook [*LLM Data: Principles, Technologies, and Practice*](/#books) alongside the course.
+
+### Teaching projects led at PKU
+
+- **2025** · Introduction to Data Science B, PKU Undergraduate Teaching Reform Program
+- **2024** · Developing a Data Science Course with Large Language Models, fourth cohort of the PKU AI-Assisted Course Development Program
+
+### Selected student achievements
+
+Students I advise have received NSFC research grants for PhD students, the PKU President’s Scholarship for Doctoral Students, and the National Scholarship.
+
+- **2026** · Minghao Xu received the [inaugural Tencent Qingyun Scholarship](https://mp.weixin.qq.com/s/3hHWkPc75njWA-R5GNAQyg).
+- **2026** · Meiyi Qiang, Hao Liang, and Chang Xu won [GOAI](https://developer.aliyun.com/article/1781652) with DataFlow-Agent.
+- **2025** · Hao Liang and coauthors received the [NDBC Sa Shixuan Outstanding Student Paper Award](https://haolpku.github.io/publications/#:~:text=NDBC%202025) for their work on evaluating video-text and video QA data quality.
+- **2025** · Hao Liang and teammates won the [ICML SeePhys Challenge](https://arxiv.org/abs/2509.06079).
+- **2024** · Wei Jiang and coauthors received the [CIKM Best Student Full Paper Award](https://arxiv.org/abs/2407.13605) for their work on urban flow prediction.
+
 Academic Appointments
 ------
 
