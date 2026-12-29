@@ -1,12 +1,12 @@
 {
   "scholar": {
-    "citations": 19000,
-    "hIndex": 60,
-    "verifiedAt": "2026-11-30",
+    "citations": 20000,
+    "hIndex": 63,
+    "verifiedAt": "2026-12-29",
     "url": "https://scholar.google.com/citations?user=JE4VON0AAAAJ&hl=en",
-    "source": "The homepage owner reported 19,000+ Google Scholar citations and an h-index of 60 on 2026-11-30.",
+    "source": "Google Scholar public profile on 2026-12-29: 20,290 citations and an h-index of 63. Citations are displayed as a lower bound.",
     "citationsLowerBound": true,
-    "citationsVerifiedAt": "2026-11-30"
+    "citationsVerifiedAt": "2026-12-29"
   },
   "github": {
     "verifiedAt": "2026-09-07",

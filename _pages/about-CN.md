@@ -8,7 +8,7 @@ author_profile: true
 
 张文涛，北京大学国际机器学习研究中心助理教授、研究员、博士生导师，**国家级青年人才、北大—腾讯大模型数据联合实验室主任，北京中关村学院兼职博导&amp;项目负责人，上海 AI Lab兼职博导。**博士毕业于北京大学并师从崔斌教授，曾任职于**腾讯机器学习平台部、Apple AIML 和加拿大 Mila 人工智能实验室**。主要研究方向为**以数据为中心的人工智能（Data-Centric AI）、大模型数据基础设施（LLM Data Infra）、数据智能体（Data Agent）与 AI4Science**，聚焦大模型时代的数据基础设施，探索**可复用、可扩展、可验证**的下一代 AI 基础设施。
 
-近五年以**第一作者或通讯作者发表 CCF-A 类论文 100 余篇**，谷歌学术引用 **19,000+ 次**，多次入选 **Elsevier 世界前 2% 顶尖科学家**，位列 **CSRankings 2026 北京大学 AI/ML 及 AI+Data 方向学者首位**。担任 **NeurIPS、ICLR、AAAI、ACL、WWW 和 SIGKDD** 等国际顶级会议领域主席，主持国家自然科学基金、科技部、教育部、北京市科委及校企合作科研项目 **20 余项**。
+近五年以**第一作者或通讯作者发表 CCF-A 类论文 100 余篇**，谷歌学术引用 **20,000+ 次**，多次入选 **Elsevier 世界前 2% 顶尖科学家**，位列 **CSRankings 2026 北京大学 AI/ML 及 AI+Data 方向学者首位**。担任 **NeurIPS、ICLR、AAAI、ACL、WWW 和 SIGKDD** 等国际顶级会议领域主席，主持国家自然科学基金、科技部、教育部、北京市科委及校企合作科研项目 **20 余项**。
 
 曾获**广东省科技进步特等奖、中国电子学会科技进步一等奖、世界互联网大会领先科技成果奖**，三次获得最佳论文奖：**WWW 2022、APWeb 2023、CIKM 2024**。入选**智源学者、浦江青年学者、北京大学博雅青年学者、未名青年学者、ACM SIGMOD China 新星奖、世界人工智能大会云帆奖**等。课题组构建 **DataFlow、DataFlex、MinerU 和 Angel** 等开源系统，形成面向 **Data-Centric AI** 的系统化工具链和基础设施。本人及团队主导或参与的开源项目累计获 **GitHub Stars 超 10 万**。
 
@@ -154,7 +154,7 @@ Contributed Open-source Projects
 - **2026 · DataFlow** — [InfoQ 极客传媒「2026 中国技术力量年度榜单」](https://mp.weixin.qq.com/s/tZdSEKxpf7XY2wTxhUvUQA) · [数据与基础软件产品 TOP 15](https://static001.geekbang.org/infoq/e1/e1ff87da51439bd4daf356296829f3e3.png)
 - **2026 · DataFlow、DataFlex** — [青年开源专项基金种子计划（第二批）](https://mp.weixin.qq.com/s/CT0kThW7ZIWLqSn9b-DT1Q) · [入选重点级项目](https://www.metax-tech.com/ndetail/12707.html)
 - **2026 · DataFlow-Agent** — 上海开源软件应用创新大赛 · 开源 AI 工具赛道 · [一等奖](https://www.oschina.net/os2026/winners)
-- **2026 · DataFlow-Agent** — 世界人工智能开源大赛（GOAI）· 新智基座（Agent Infra）赛道 · [赛道冠军](https://www.goaihz.com/news/zongjuesaibanjiang)
+- **2026 · DataFlow-Agent** — 世界人工智能开源大赛（GOAI）· 新智基座（Agent Infra） · [冠军](https://www.goaihz.com/news/zongjuesaibanjiang)
 - **2026 · 超大规模跨模态人工智能应用平台** — 广东省科技进步奖（2025 年度） · [科技进步特等奖](https://ep.ycwb.com/epaper/ycwb/html/2026-10/28/content_2975_770267.htm)
 - **2026 · K12-KGraph** — MinerU 前沿语料与数据智能挑战赛 · AGI4S 前沿语料赛道 · [二等奖](https://github.com/haolpku/K12-KGraph)
 - **2025 · DataFlow** — 语言与智能技术竞赛（LIC）· 智源研究院赛道二 · [一等奖](https://github.com/OpenDCAI/DataFlow#-11-awards--achievements)
