@@ -262,7 +262,6 @@ Project Honors
 
 - **2026 · DataFlow** — [InfoQ’s 2026 China Technology List](https://mp.weixin.qq.com/s/tZdSEKxpf7XY2wTxhUvUQA) · [Top 15 Data and Infrastructure Software Products](https://static001.geekbang.org/infoq/e1/e1ff87da51439bd4daf356296829f3e3.png)
 - **2026 · DataFlow & DataFlex** — [Youth Open Source Fund Seed Program, Second Cohort](https://mp.weixin.qq.com/s/CT0kThW7ZIWLqSn9b-DT1Q) · [Selected as Key Projects](https://www.metax-tech.com/ndetail/12707.html)
-- **2026 · DataFlex** — 4th OpenAtom Competition, Open Source Industry Solutions Innovation Contest, Foundational Software and Solutions Track · [Third Prize](https://www.oschina.net/oa2026/winners)
 - **2026 · DataFlow-Agent** — Shanghai Open Source Software Application Innovation Competition, Open Source AI Tools Track · [First Prize](https://www.oschina.net/os2026/winners)
 - **2026 · DataFlow-Agent** — Global Open-source AI Challenge (GOAI), Agent Infra Track · [Track Champion](https://www.goaihz.com/news/zongjuesaibanjiang)
 - **2026 · Large-Scale Cross-Modal AI Platform** — Guangdong Science and Technology Progress Award (2025 cycle) · [Special Prize](https://ep.ycwb.com/epaper/ycwb/html/2026-10/28/content_2975_770267.htm)
@@ -277,8 +276,8 @@ Project Honors
 Personal Honors
 ------
 
-- National Young Talent（国家级青年人才）
-- Boya Young Scholar, Peking University（北京大学博雅青年学者）
+- **2026** · National Young Talent（国家级青年人才）
+- **2026** · Boya Young Scholar, Peking University（北京大学博雅青年学者）
 - **2026** · [Pujiang Young Scholar](https://www.shlab.org.cn/news/5444242)（浦江青年学者）
 - **2026** · [Zhiyuan Scholar](https://kw.beijing.gov.cn/xwdt/kcyx/xwdtshgg/202602/t20260212_4510418.html)（智源学者）
 - **2025** · [ACM SIGMOD China Rising Star Award](https://china.acm.org/awards.html)（ACM SIGMOD 中国新星奖）
@@ -287,8 +286,8 @@ Personal Honors
 - **2024** · [Weiming Young Scholar, Peking University](https://www.pku.edu.cn/)（北京大学未名青年学者）
 - **2023** · [CAAI Outstanding Doctoral Dissertation Award](https://caai.cn/index.php?s=/home/article/detail/id/3463.html)（中国人工智能学会优秀博士学位论文奖） (10 people in China)
 - **2023** · [Beijing Outstanding Doctoral Dissertation Award](https://mp.weixin.qq.com/s/nCAuWHX3AlTkMIJL83DVzw)（北京市优秀博士学位论文奖） (14 people in PKU, and 104 people in Beijing)
+- **2023** · [IVADO Postdoctoral Fellowship, Canada](https://ivado.ca/en/research-community/)（IVADO 博士后奖学金，加拿大）
 - **2022** · [World AI Conference Rising Star](https://mp.weixin.qq.com/s/Lecza9L8zgZYDPdKpkP2XA)（世界人工智能大会云帆奖）
-- [IVADO Postdoctoral Fellowship, Canada](https://ivado.ca/en/research-community/)（IVADO 博士后奖学金，加拿大）
 - **2022** · [PKU Outstanding Doctoral Dissertation Award](https://grs.pku.edu.cn/xwgz11/xxgk11/xwsy111/364670.htm)（北京大学优秀博士学位论文奖） (Sole winner in Computer Software and Theory)
 - **2022** · [Outstanding Graduate of Beijing](https://xgb.pku.edu.cn/docs/2022-06/20220606163325764115.pdf)（北京市优秀毕业生）
 - **2021** · [Merit Student of Beijing](https://xgb.pku.edu.cn/sylm/133002.htm)（北京市三好学生） (2 people in EECS, and 58 people in PKU)

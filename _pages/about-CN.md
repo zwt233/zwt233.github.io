@@ -153,7 +153,6 @@ Contributed Open-source Projects
 
 - **2026 · DataFlow** — [InfoQ 极客传媒「2026 中国技术力量年度榜单」](https://mp.weixin.qq.com/s/tZdSEKxpf7XY2wTxhUvUQA) · [数据与基础软件产品 TOP 15](https://static001.geekbang.org/infoq/e1/e1ff87da51439bd4daf356296829f3e3.png)
 - **2026 · DataFlow、DataFlex** — [青年开源专项基金种子计划（第二批）](https://mp.weixin.qq.com/s/CT0kThW7ZIWLqSn9b-DT1Q) · [入选重点级项目](https://www.metax-tech.com/ndetail/12707.html)
-- **2026 · DataFlex** — 第四届开放原子大赛 · 开源行业解决方案创新赛，开源基础软件与解决方案赛道 · [三等奖](https://www.oschina.net/oa2026/winners)
 - **2026 · DataFlow-Agent** — 上海开源软件应用创新大赛 · 开源 AI 工具赛道 · [一等奖](https://www.oschina.net/os2026/winners)
 - **2026 · DataFlow-Agent** — 世界人工智能开源大赛（GOAI）· 新智基座（Agent Infra）赛道 · [赛道冠军](https://www.goaihz.com/news/zongjuesaibanjiang)
 - **2026 · 超大规模跨模态人工智能应用平台** — 广东省科技进步奖（2025 年度） · [特等奖](https://ep.ycwb.com/epaper/ycwb/html/2026-10/28/content_2975_770267.htm)
@@ -168,8 +167,8 @@ Contributed Open-source Projects
 个人荣誉
 ------
 
-- 国家级青年人才
-- 北京大学博雅青年学者
+- **2026** · 国家级青年人才
+- **2026** · 北京大学博雅青年学者
 - **2026** · [浦江青年学者](https://www.shlab.org.cn/news/5444242)
 - **2026** · [智源学者](https://kw.beijing.gov.cn/xwdt/kcyx/xwdtshgg/202602/t20260212_4510418.html)
 - **2025** · [ACM SIGMOD 中国新星奖](https://china.acm.org/awards.html)
@@ -178,8 +177,8 @@ Contributed Open-source Projects
 - **2024** · [北京大学未名青年学者](https://www.pku.edu.cn/)
 - **2023** · [中国人工智能学会优秀博士学位论文奖](https://caai.cn/index.php?s=/home/article/detail/id/3463.html)
 - **2023** · [北京市优秀博士学位论文奖](https://mp.weixin.qq.com/s/nCAuWHX3AlTkMIJL83DVzw)
+- **2023** · [IVADO 博士后奖学金，加拿大](https://ivado.ca/en/research-community/)
 - **2022** · [世界人工智能大会云帆奖](https://mp.weixin.qq.com/s/Lecza9L8zgZYDPdKpkP2XA)
-- [IVADO 博士后奖学金，加拿大](https://ivado.ca/en/research-community/)
 - **2022** · [北京大学优秀博士学位论文奖](https://grs.pku.edu.cn/xwgz11/xxgk11/xwsy111/364670.htm)（计算机软件与理论专业唯一获奖者）
 - **2022** · [北京市优秀毕业生](https://xgb.pku.edu.cn/docs/2022-06/20220606163325764115.pdf)
 - **2022** · [北京大学五四奖章](https://mp.weixin.qq.com/s/AbqR2yFyduYn2PcZYbhXww)候选人（每院推荐 1 人）
