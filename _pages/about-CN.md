@@ -203,7 +203,7 @@ Selected Competitions
 
 - [数据智能与安全北京市重点实验室](https://ss.pku.edu.cn/xwzx/xwdt/9e09b93806b4418aa49ec0ebaed0b8e4.htm)，研究员
 - [高可信软件技术教育部重点实验室](https://hcst.pku.edu.cn/jgry/rydw.htm#:~:text=%E5%BC%A0%E6%96%87%E6%B6%9B)，研究员
-- [北大-腾讯大模型数据联合实验室](https://kjkfb.pku.edu.cn/xtcx/xqhz1/lhyfpt.htm#:~:text=%E5%8C%97%E5%A4%A7-%E8%85%BE%E8%AE%AF%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%95%B0%E6%8D%AE%E8%81%94%E5%90%88%E5%AE%9E%E9%AA%8C%E5%AE%A4)，主任
+- [北大-腾讯大模型数据联合实验室](https://kjkfb.pku.edu.cn/xtcx/xqhz1/lhyfpt.htm#:~:text=%E8%85%BE%E8%AE%AF%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%95%B0%E6%8D%AE%E8%81%94%E5%90%88%E5%AE%9E%E9%AA%8C%E5%AE%A4)，主任
 
 Selected Program Committee Member and Reviewer
 ------
