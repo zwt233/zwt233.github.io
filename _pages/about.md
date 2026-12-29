@@ -264,10 +264,10 @@ Project Honors
 - **2026 · DataFlow & DataFlex** — [Youth Open Source Fund Seed Program, Second Cohort](https://mp.weixin.qq.com/s/CT0kThW7ZIWLqSn9b-DT1Q) · [Selected as Key Projects](https://www.metax-tech.com/ndetail/12707.html)
 - **2026 · DataFlow-Agent** — Shanghai Open Source Software Application Innovation Competition, Open Source AI Tools Track · [First Prize](https://www.oschina.net/os2026/winners)
 - **2026 · DataFlow-Agent** — Global Open-source AI Challenge (GOAI), Agent Infra Track · [Track Champion](https://www.goaihz.com/news/zongjuesaibanjiang)
-- **2026 · Large-Scale Cross-Modal AI Platform** — Guangdong Science and Technology Progress Award (2025 cycle) · [Special Prize](https://ep.ycwb.com/epaper/ycwb/html/2026-10/28/content_2975_770267.htm)
+- **2026 · Large-Scale Cross-Modal AI Platform** — Guangdong Science and Technology Progress Award (2025 cycle) · [Special Prize for Scientific and Technological Progress](https://ep.ycwb.com/epaper/ycwb/html/2026-10/28/content_2975_770267.htm)
 - **2026 · K12-KGraph** — MinerU Frontier Corpus and Data Intelligence Challenge, AGI4S Frontier Corpus Track · [Second Prize](https://github.com/haolpku/K12-KGraph)
 - **2025 · DataFlow** — Language and Intelligence Challenge (LIC), BAAI Track 2 · [First Prize](https://github.com/OpenDCAI/DataFlow#-11-awards--achievements)
-- **2025 · SeePhys** — [ICML 2025 AI for Math Challenge, Track 2, Physics Reasoning with Diagrams and Expressions](https://sites.google.com/view/ai4mathworkshopicml2025/awards) · [First Place](https://github.com/user-attachments/assets/8f28e0fe-c883-42c0-b224-3693f6281a14)
+- **2025 · SeePhys** — [ICML 2025 AI for Math Challenge, Track 2, Physics Reasoning with Diagrams and Expressions](https://sites.google.com/view/ai4mathworkshopicml2025/awards) · [Champion](https://github.com/user-attachments/assets/8f28e0fe-c883-42c0-b224-3693f6281a14)
 - **2024 · Angel** — World Internet Conference, Angel Large-Scale Machine Learning Platform · [Award for Pioneering Science and Technology](https://cn.wicinternet.org/2024-11/25/content_37698618.htm)
 - **2023 · Hetu** — International Open Benchmark Council (BenchCouncil) · [Top 100 Open Source Achievement Award (RFC)](https://www.scholat.com/orgPost.html?id=1632)
 - **2023 · Angel** — Chinese Institute of Electronics (CIE), Angel Machine Learning Platform · [First Prize for Scientific and Technological Progress](https://www.cie.org.cn/list_43/12219.html)
@@ -289,8 +289,6 @@ Personal Honors
 - **2023** · [IVADO Postdoctoral Fellowship, Canada](https://ivado.ca/en/research-community/)（IVADO 博士后奖学金，加拿大）
 - **2022** · [World AI Conference Rising Star](https://mp.weixin.qq.com/s/Lecza9L8zgZYDPdKpkP2XA)（世界人工智能大会云帆奖）
 - **2022** · [PKU Outstanding Doctoral Dissertation Award](https://grs.pku.edu.cn/xwgz11/xxgk11/xwsy111/364670.htm)（北京大学优秀博士学位论文奖） (Sole winner in Computer Software and Theory)
-- **2022** · [Outstanding Graduate of Beijing](https://xgb.pku.edu.cn/docs/2022-06/20220606163325764115.pdf)（北京市优秀毕业生）
-- **2021** · [Merit Student of Beijing](https://xgb.pku.edu.cn/sylm/133002.htm)（北京市三好学生） (2 people in EECS, and 58 people in PKU)
 - **2021** · [Apple Scholar in AI/ML](https://machinelearning.apple.com/updates/apple-scholars-aiml-2021) (1 person in China, and 15 people in the world)
 
 ### Paper Awards

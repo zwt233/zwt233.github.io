@@ -155,10 +155,10 @@ Contributed Open-source Projects
 - **2026 · DataFlow、DataFlex** — [青年开源专项基金种子计划（第二批）](https://mp.weixin.qq.com/s/CT0kThW7ZIWLqSn9b-DT1Q) · [入选重点级项目](https://www.metax-tech.com/ndetail/12707.html)
 - **2026 · DataFlow-Agent** — 上海开源软件应用创新大赛 · 开源 AI 工具赛道 · [一等奖](https://www.oschina.net/os2026/winners)
 - **2026 · DataFlow-Agent** — 世界人工智能开源大赛（GOAI）· 新智基座（Agent Infra）赛道 · [赛道冠军](https://www.goaihz.com/news/zongjuesaibanjiang)
-- **2026 · 超大规模跨模态人工智能应用平台** — 广东省科技进步奖（2025 年度） · [特等奖](https://ep.ycwb.com/epaper/ycwb/html/2026-10/28/content_2975_770267.htm)
+- **2026 · 超大规模跨模态人工智能应用平台** — 广东省科技进步奖（2025 年度） · [科技进步特等奖](https://ep.ycwb.com/epaper/ycwb/html/2026-10/28/content_2975_770267.htm)
 - **2026 · K12-KGraph** — MinerU 前沿语料与数据智能挑战赛 · AGI4S 前沿语料赛道 · [二等奖](https://github.com/haolpku/K12-KGraph)
 - **2025 · DataFlow** — 语言与智能技术竞赛（LIC）· 智源研究院赛道二 · [一等奖](https://github.com/OpenDCAI/DataFlow#-11-awards--achievements)
-- **2025 · SeePhys 多模态物理推理** — [ICML 2025 AI for Math 挑战赛 · 图示与表达式物理推理赛道](https://sites.google.com/view/ai4mathworkshopicml2025/awards) · [第一名](https://github.com/user-attachments/assets/8f28e0fe-c883-42c0-b224-3693f6281a14)
+- **2025 · SeePhys 多模态物理推理** — [ICML 2025 AI for Math 挑战赛 · 图示与表达式物理推理赛道](https://sites.google.com/view/ai4mathworkshopicml2025/awards) · [冠军](https://github.com/user-attachments/assets/8f28e0fe-c883-42c0-b224-3693f6281a14)
 - **2024 · Angel** — 世界互联网大会 · Angel 大规模机器学习平台关键技术与应用 · [领先科技奖](https://cn.wicinternet.org/2024-11/25/content_37698618.htm)
 - **2023 · 河图（Hetu）** — 国际测试委员会（BenchCouncil） · [世界开源杰出成果 TOP 100](https://www.scholat.com/orgPost.html?id=1632)
 - **2023 · Angel** — 中国电子学会 · 面向大规模数据的 Angel 机器学习平台关键技术及应用 · [科技进步一等奖](https://www.cie.org.cn/list_43/12219.html)
@@ -180,9 +180,7 @@ Contributed Open-source Projects
 - **2023** · [IVADO 博士后奖学金，加拿大](https://ivado.ca/en/research-community/)
 - **2022** · [世界人工智能大会云帆奖](https://mp.weixin.qq.com/s/Lecza9L8zgZYDPdKpkP2XA)
 - **2022** · [北京大学优秀博士学位论文奖](https://grs.pku.edu.cn/xwgz11/xxgk11/xwsy111/364670.htm)（计算机软件与理论专业唯一获奖者）
-- **2022** · [北京市优秀毕业生](https://xgb.pku.edu.cn/docs/2022-06/20220606163325764115.pdf)
 - **2022** · [北京大学五四奖章](https://mp.weixin.qq.com/s/AbqR2yFyduYn2PcZYbhXww)候选人（每院推荐 1 人）
-- **2021** · [北京市三好学生](https://xgb.pku.edu.cn/sylm/133002.htm)（信息科学技术学院 2 人，全校 58 人）
 - **2021** · [Apple Scholar in AI/ML](https://machinelearning.apple.com/updates/apple-scholars-aiml-2021)（中国 1 人，全球 15 人）
 - **2021** · [北京大学年度人物](https://mp.weixin.qq.com/s/zEcwHYsjqLhTsCDTnS-fsA)候选人（信息科学技术学院 1 人，全校 42 人）
 - **2021、2019** · 国家奖学金（前 1%）
