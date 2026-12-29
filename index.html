@@ -1136,10 +1136,6 @@
       font-weight: 600;
     }
 
-    .honor-title a {
-      color: #0b63ce;
-    }
-
     .honor-detail a {
       color: inherit;
       font-weight: inherit;
@@ -2124,6 +2120,8 @@
     .join-card {
       background: var(--paper);
       border: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
       padding: 18px;
     }
 
@@ -2133,7 +2131,13 @@
 
     .join-card p {
       color: var(--muted);
-      margin: 0 0 10px;
+      margin: 0;
+      overflow-wrap: anywhere;
+      text-wrap: pretty;
+    }
+
+    .join-card .wechat-id {
+      white-space: nowrap;
     }
 
     .join-card p a {
@@ -2147,21 +2151,12 @@
       color: #084a99;
     }
 
-    .join-card ul {
-      color: var(--muted);
-      margin: 10px 0 0;
-      padding-left: 1.1rem;
-    }
-
-    .join-card li {
-      margin: 5px 0;
-    }
-
     .join-links {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-top: 12px;
+      margin-top: auto;
+      padding-top: 12px;
     }
 
     .join-links a {
@@ -2205,6 +2200,10 @@
       .student-grid,
       .join-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .join-card:last-child {
+        grid-column: 1 / -1;
       }
 
       .section-head {
@@ -3553,9 +3552,17 @@
             </div>
           </div>
           <div class="join-grid">
-            <article class="join-card"><h3>PhD / Master</h3><p class="zh">依托北京大学国际机器学习研究中心招收博士生，通过上海 AI Lab、北京中关村学院等平台招收联培博士生。<br>依托北京大学<a href="https://math.pku.edu.cn/yjs/yjszs/ssyjs/zstz/" target="_blank" rel="noopener">数学科学学院大数据专业硕士项目</a>和<a href="https://ss.pku.edu.cn/zsxx/zstz/index.htm" target="_blank" rel="noopener">软件与微电子学院</a>招收硕士生。<br>建议申请 2027 年秋季入学的博士生和硕士生先联系实习。</p><ul class="zh"><li>支持 CCF-A 顶会论文训练，但更强调工作的影响力、开源采纳和解决关键问题。</li><li>围绕核心开源项目构建研究骨架，避免碎片化。</li></ul><p class="en">PhD students join through PKU’s CMLR or joint programs with Shanghai AI Lab and Beijing Zhongguancun Academy.<br>We recruit master’s students through PKU’s <a href="https://math.pku.edu.cn/yjs/yjszs/ssyjs/zstz/" target="_blank" rel="noopener">Big Data program (School of Mathematical Sciences)</a> and the <a href="https://ss.pku.edu.cn/zsxx/zstz/index.htm" target="_blank" rel="noopener">School of Software and Microelectronics</a>.<br>For fall 2027 entry, we recommend contacting us about an internship first.</p><ul class="en"><li>Top-tier paper training is supported, with emphasis on real impact, open-source adoption, and key problems.</li><li>Research is organized around core open-source systems rather than fragmented topics.</li></ul></article>
+            <article class="join-card">
+              <h3>PhD / Master</h3>
+              <p class="zh">依托北京大学国际机器学习研究中心招收博士生，通过上海 AI Lab、北京中关村学院等平台招收联培博士生。依托北京大学<a href="https://math.pku.edu.cn/yjs/yjszs/ssyjs/zstz/" target="_blank" rel="noopener">数学科学学院大数据专业硕士项目</a>和<a href="https://ss.pku.edu.cn/zsxx/zstz/index.htm" target="_blank" rel="noopener">软件与微电子学院</a>招收硕士生。建议申请 2027 年秋季入学的博士生和硕士生先联系实习。</p>
+              <p class="en">PhD students join through PKU’s CMLR or joint programs with Shanghai AI Lab and Beijing Zhongguancun Academy. We recruit master’s students through PKU’s <a href="https://math.pku.edu.cn/yjs/yjszs/ssyjs/zstz/" target="_blank" rel="noopener">Big Data program (School of Mathematical Sciences)</a> and the <a href="https://ss.pku.edu.cn/zsxx/zstz/index.htm" target="_blank" rel="noopener">School of Software and Microelectronics</a>. For fall 2027 entry, we recommend contacting us about an internship first.</p>
+            </article>
             <article class="join-card"><h3>Postdoc</h3><p class="zh">长期招收博士后，与北京大学鄂维南院士和崔斌教授联合培养，方向包括大模型数据、Data-Centric AI、AI4Science 和智能体系统。</p><p class="en">Long-term postdoc openings are available in LLM data, Data-Centric AI, AI4Science, and agent systems, jointly mentored with Prof. Weinan E and Prof. Bin Cui.</p><div class="join-links"><a href="http://xhslink.com/o/5lwmHswnPvJ" target="_blank" rel="noopener"><span class="zh">崔斌教授联合招聘</span><span class="en">Joint opening with Prof. Bin Cui</span></a><a href="http://xhslink.com/o/5tigrus9ovF" target="_blank" rel="noopener"><span class="zh">鄂维南院士联合招聘</span><span class="en">Joint opening with Prof. Weinan E</span></a></div></article>
-            <article class="join-card"><h3>Research Intern</h3><p class="zh">长期招收研究实习生，可远程/校外实习。适合希望参与 CCF-A 论文、开源系统建设、真实产业数据问题和科研产品化的学生。</p><ul class="zh"><li>参与 DataFlow、MinerU、DataFlex 等系统。</li><li>工业界研究实习和头部企业/研究院资源推荐。</li><li>联系 wentao.zhang@pku.edu.cn 或微信 z1299799152。</li></ul><p class="en">Research interns are welcome year-round, including remote interns. This is suitable for students who want to work on CCF-A papers, open-source systems, real data problems, and research products.</p><ul class="en"><li>Projects include DataFlow, MinerU, and DataFlex.</li><li>Research internship and referral resources are available across leading companies and labs.</li><li>Contact wentao.zhang@pku.edu.cn or WeChat z1299799152.</li></ul></article>
+            <article class="join-card">
+              <h3>Research Intern</h3>
+              <p class="zh">长期招收研究实习生，可远程或校外实习。参与 DataFlow、MinerU、DataFlex 等开源系统研发，围绕产业数据问题撰写 CCF-A 论文，推动成果落地。可推荐至头部企业或研究院实习。联系 wentao.zhang@pku.edu.cn 或<span class="wechat-id">微信 z1299799152。</span></p>
+              <p class="en">Research internships are open year-round, including remote work. Join DataFlow, MinerU or DataFlex to tackle industry data problems, write CCF-A papers and turn research into products. We offer referrals to leading companies and research labs. Email wentao.zhang@pku.edu.cn or contact z1299799152 on WeChat.</p>
+            </article>
           </div>
         </section>
 
@@ -3731,40 +3738,47 @@
                 <div class="service-row">
                   <b><span class="zh">7. 北京中关村学院</span><span class="en">7. Beijing Zhongguancun Academy</span></b>
                   <div class="service-detail">
-                    <span class="zh"><a href="https://www.bza.edu.cn/faculty" target="_blank" rel="noopener">兼职导师 & 项目负责人</a>。</span>
-                    <span class="en"><a href="https://www.bza.edu.cn/faculty" target="_blank" rel="noopener">Adjunct mentor and project lead</a>.</span>
+                    <span class="zh"><a href="https://www.bza.edu.cn/faculty" target="_blank" rel="noopener">兼职博导 &amp; 项目负责人</a>。</span>
+                    <span class="en"><a href="https://www.bza.edu.cn/faculty" target="_blank" rel="noopener">Adjunct PhD Advisor and Project Lead</a>.</span>
                   </div>
                 </div>
                 <div class="service-row">
-                  <b><span class="zh">8. 大数据分析与应用国家工程实验室</span><span class="en">8. National Engineering Laboratory for Big Data Analysis and Applications</span></b>
+                  <b><span class="zh">8. 北京中关村学院&amp;腾讯联合实验室</span><span class="en">8. Beijing Zhongguancun Academy–Tencent Joint Laboratory</span></b>
+                  <div class="service-detail">
+                    <span class="zh">数据方向负责人。</span>
+                    <span class="en">Data Research Lead.</span>
+                  </div>
+                </div>
+                <div class="service-row">
+                  <b><span class="zh">9. 大数据分析与应用国家工程实验室</span><span class="en">9. National Engineering Laboratory for Big Data Analysis and Applications</span></b>
                   <div class="service-detail">
                     <span class="zh"><a href="https://bda.pku.edu.cn/info/1054/2524.htm" target="_blank" rel="noopener">研究员</a>。</span>
                     <span class="en"><a href="https://bda.pku.edu.cn/info/1054/2524.htm" target="_blank" rel="noopener">Researcher</a>.</span>
                   </div>
                 </div>
                 <div class="service-row">
-                  <b><span class="zh">9. 数据智能与安全北京市重点实验室</span><span class="en">9. Beijing Key Laboratory of Data Intelligence and Security</span></b>
+                  <b><span class="zh">10. 数据智能与安全北京市重点实验室</span><span class="en">10. Beijing Key Laboratory of Data Intelligence and Security</span></b>
                   <div class="service-detail">
                     <span class="zh">研究员 · <a href="https://ss.pku.edu.cn/xwzx/xwdt/9e09b93806b4418aa49ec0ebaed0b8e4.htm" target="_blank" rel="noopener">实验室介绍</a></span>
                     <span class="en">Researcher · <a href="https://ss.pku.edu.cn/xwzx/xwdt/9e09b93806b4418aa49ec0ebaed0b8e4.htm" target="_blank" rel="noopener">Lab overview</a></span>
                   </div>
                 </div>
                 <div class="service-row">
-                  <b><span class="zh">10. 高可信软件技术教育部重点实验室</span><span class="en">10. Key Lab of High Confidence Software Technologies (Peking University), Ministry of Education</span></b>
+                  <b><span class="zh">11. 高可信软件技术教育部重点实验室</span><span class="en">11. Key Lab of High Confidence Software Technologies (Peking University), Ministry of Education</span></b>
                   <div class="service-detail">
                     <span class="zh">研究员 · <a href="https://hcst.pku.edu.cn/jgry/rydw.htm#:~:text=%E5%BC%A0%E6%96%87%E6%B6%9B" target="_blank" rel="noopener">人员名单</a></span>
                     <span class="en">Researcher · <a href="https://hcst.pku.edu.cn/jgry/rydw.htm#:~:text=%E5%BC%A0%E6%96%87%E6%B6%9B" target="_blank" rel="noopener">Lab members</a></span>
                   </div>
                 </div>
                 <div class="service-row">
-                  <b><span class="zh">11. 北大-腾讯大模型数据联合实验室</span><span class="en">11. PKU-Tencent Joint Laboratory for Large-Model Data</span></b>
+                  <b><span class="zh">12. 北大-腾讯大模型数据联合实验室</span><span class="en">12. PKU-Tencent Joint Laboratory for Large-Model Data</span></b>
                   <div class="service-detail">
                     <span class="zh">主任 · <a href="https://kjkfb.pku.edu.cn/xtcx/xqhz1/lhyfpt.htm#:~:text=%E8%85%BE%E8%AE%AF%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%95%B0%E6%8D%AE%E8%81%94%E5%90%88%E5%AE%9E%E9%AA%8C%E5%AE%A4" target="_blank" rel="noopener">北大联合研发平台</a></span>
                     <span class="en">Director · <a href="https://kjkfb.pku.edu.cn/xtcx/xqhz1/lhyfpt.htm#:~:text=%E8%85%BE%E8%AE%AF%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%95%B0%E6%8D%AE%E8%81%94%E5%90%88%E5%AE%9E%E9%AA%8C%E5%AE%A4" target="_blank" rel="noopener">PKU joint research platforms</a></span>
                   </div>
                 </div>
                 <div class="service-row">
-                  <b><span class="zh">12. 北京大学图灵班</span><span class="en">12. PKU Turing Class</span></b>
+                  <b><span class="zh">13. 北京大学图灵班</span><span class="en">13. PKU Turing Class</span></b>
                   <div class="service-detail">
                     <span class="zh"><a href="https://cfcs.pku.edu.cn/research/turing_program/research_advisors/z1/index.htm" target="_blank" rel="noopener">科研导师</a>。</span>
                     <span class="en"><a href="https://cfcs.pku.edu.cn/research/turing_program/research_advisors/z1/index.htm" target="_blank" rel="noopener">Research advisor</a>.</span>

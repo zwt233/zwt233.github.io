@@ -313,9 +313,11 @@ Selected Competitions
 -->
 
 
-Laboratory Appointments
+Academic Appointments
 ------
 
+- [Adjunct PhD Advisor and Project Lead](https://www.bza.edu.cn/faculty), Beijing Zhongguancun Academy
+- Data Research Lead, Beijing Zhongguancun Academy–Tencent Joint Laboratory
 - Researcher, [Beijing Key Laboratory of Data Intelligence and Security](https://ss.pku.edu.cn/xwzx/xwdt/9e09b93806b4418aa49ec0ebaed0b8e4.htm)
 - Researcher, [Key Lab of High Confidence Software Technologies (Peking University), Ministry of Education](https://hcst.pku.edu.cn/jgry/rydw.htm#:~:text=%E5%BC%A0%E6%96%87%E6%B6%9B)
 - Director, [PKU-Tencent Joint Laboratory for Large-Model Data](https://kjkfb.pku.edu.cn/xtcx/xqhz1/lhyfpt.htm#:~:text=%E8%85%BE%E8%AE%AF%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%95%B0%E6%8D%AE%E8%81%94%E5%90%88%E5%AE%9E%E9%AA%8C%E5%AE%A4)
