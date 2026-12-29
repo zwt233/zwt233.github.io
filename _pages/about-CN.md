@@ -18,9 +18,11 @@ author_profile: true
 
 **办公地点**: 北京大学静园6号院217室
 
-**<font color=red>2023年秋季入学国际机器学习研究中心的博士轮转名额还有2个空缺！</font>**
+**招生与实习**
 
-**<font color=red>2024年秋季入学的申请考核制博士、硕士（北大数院大数据硕士项目）名额还有空缺，长期招收实习生（可远程校外实习），如感兴趣请直接联系我！</font>**
+依托北京大学国际机器学习研究中心招收博士生，通过上海 AI Lab、北京中关村学院等平台招收联培博士生。依托北京大学[数学科学学院大数据专业硕士项目](https://math.pku.edu.cn/yjs/yjszs/ssyjs/zstz/)和[软件与微电子学院](https://ss.pku.edu.cn/zsxx/zstz/index.htm)招收硕士生。
+
+长期招收实习生，可远程或校外实习。建议申请 2027 年秋季入学的博士生和硕士生先联系实习。如有意向，请直接联系我。
 
 
 <!-- I am looking for the following positions:
