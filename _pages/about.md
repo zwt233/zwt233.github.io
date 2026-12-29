@@ -325,11 +325,11 @@ I introduced **Data-Centric Machine Learning** for graduate students and **Intro
 
 ### Selected student achievements
 
-Students I advise have received NSFC research grants for PhD students, the PKU President’s Scholarship for Doctoral Students, and the National Scholarship.
+Students I advise have received the PKU President’s Scholarship for Doctoral Students and the National Scholarship.
 
 - **2026** · Minghao Xu received the [inaugural Tencent Qingyun Scholarship](https://mp.weixin.qq.com/s/3hHWkPc75njWA-R5GNAQyg).
 - **2026** · Meiyi Qiang, Hao Liang, and Chang Xu won [GOAI](https://developer.aliyun.com/article/1781652) with DataFlow-Agent.
-- **2025** · Hao Liang and coauthors received the [NDBC Sa Shixuan Outstanding Student Paper Award](https://haolpku.github.io/publications/#:~:text=NDBC%202025) for their work on evaluating video-text and video QA data quality.
+- **2025** · Huanyao Zhang was selected for the [CAST Young Talent Development Program for PhD Students](https://rczx.cast.org.cn/sy/zxdt/art/2025/art_f0ca9fedbf1ee0cd2313b2969e979880.html).
 - **2025** · Hao Liang and teammates won the [ICML SeePhys Challenge](https://arxiv.org/abs/2509.06079).
 - **2024** · Wei Jiang and coauthors received the [CIKM Best Student Full Paper Award](https://arxiv.org/abs/2407.13605) for their work on urban flow prediction.
 
