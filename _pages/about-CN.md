@@ -20,7 +20,7 @@ author_profile: true
 
 **招生与实习**
 
-依托北京大学国际机器学习研究中心招收博士生，通过上海 AI Lab、北京中关村学院等平台招收联培博士生。依托北京大学[数学科学学院大数据专业硕士项目](https://math.pku.edu.cn/yjs/yjszs/ssyjs/zstz/)和[软件与微电子学院](https://ss.pku.edu.cn/zsxx/zstz/index.htm)招收硕士生。
+依托[北京大学国际机器学习研究中心](https://cmlr.pku.edu.cn/)招收博士生，通过[上海 AI Lab](https://www.shlab.org.cn/)、[北京中关村学院](https://www.bza.edu.cn/)等平台招收联培博士生。依托北京大学[数学科学学院大数据专业硕士项目](https://math.pku.edu.cn/yjs/yjszs/ssyjs/zstz/)和[软件与微电子学院](https://ss.pku.edu.cn/zsxx/zstz/index.htm)招收硕士生。
 
 长期招收实习生，可远程或校外实习。建议申请 2027 年秋季入学的博士生和硕士生先联系实习。如有意向，请直接联系我。
 

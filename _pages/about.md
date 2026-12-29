@@ -37,7 +37,7 @@ Besides, Wentao has accumulated for 4 years industrial experience in the ML & Da
 - Faculty (Assistant Professor) in Academic
 - Research Scientist in Industry -->
 
-**<font color=red>Openings for PhD students (2 per year), master’s students and research interns.</font>** We recruit master’s students through the [Big Data program at PKU’s School of Mathematical Sciences](https://math.pku.edu.cn/yjs/yjszs/ssyjs/zstz/) and the [School of Software and Microelectronics](https://ss.pku.edu.cn/zsxx/zstz/index.htm). Remote internships are open to students at PKU and other universities. Please contact me directly if interested.
+**<font color=red>Openings for PhD students (2 per year), master’s students and research interns.</font>** PhD students join through [PKU’s CMLR](https://cmlr.pku.edu.cn/) or joint programs with [Shanghai AI Lab](https://www.shlab.org.cn/) and [Beijing Zhongguancun Academy](https://www.bza.edu.cn/). We recruit master’s students through the [Big Data program at PKU’s School of Mathematical Sciences](https://math.pku.edu.cn/yjs/yjszs/ssyjs/zstz/) and the [School of Software and Microelectronics](https://ss.pku.edu.cn/zsxx/zstz/index.htm). Remote internships are open to students at PKU and other universities. Please contact me directly if interested.
 
 <!-- **<font color=red>2023年秋季入学国际机器学习研究中心的博士轮转名额还有1个空缺！</font>**-->
 
@@ -48,7 +48,7 @@ Besides, Wentao has accumulated for 4 years industrial experience in the ML & Da
  **<font color=red>长期招收博士后</font>**，与北京大学[鄂维南](https://bda.pku.edu.cn/info/1161/2022.htm)院士和[崔斌](https://cuibinpku.github.io/index.html)教授联合培养， **<font color=red>如感兴趣请直接联系 wentao.zhang@pku.edu.cn (微信：z1299799152)！</font>**
 博士后招聘链接：[北京大学崔斌教授招聘大模型方向博士后](http://xhslink.com/o/5lwmHswnPvJ)、[北大鄂维南院士、张文涛招聘大模型方向博士后](http://xhslink.com/o/5tigrus9ovF)
 
-**<font color=red>长期招收实习生</font>**，可远程或校外实习。依托[北京大学国际机器学习研究中心](https://cmlr.pku.edu.cn/)招收博士生，通过[上海 AI Lab](https://www.shlab.org.cn/)、[北京中关村学院](https://bjzgca.edu.cn/)等平台招收联培博士生。依托北京大学[数学科学学院大数据专业硕士项目](https://math.pku.edu.cn/yjs/yjszs/ssyjs/zstz/)和[软件与微电子学院](https://ss.pku.edu.cn/zsxx/zstz/index.htm)招收硕士生。建议申请 2027 年秋季入学的博士生和硕士生先联系实习。
+**<font color=red>长期招收实习生</font>**，可远程或校外实习。依托[北京大学国际机器学习研究中心](https://cmlr.pku.edu.cn/)招收博士生，通过[上海 AI Lab](https://www.shlab.org.cn/)、[北京中关村学院](https://www.bza.edu.cn/)等平台招收联培博士生。依托北京大学[数学科学学院大数据专业硕士项目](https://math.pku.edu.cn/yjs/yjszs/ssyjs/zstz/)和[软件与微电子学院](https://ss.pku.edu.cn/zsxx/zstz/index.htm)招收硕士生。建议申请 2027 年秋季入学的博士生和硕士生先联系实习。
 
 
 
