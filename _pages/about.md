@@ -257,30 +257,48 @@ Contributed Open-source Projects
 <img src="/images/angel_logo.png" width="30%"> 
 </p>
   
-Selected Awards
+Project Honors
 ------
-26. National Young Talent（国家级青年人才）.
-25. Boya Young Scholar, Peking University（北京大学博雅青年学者）.
-24. [Special Prize of Guangdong Science and Technology Progress Award](https://www.sme-gov.cn/guangdong-news-173213.html)（广东省科技进步特等奖）, 2026.
-24. [Pujiang Young Scholar](https://www.shlab.org.cn/news/5444242)（浦江青年学者）, 2026.
-24. [Zhiyuan Scholar](https://kw.beijing.gov.cn/xwdt/kcyx/xwdtshgg/202602/t20260212_4510418.html)（智源学者）, 2026.
-24. [ACM SIGMOD China Rising Star Award](https://china.acm.org/awards.html)（ACM SIGMOD中国新星奖）, 2025.
-24. ["High-Tech Innovation Program" Young Talent Support Project](https://www.sme-gov.cn/beijing-news-64898.html)（“高创计划”青年人才托举工程）, 2025.
-24. 🏆 [Best Student Full Paper Award](https://cikm2024.org/), ***CIKM 2024***.
-25. Weiming Young Scholar, Peking University, 2024
-21. [First Prize of Scientific and Technological Progress Award](https://www.cie.org.cn/list_43/12031.html)（科技进步一等奖）, CIE（中国电子学会）, 2023
-21. [Outstanding Doctoral Dissertation Award](https://caai.cn/index.php?s=/home/article/detail/id/3463.html)（优秀博士学会论文奖）, CAAI（中国人工智能学会）  **(10 people in China)**, 2023
-21. [Outstanding Doctoral Dissertation Award](https://mp.weixin.qq.com/s/nCAuWHX3AlTkMIJL83DVzw)（优秀博士学会论文奖）, Beijing  **(14 people in PKU, and 104 people in Beijing)**, 2023
-24. 🏆 [Best Paper Runner Up Award](http://www.apweb-waim2023.com/), ***APWeb-WAIM 2023***.
-24. [Rising Star](https://mp.weixin.qq.com/s/Lecza9L8zgZYDPdKpkP2XA) (云帆奖-明日之星), World AI Conference, 2022.
-23. 🏆 [Best Student Paper Award](https://www2022.thewebconf.org/awards/) of ***WWW 2022*** **(1/1822,  the 2nd WWW Best Student Paper from China)**, 2022
-22. [IVADO Postdoctoral Fellowship](https://ivado.ca/en/research-community/), Canada
-21. [Outstanding Doctoral Dissertation Award](https://grs.pku.edu.cn/xwgz11/xxgk11/xwsy111/364670.htm)（优秀博士学会论文奖）, Peking University  **(Sole winner in Computer Software and Theory)**, 2022
-19. [Outstanding Graduate of Beijing](https://xgb.pku.edu.cn/docs/2022-06/20220606163325764115.pdf), China, 2022
-16. [The Big Data Expo Leading Technology Achievement Award](https://mp.weixin.qq.com/s/TlNywcR4pCl1c84KLTpeNA), China International Big Data Industry Expo (Angel Graph project), 2022
-14. [Merit Student of Beijing](https://xgb.pku.edu.cn/sylm/133002.htm) **(2 people in EECS, and 58 people in PKU)**, 2021
-13. [Apple Scholar in AI/ML](https://machinelearning.apple.com/updates/apple-scholars-aiml-2021) **(1 person in China, and 15 people in the world)**, 2021
 
+- **2026 · DataFlow** — [InfoQ’s 2026 China Technology List](https://mp.weixin.qq.com/s/tZdSEKxpf7XY2wTxhUvUQA) · [Top 15 Data and Infrastructure Software Products](https://static001.geekbang.org/infoq/e1/e1ff87da51439bd4daf356296829f3e3.png)
+- **2026 · DataFlow & DataFlex** — [Youth Open Source Fund Seed Program, Second Cohort](https://mp.weixin.qq.com/s/CT0kThW7ZIWLqSn9b-DT1Q) · [Selected as Key Projects](https://www.metax-tech.com/ndetail/12707.html)
+- **2026 · DataFlex** — 4th OpenAtom Competition, Open Source Industry Solutions Innovation Contest, Foundational Software and Solutions Track · [Third Prize](https://www.oschina.net/oa2026/winners)
+- **2026 · DataFlow-Agent** — Shanghai Open Source Software Application Innovation Competition, Open Source AI Tools Track · [First Prize](https://www.oschina.net/os2026/winners)
+- **2026 · DataFlow-Agent** — Global Open-source AI Challenge (GOAI), Agent Infra Track · [Track Champion](https://www.goaihz.com/news/zongjuesaibanjiang)
+- **2026 · Large-Scale Cross-Modal AI Platform** — Guangdong Science and Technology Progress Award (2025 cycle) · [Special Prize](https://ep.ycwb.com/epaper/ycwb/html/2026-10/28/content_2975_770267.htm)
+- **2026 · K12-KGraph** — MinerU Frontier Corpus and Data Intelligence Challenge, AGI4S Frontier Corpus Track · [Second Prize](https://github.com/haolpku/K12-KGraph)
+- **2025 · DataFlow** — Language and Intelligence Challenge (LIC), BAAI Track 2 · [First Prize](https://github.com/OpenDCAI/DataFlow#-11-awards--achievements)
+- **2025 · SeePhys** — [ICML 2025 AI for Math Challenge, Track 2, Physics Reasoning with Diagrams and Expressions](https://sites.google.com/view/ai4mathworkshopicml2025/awards) · [First Place](https://github.com/user-attachments/assets/8f28e0fe-c883-42c0-b224-3693f6281a14)
+- **2024 · Angel** — World Internet Conference, Angel Large-Scale Machine Learning Platform · [Award for Pioneering Science and Technology](https://cn.wicinternet.org/2024-11/25/content_37698618.htm)
+- **2023 · Hetu** — International Open Benchmark Council (BenchCouncil) · [Top 100 Open Source Achievement Award (RFC)](https://www.scholat.com/orgPost.html?id=1632)
+- **2023 · Angel** — Chinese Institute of Electronics (CIE), Angel Machine Learning Platform · [First Prize for Scientific and Technological Progress](https://www.cie.org.cn/list_43/12219.html)
+- **2022 · Angel Graph** — [China International Big Data Industry Expo](https://mp.weixin.qq.com/s/TlNywcR4pCl1c84KLTpeNA) · [Leading Technology Achievement Award](https://cloud.tencent.com/developer/article/2013088)
+
+Personal Honors
+------
+
+- National Young Talent（国家级青年人才）
+- Boya Young Scholar, Peking University（北京大学博雅青年学者）
+- **2026** · [Pujiang Young Scholar](https://www.shlab.org.cn/news/5444242)（浦江青年学者）
+- **2026** · [Zhiyuan Scholar](https://kw.beijing.gov.cn/xwdt/kcyx/xwdtshgg/202602/t20260212_4510418.html)（智源学者）
+- **2025** · [ACM SIGMOD China Rising Star Award](https://china.acm.org/awards.html)（ACM SIGMOD 中国新星奖）
+- **2025** · [High-Tech Innovation Program Young Talent Support Project](https://www.sme-gov.cn/beijing-news-64898.html)（“高创计划”青年人才托举工程）
+- **2025** · [Huawei Spark Award](https://news.qq.com/rain/a/20250710A03JS700)（华为火花奖）
+- **2024** · [Weiming Young Scholar, Peking University](https://www.pku.edu.cn/)（北京大学未名青年学者）
+- **2023** · [CAAI Outstanding Doctoral Dissertation Award](https://caai.cn/index.php?s=/home/article/detail/id/3463.html)（中国人工智能学会优秀博士学位论文奖） (10 people in China)
+- **2023** · [Beijing Outstanding Doctoral Dissertation Award](https://mp.weixin.qq.com/s/nCAuWHX3AlTkMIJL83DVzw)（北京市优秀博士学位论文奖） (14 people in PKU, and 104 people in Beijing)
+- **2022** · [World AI Conference Rising Star](https://mp.weixin.qq.com/s/Lecza9L8zgZYDPdKpkP2XA)（世界人工智能大会云帆奖）
+- [IVADO Postdoctoral Fellowship, Canada](https://ivado.ca/en/research-community/)（IVADO 博士后奖学金，加拿大）
+- **2022** · [PKU Outstanding Doctoral Dissertation Award](https://grs.pku.edu.cn/xwgz11/xxgk11/xwsy111/364670.htm)（北京大学优秀博士学位论文奖） (Sole winner in Computer Software and Theory)
+- **2022** · [Outstanding Graduate of Beijing](https://xgb.pku.edu.cn/docs/2022-06/20220606163325764115.pdf)（北京市优秀毕业生）
+- **2021** · [Merit Student of Beijing](https://xgb.pku.edu.cn/sylm/133002.htm)（北京市三好学生） (2 people in EECS, and 58 people in PKU)
+- **2021** · [Apple Scholar in AI/ML](https://machinelearning.apple.com/updates/apple-scholars-aiml-2021) (1 person in China, and 15 people in the world)
+
+### Paper Awards
+
+- **2024** · [CIKM · Best Student Full Paper Award](https://cikm2024.org/)
+- **2023** · [APWeb-WAIM · Best Paper Runner-Up Award](http://www.apweb-waim2023.com/)
+- **2022** · [WWW · Best Student Paper Award](https://www2022.thewebconf.org/awards/) (1/1822,  the 2nd WWW Best Student Paper from China)
   
 <!-- 21. [Outstanding Doctoral Dissertation Award](https://jw.beijing.gov.cn/kyc/tzgg_15522/202311/t20231124_3309126.html), Beijing **(Sole winner in PKU CS, and 104 people in Beijing)**, 2023
 17. Candidate of [May 4th Medal](https://mp.weixin.qq.com/s/AbqR2yFyduYn2PcZYbhXww)（五四奖章） **(Each School recommends 1 candidate, highest honor in PKU)**, 2022

@@ -148,22 +148,52 @@ Contributed Open-source Projects
 <img src="/images/Openbox.png" width="30%">
 </p>
   
-Selected Awards
+项目荣誉
 ------
-24. [Special Prize of Guangdong Science and Technology Progress Award](https://www.sme-gov.cn/guangdong-news-173213.html)（广东省科技进步特等奖）, 2026.
-24. 🏆 [Best Paper Runner Up Award](http://www.apweb-waim2023.com/), ***APWeb-WAIM 2023***.
-24. [Rising Star](https://mp.weixin.qq.com/s/Lecza9L8zgZYDPdKpkP2XA) (云帆奖-明日之星), World AI Conference, 2022.
-23. 🏆 [Best Student Paper Award](https://www2022.thewebconf.org/awards/) of ***WWW 2022*** **(1/1822,  the second WWW Best Student Paper from China)**, 2022
-22. [IVADO Postdoctoral Fellowship](https://ivado.ca/en/research-community/), Canada
-21. [Outstanding Doctoral Dissertation Award](https://grs.pku.edu.cn/xwgz11/xxgk11/xwsy111/364670.htm), Peking University  **(Sole winner in Computer Software and Theory)**, 2022
-19. [Outstanding Graduate of Beijing](https://xgb.pku.edu.cn/docs/2022-06/20220606163325764115.pdf), China, 2022
-17. Candidate of [May 4th Medal](https://mp.weixin.qq.com/s/AbqR2yFyduYn2PcZYbhXww) **(Each School recommends 1 candidate, highest honor in PKU)**, 2022
-16. [The Big Data Expo Leading Technology Achievement Award](https://mp.weixin.qq.com/s/TlNywcR4pCl1c84KLTpeNA), China International Big Data Industry Expo (Angel Graph project), 2022
-15. Candidate of [People of the Year](https://mp.weixin.qq.com/s/zEcwHYsjqLhTsCDTnS-fsA) **(1 people in EECS, and 42 people in PKU)**, 2021
-14. [Merit Student of Beijing](https://xgb.pku.edu.cn/sylm/133002.htm) **(2 people in EECS, and 58 people in PKU)**, 2021
-13. [Apple Scholar in AI/ML](https://machinelearning.apple.com/updates/apple-scholars-aiml-2021) **(1 person in China, and 15 people in the world)**, 2021
-11. National Scholarship **(Top 1% in PKU)**, 2019, 2021
-8. [Baidu Scholarship Nominee](http://scholarship.baidu.com/) **(20 people in the world)**, 2021
+
+- **2026 · DataFlow** — [InfoQ 极客传媒「2026 中国技术力量年度榜单」](https://mp.weixin.qq.com/s/tZdSEKxpf7XY2wTxhUvUQA) · [数据与基础软件产品 TOP 15](https://static001.geekbang.org/infoq/e1/e1ff87da51439bd4daf356296829f3e3.png)
+- **2026 · DataFlow、DataFlex** — [青年开源专项基金种子计划（第二批）](https://mp.weixin.qq.com/s/CT0kThW7ZIWLqSn9b-DT1Q) · [入选重点级项目](https://www.metax-tech.com/ndetail/12707.html)
+- **2026 · DataFlex** — 第四届开放原子大赛 · 开源行业解决方案创新赛，开源基础软件与解决方案赛道 · [三等奖](https://www.oschina.net/oa2026/winners)
+- **2026 · DataFlow-Agent** — 上海开源软件应用创新大赛 · 开源 AI 工具赛道 · [一等奖](https://www.oschina.net/os2026/winners)
+- **2026 · DataFlow-Agent** — 世界人工智能开源大赛（GOAI）· 新智基座（Agent Infra）赛道 · [赛道冠军](https://www.goaihz.com/news/zongjuesaibanjiang)
+- **2026 · 超大规模跨模态人工智能应用平台** — 广东省科技进步奖（2025 年度） · [特等奖](https://ep.ycwb.com/epaper/ycwb/html/2026-10/28/content_2975_770267.htm)
+- **2026 · K12-KGraph** — MinerU 前沿语料与数据智能挑战赛 · AGI4S 前沿语料赛道 · [二等奖](https://github.com/haolpku/K12-KGraph)
+- **2025 · DataFlow** — 语言与智能技术竞赛（LIC）· 智源研究院赛道二 · [一等奖](https://github.com/OpenDCAI/DataFlow#-11-awards--achievements)
+- **2025 · SeePhys 多模态物理推理** — [ICML 2025 AI for Math 挑战赛 · 图示与表达式物理推理赛道](https://sites.google.com/view/ai4mathworkshopicml2025/awards) · [第一名](https://github.com/user-attachments/assets/8f28e0fe-c883-42c0-b224-3693f6281a14)
+- **2024 · Angel** — 世界互联网大会 · Angel 大规模机器学习平台关键技术与应用 · [领先科技奖](https://cn.wicinternet.org/2024-11/25/content_37698618.htm)
+- **2023 · 河图（Hetu）** — 国际测试委员会（BenchCouncil） · [世界开源杰出成果 TOP 100](https://www.scholat.com/orgPost.html?id=1632)
+- **2023 · Angel** — 中国电子学会 · 面向大规模数据的 Angel 机器学习平台关键技术及应用 · [科技进步一等奖](https://www.cie.org.cn/list_43/12219.html)
+- **2022 · Angel Graph** — [中国国际大数据产业博览会（数博会）](https://mp.weixin.qq.com/s/TlNywcR4pCl1c84KLTpeNA) · [领先科技成果奖](https://cloud.tencent.com/developer/article/2013088)
+
+个人荣誉
+------
+
+- 国家级青年人才
+- 北京大学博雅青年学者
+- **2026** · [浦江青年学者](https://www.shlab.org.cn/news/5444242)
+- **2026** · [智源学者](https://kw.beijing.gov.cn/xwdt/kcyx/xwdtshgg/202602/t20260212_4510418.html)
+- **2025** · [ACM SIGMOD 中国新星奖](https://china.acm.org/awards.html)
+- **2025** · [高科技创新计划青年人才支持项目](https://www.sme-gov.cn/beijing-news-64898.html)
+- **2025** · [华为火花奖](https://news.qq.com/rain/a/20250710A03JS700)
+- **2024** · [北京大学未名青年学者](https://www.pku.edu.cn/)
+- **2023** · [中国人工智能学会优秀博士学位论文奖](https://caai.cn/index.php?s=/home/article/detail/id/3463.html)
+- **2023** · [北京市优秀博士学位论文奖](https://mp.weixin.qq.com/s/nCAuWHX3AlTkMIJL83DVzw)
+- **2022** · [世界人工智能大会云帆奖](https://mp.weixin.qq.com/s/Lecza9L8zgZYDPdKpkP2XA)
+- [IVADO 博士后奖学金，加拿大](https://ivado.ca/en/research-community/)
+- **2022** · [北京大学优秀博士学位论文奖](https://grs.pku.edu.cn/xwgz11/xxgk11/xwsy111/364670.htm)（计算机软件与理论专业唯一获奖者）
+- **2022** · [北京市优秀毕业生](https://xgb.pku.edu.cn/docs/2022-06/20220606163325764115.pdf)
+- **2022** · [北京大学五四奖章](https://mp.weixin.qq.com/s/AbqR2yFyduYn2PcZYbhXww)候选人（每院推荐 1 人）
+- **2021** · [北京市三好学生](https://xgb.pku.edu.cn/sylm/133002.htm)（信息科学技术学院 2 人，全校 58 人）
+- **2021** · [Apple Scholar in AI/ML](https://machinelearning.apple.com/updates/apple-scholars-aiml-2021)（中国 1 人，全球 15 人）
+- **2021** · [北京大学年度人物](https://mp.weixin.qq.com/s/zEcwHYsjqLhTsCDTnS-fsA)候选人（信息科学技术学院 1 人，全校 42 人）
+- **2021、2019** · 国家奖学金（前 1%）
+- **2021** · [百度奖学金](http://scholarship.baidu.com/)提名（全球 20 人）
+
+### 论文奖
+
+- **2024** · [CIKM 最佳学生长文奖](https://cikm2024.org/)
+- **2023** · [APWeb-WAIM 最佳论文亚军奖](http://www.apweb-waim2023.com/)
+- **2022** · [WWW 最佳学生论文奖](https://www2022.thewebconf.org/awards/)（1/1822，中国第二篇获此奖的论文）
   
 Selected Competitions
 ------

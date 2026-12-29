@@ -1027,16 +1027,88 @@
       font-weight: 800;
     }
 
-    .group-grid,
-    .awards-grid {
+    .group-grid {
       display: grid;
       gap: 12px;
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .awards-grid {
-      align-items: stretch;
-      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      scroll-margin-top: inherit;
+      display: grid;
+      gap: 26px 36px;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    }
+
+    .awards-card {
+      display: flex;
+      flex-direction: column;
+      scroll-margin-top: inherit;
+    }
+
+    .awards-card h2 {
+      border-bottom: 2px solid var(--navy);
+      font-size: 1.55rem;
+      margin: 0;
+      padding-bottom: 10px;
+    }
+
+    .awards-card h3 {
+      border-bottom: 1px solid var(--navy);
+      font-size: 1.1rem;
+      margin: 18px 0 0;
+      padding-bottom: 8px;
+    }
+
+    .honors {
+      display: flex;
+      flex-direction: column;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .honors:first-of-type {
+      flex: 1;
+    }
+
+    .honors li {
+      align-items: baseline;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      flex: 1 0 auto;
+      font-size: 0.95rem;
+      gap: 12px;
+      grid-template-columns: 4ch minmax(0, 1fr);
+      line-height: 1.45;
+      padding: 9px 0;
+    }
+
+    #personal-honors li {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .honors time {
+      color: var(--pku);
+      font-size: 0.86rem;
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+    }
+
+    .honor-title {
+      align-items: baseline;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2px 12px;
+      justify-content: space-between;
+    }
+
+    .honor-detail {
+      text-wrap: pretty;
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin-top: 3px;
     }
 
     .dense-card {
@@ -1060,26 +1132,31 @@
     }
 
     .awards-card a {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .honor-title a {
       color: #0b63ce;
-      font-weight: 800;
+    }
+
+    .honor-detail a {
+      color: inherit;
+      font-weight: inherit;
       text-decoration: underline;
-      text-decoration-thickness: 1.5px;
+      text-decoration-color: #9aaabd;
       text-underline-offset: 3px;
     }
 
-    .awards-card a:visited {
-      color: #0b63ce;
-    }
-
-    .awards-card a:hover {
+    .awards-card a:hover,
+    .awards-card a:focus-visible {
       color: #084a99;
-      text-decoration-thickness: 2px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
 
     .service-card {
-      align-self: stretch;
-      display: flex;
-      flex-direction: column;
+      grid-column: 1 / -1;
     }
 
     .service-list {
@@ -1378,7 +1455,15 @@
       margin-bottom: 4px;
     }
 
-    .bio-point span {
+    .bio-point b a:hover {
+      text-decoration: underline;
+    }
+
+    .bio-point span + b {
+      margin-top: 8px;
+    }
+
+    .bio-point > span {
       color: var(--muted);
       display: block;
       font-size: 0.86rem;
@@ -1586,7 +1671,7 @@
       border: 1px solid var(--line);
       margin-bottom: 22px;
       padding: 28px;
-      scroll-margin-top: 112px;
+      scroll-margin-top: var(--section-offset, 112px);
     }
 
     .section-head {
@@ -2110,8 +2195,7 @@
       .books-grid,
       .partner-grid,
       .student-grid,
-      .join-grid,
-      .awards-grid {
+      .join-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
@@ -2145,6 +2229,12 @@
       }
     }
 
+    @media (max-width: 960px) {
+      .awards-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
     @media (max-width: 720px) {
       .shell {
         padding: 12px;
@@ -2153,7 +2243,36 @@
       .topbar {
         align-items: flex-start;
         flex-direction: column;
+        gap: 6px;
+        padding: 10px;
         top: 8px;
+      }
+
+      .nav {
+        display: grid;
+        gap: 2px;
+        grid-template-columns: repeat(3, 1fr) auto;
+        text-align: center;
+        width: 100%;
+      }
+
+      .nav a {
+        font-size: 0.84rem;
+        padding: 8px 0;
+      }
+
+      .lang-switch {
+        justify-self: center;
+        padding: 2px;
+      }
+
+      .lang-switch button {
+        font-size: 0.85rem;
+        padding: 7px;
+      }
+
+      .honor-detail {
+        text-wrap: balance;
       }
 
       .brand {
@@ -2172,8 +2291,7 @@
       .partner-grid,
       .student-grid,
       .paper-grid,
-      .join-grid,
-      .awards-grid {
+      .join-grid {
         grid-template-columns: 1fr;
       }
 
@@ -2191,7 +2309,7 @@
 
       .section {
         padding: 18px;
-        scroll-margin-top: 220px;
+        scroll-margin-top: var(--section-offset, 200px);
       }
 
       .paper-tools {
@@ -2287,6 +2405,7 @@
           <a href="#books"><span class="zh">著作</span><span class="en">Books</span></a>
           <a href="#papers"><span class="zh">论文</span><span class="en">Papers</span></a>
           <a href="#join"><span class="zh">加入我们</span><span class="en">Join us</span></a>
+          <a href="#awards-service"><span class="zh">荣誉</span><span class="en">Honors</span></a>
           <span class="lang-switch" aria-label="Language switch">
             <button type="button" class="active" data-lang="zh">ZH</button>
             <button type="button" data-lang="en">EN</button>
@@ -2324,9 +2443,12 @@
                 <span class="en">NSFC Major Research Plan, MOST key R&D project subtopic, MOE disciplinary breakthrough project (Co-PI), and the PKU-Tencent Joint Laboratory for Large-Model Data.</span>
               </div>
               <div class="bio-point">
-                <b class="zh">荣誉与论文奖</b><b class="en">Honors & awards</b>
-                <span class="zh">国家级青年人才、北京大学博雅青年学者、智源学者、浦江青年学者、广东省科技进步特等奖、电子学会科技进步一等奖、世界人工智能大会云帆奖、ACM SIGMOD 中国新星奖、世界互联网大会领先科技成果奖、华为火花奖等。</span>
-                <span class="en">National Young Talent, Boya Young Scholar at Peking University, Zhiyuan Scholar, Pujiang Young Scholar, Special Prize of Guangdong Science and Technology Progress Award, CIE Science and Technology Progress Award, WAIC Rising Star, ACM SIGMOD China Rising Star, World Internet Conference leading achievement, Huawei Spark Award, and more.</span>
+                <b><a href="#personal-honors"><span class="zh">个人荣誉</span><span class="en">Personal Honors</span></a></b>
+                <span class="zh">国家级青年人才、北京大学博雅青年学者、智源学者、浦江青年学者、世界人工智能大会云帆奖、ACM SIGMOD 中国新星奖、华为火花奖等。</span>
+                <span class="en">National Young Talent, PKU Boya Young Scholar, Zhiyuan Scholar, Pujiang Young Scholar, WAIC Rising Star, ACM SIGMOD China Rising Star, and Huawei Spark Award.</span>
+                <b><a href="#project-honors"><span class="zh">项目荣誉</span><span class="en">Project Honors</span></a></b>
+                <span class="zh">广东省科技进步特等奖、中国电子学会科技进步一等奖、世界互联网大会领先科技奖、InfoQ 数据与基础软件产品 TOP 15 等。</span>
+                <span class="en">Guangdong Science and Technology Progress Special Prize, CIE Science and Technology Progress First Prize, World Internet Conference Award for Pioneering Science and Technology, and InfoQ Top 15 Data and Infrastructure Software Products.</span>
               </div>
               <div class="bio-point">
                 <b class="zh">学术影响力</b><b class="en">Academic impact</b>
@@ -3433,34 +3555,128 @@
         </section>
 
         <section class="section" id="awards-service">
-          <div class="section-head"><div><div class="eyebrow"><span class="zh">奖项与服务</span><span class="en">Awards & Service</span></div><h2><span class="zh">代表性荣誉 / 学术组织兼职与服务</span><span class="en">Selected Awards / Academic Service</span></h2></div></div>
           <div class="awards-grid">
-            <article class="dense-card awards-card">
-              <h3><span class="zh">代表性荣誉</span><span class="en">Selected Awards</span></h3>
-              <ul>
-                <li><span class="zh">国家级青年人才</span><span class="en">National Young Talent</span></li>
-                <li><span class="zh">北京大学博雅青年学者</span><span class="en">Boya Young Scholar, Peking University</span></li>
-                <li><a href="https://www.shlab.org.cn/news/5444242" target="_blank" rel="noopener"><span class="zh">浦江青年学者</span><span class="en">Pujiang Young Scholar</span></a>, 2026.</li>
-                <li><a href="https://kw.beijing.gov.cn/xwdt/kcyx/xwdtshgg/202602/t20260212_4510418.html" target="_blank" rel="noopener"><span class="zh">智源学者</span><span class="en">Zhiyuan Scholar</span></a>, 2026.</li>
-                <li><a href="https://www.sme-gov.cn/guangdong-news-173213.html" target="_blank" rel="noopener"><span class="zh">广东省科技进步特等奖</span><span class="en">Special Prize of Guangdong Science and Technology Progress Award</span></a>, 2026.</li>
-                <li><a href="https://china.acm.org/awards.html" target="_blank" rel="noopener"><span class="zh">ACM SIGMOD 中国新星奖</span><span class="en">ACM SIGMOD China Rising Star Award</span></a>, 2025.</li>
-                <li><a href="https://www.sme-gov.cn/beijing-news-64898.html" target="_blank" rel="noopener"><span class="zh">高科技创新计划青年人才支持项目</span><span class="en">High-Tech Innovation Program Young Talent Support Project</span></a>, 2025.</li>
-                <li><a href="https://news.qq.com/rain/a/20250710A03JS700" target="_blank" rel="noopener"><span class="zh">华为火花奖</span><span class="en">Huawei Spark Award</span></a>, 2025.</li>
-                <li><a href="https://www.codabench.org/competitions/7925" target="_blank" rel="noopener"><span class="zh">ICML 2025 SeePhys 多模态物理推理比赛冠军</span><span class="en">ICML 2025 SeePhys Multimodal Physics Reasoning Challenge Champion</span></a>, 2025.</li>
-                <li><a href="https://cikm2024.org/" target="_blank" rel="noopener"><span class="zh">CIKM 2024 最佳学生长文奖</span><span class="en">Best Student Full Paper Award, CIKM 2024</span></a>.</li>
-                <li><a href="https://www.pku.edu.cn/" target="_blank" rel="noopener"><span class="zh">北京大学未名青年学者</span><span class="en">Weiming Young Scholar, Peking University</span></a>, 2024.</li>
-                <li><a href="https://www.cie.org.cn/list_43/12031.html" target="_blank" rel="noopener"><span class="zh">中国电子学会科技进步一等奖</span><span class="en">First Prize of Scientific and Technological Progress Award, CIE</span></a>, 2023.</li>
-                <li><a href="https://caai.cn/index.php?s=/home/article/detail/id/3463.html" target="_blank" rel="noopener"><span class="zh">中国人工智能学会优秀博士学位论文奖</span><span class="en">CAAI Outstanding Doctoral Dissertation Award</span></a>, 2023.</li>
-                <li><a href="https://mp.weixin.qq.com/s/nCAuWHX3AlTkMIJL83DVzw" target="_blank" rel="noopener"><span class="zh">北京市优秀博士学位论文奖</span><span class="en">Beijing Outstanding Doctoral Dissertation Award</span></a>, 2023.</li>
-                <li><a href="http://www.apweb-waim2023.com/" target="_blank" rel="noopener"><span class="zh">APWeb-WAIM 2023 最佳论文亚军奖</span><span class="en">Best Paper Runner Up Award, APWeb-WAIM 2023</span></a>.</li>
-                <li><a href="https://mp.weixin.qq.com/s/Lecza9L8zgZYDPdKpkP2XA" target="_blank" rel="noopener"><span class="zh">世界人工智能大会云帆奖</span><span class="en">World AI Conference Rising Star</span></a>, 2022.</li>
-                <li><a href="https://www2022.thewebconf.org/awards/" target="_blank" rel="noopener"><span class="zh">WWW 2022 最佳学生论文奖</span><span class="en">WWW 2022 Best Student Paper Award</span></a>.</li>
-                <li><a href="https://ivado.ca/en/research-community/" target="_blank" rel="noopener"><span class="zh">IVADO 博士后奖学金，加拿大</span><span class="en">IVADO Postdoctoral Fellowship, Canada</span></a>.</li>
-                <li><a href="https://grs.pku.edu.cn/xwgz11/xxgk11/xwsy111/364670.htm" target="_blank" rel="noopener"><span class="zh">北京大学优秀博士学位论文奖</span><span class="en">PKU Outstanding Doctoral Dissertation Award</span></a>, 2022.</li>
-                <li><a href="https://xgb.pku.edu.cn/docs/2022-06/20220606163325764115.pdf" target="_blank" rel="noopener"><span class="zh">北京市优秀毕业生</span><span class="en">Outstanding Graduate of Beijing</span></a>, 2022.</li>
-                <li><a href="https://mp.weixin.qq.com/s/TlNywcR4pCl1c84KLTpeNA" target="_blank" rel="noopener"><span class="zh">世界互联网大会 / 数博会领先科技成果奖</span><span class="en">World Internet Conference / Big Data Expo Leading Technology Achievement Award</span></a>, 2022.</li>
-                <li><a href="https://xgb.pku.edu.cn/sylm/133002.htm" target="_blank" rel="noopener"><span class="zh">北京市三好学生</span><span class="en">Merit Student of Beijing</span></a>, 2021.</li>
-                <li><a href="https://machinelearning.apple.com/updates/apple-scholars-aiml-2021" target="_blank" rel="noopener"><span class="zh">Apple Scholar in AI/ML</span><span class="en">Apple Scholar in AI/ML</span></a>, 2021.</li>
+            <article class="awards-card" id="project-honors">
+              <h2><span class="zh">项目荣誉</span><span class="en">Project Honors</span></h2>
+              <ul class="honors">
+                <li>
+                  <time datetime="2026">2026</time>
+                  <div>
+                    <div class="honor-title"><strong>DataFlow</strong><a href="https://static001.geekbang.org/infoq/e1/e1ff87da51439bd4daf356296829f3e3.png" target="_blank" rel="noopener"><span class="zh">数据与基础软件产品 TOP 15</span><span class="en">Top 15 Data and Infrastructure Software Products</span></a></div>
+                    <div class="honor-detail"><a href="https://mp.weixin.qq.com/s/tZdSEKxpf7XY2wTxhUvUQA" target="_blank" rel="noopener"><span class="zh">InfoQ 极客传媒「2026 中国技术力量年度榜单」</span><span class="en">InfoQ’s 2026 China Technology List</span></a></div>
+                  </div>
+                </li>
+                <li>
+                  <time datetime="2026">2026</time>
+                  <div>
+                    <div class="honor-title"><strong><span class="zh">DataFlow、DataFlex</span><span class="en">DataFlow &amp; DataFlex</span></strong><a href="https://www.metax-tech.com/ndetail/12707.html" target="_blank" rel="noopener"><span class="zh">入选重点级项目</span><span class="en">Selected as Key Projects</span></a></div>
+                    <div class="honor-detail"><a href="https://mp.weixin.qq.com/s/CT0kThW7ZIWLqSn9b-DT1Q" target="_blank" rel="noopener"><span class="zh">青年开源专项基金种子计划（第二批）</span><span class="en">Youth Open Source Fund Seed Program, Second Cohort</span></a></div>
+                  </div>
+                </li>
+                <li>
+                  <time datetime="2026">2026</time>
+                  <div>
+                    <div class="honor-title"><strong>DataFlex</strong><a href="https://www.oschina.net/oa2026/winners" target="_blank" rel="noopener"><span class="zh">三等奖</span><span class="en">Third Prize</span></a></div>
+                    <div class="honor-detail"><span class="zh">第四届开放原子大赛 · 开源行业解决方案创新赛，开源基础软件与解决方案赛道</span><span class="en">4th OpenAtom Competition, Open Source Industry Solutions Innovation Contest, Foundational Software and Solutions Track</span></div>
+                  </div>
+                </li>
+                <li>
+                  <time datetime="2026">2026</time>
+                  <div>
+                    <div class="honor-title"><strong>DataFlow-Agent</strong><a href="https://www.oschina.net/os2026/winners" target="_blank" rel="noopener"><span class="zh">一等奖</span><span class="en">First Prize</span></a></div>
+                    <div class="honor-detail"><span class="zh">上海开源软件应用创新大赛 · 开源 AI 工具赛道</span><span class="en">Shanghai Open Source Software Application Innovation Competition, Open Source AI Tools Track</span></div>
+                  </div>
+                </li>
+                <li>
+                  <time datetime="2026">2026</time>
+                  <div>
+                    <div class="honor-title"><strong>DataFlow-Agent</strong><a href="https://www.goaihz.com/news/zongjuesaibanjiang" target="_blank" rel="noopener"><span class="zh">赛道冠军</span><span class="en">Track Champion</span></a></div>
+                    <div class="honor-detail"><span class="zh">世界人工智能开源大赛（GOAI）· 新智基座（Agent Infra）赛道</span><span class="en">Global Open-source AI Challenge (GOAI), Agent Infra Track</span></div>
+                  </div>
+                </li>
+                <li>
+                  <time datetime="2026">2026</time>
+                  <div>
+                    <div class="honor-title"><strong><span class="zh">超大规模跨模态人工智能应用平台</span><span class="en">Large-Scale Cross-Modal AI Platform</span></strong><a href="https://ep.ycwb.com/epaper/ycwb/html/2026-10/28/content_2975_770267.htm" target="_blank" rel="noopener"><span class="zh">特等奖</span><span class="en">Special Prize</span></a></div>
+                    <div class="honor-detail"><span class="zh">广东省科技进步奖（2025 年度）</span><span class="en">Guangdong Science and Technology Progress Award (2025 cycle)</span></div>
+                  </div>
+                </li>
+                <li>
+                  <time datetime="2026">2026</time>
+                  <div>
+                    <div class="honor-title"><strong>K12-KGraph</strong><a href="https://github.com/haolpku/K12-KGraph" target="_blank" rel="noopener"><span class="zh">二等奖</span><span class="en">Second Prize</span></a></div>
+                    <div class="honor-detail"><span class="zh">MinerU 前沿语料与数据智能挑战赛 · AGI4S 前沿语料赛道</span><span class="en">MinerU Frontier Corpus and Data Intelligence Challenge, AGI4S Frontier Corpus Track</span></div>
+                  </div>
+                </li>
+                <li>
+                  <time datetime="2025">2025</time>
+                  <div>
+                    <div class="honor-title"><strong>DataFlow</strong><a href="https://github.com/OpenDCAI/DataFlow#-11-awards--achievements" target="_blank" rel="noopener"><span class="zh">一等奖</span><span class="en">First Prize</span></a></div>
+                    <div class="honor-detail"><span class="zh">语言与智能技术竞赛（LIC）· 智源研究院赛道二</span><span class="en">Language and Intelligence Challenge (LIC), BAAI Track 2</span></div>
+                  </div>
+                </li>
+                <li>
+                  <time datetime="2025">2025</time>
+                  <div>
+                    <div class="honor-title"><strong><span class="zh">SeePhys 多模态物理推理</span><span class="en">SeePhys</span></strong><a href="https://github.com/user-attachments/assets/8f28e0fe-c883-42c0-b224-3693f6281a14" target="_blank" rel="noopener"><span class="zh">第一名</span><span class="en">First Place</span></a></div>
+                    <div class="honor-detail"><a href="https://sites.google.com/view/ai4mathworkshopicml2025/awards" target="_blank" rel="noopener"><span class="zh">ICML 2025 AI for Math 挑战赛 · 图示与表达式物理推理赛道</span><span class="en">ICML 2025 AI for Math Challenge, Track 2, Physics Reasoning with Diagrams and Expressions</span></a></div>
+                  </div>
+                </li>
+                <li>
+                  <time datetime="2024">2024</time>
+                  <div>
+                    <div class="honor-title"><strong>Angel</strong><a href="https://cn.wicinternet.org/2024-11/25/content_37698618.htm" target="_blank" rel="noopener"><span class="zh">领先科技奖</span><span class="en">Award for Pioneering Science and Technology</span></a></div>
+                    <div class="honor-detail"><span class="zh">世界互联网大会 · Angel 大规模机器学习平台关键技术与应用</span><span class="en">World Internet Conference, Angel Large-Scale Machine Learning Platform</span></div>
+                  </div>
+                </li>
+                <li>
+                  <time datetime="2023">2023</time>
+                  <div>
+                    <div class="honor-title"><strong><span class="zh">河图（Hetu）</span><span class="en">Hetu</span></strong><a href="https://www.scholat.com/orgPost.html?id=1632" target="_blank" rel="noopener"><span class="zh">世界开源杰出成果 TOP 100</span><span class="en">Top 100 Open Source Achievement Award (RFC)</span></a></div>
+                    <div class="honor-detail"><span class="zh">国际测试委员会（BenchCouncil）</span><span class="en">International Open Benchmark Council (BenchCouncil)</span></div>
+                  </div>
+                </li>
+                <li>
+                  <time datetime="2023">2023</time>
+                  <div>
+                    <div class="honor-title"><strong>Angel</strong><a href="https://www.cie.org.cn/list_43/12219.html" target="_blank" rel="noopener"><span class="zh">科技进步一等奖</span><span class="en">First Prize for Scientific and Technological Progress</span></a></div>
+                    <div class="honor-detail"><span class="zh">中国电子学会 · 面向大规模数据的 Angel 机器学习平台关键技术及应用</span><span class="en">Chinese Institute of Electronics (CIE), Angel Machine Learning Platform</span></div>
+                  </div>
+                </li>
+                <li>
+                  <time datetime="2022">2022</time>
+                  <div>
+                    <div class="honor-title"><strong>Angel Graph</strong><a href="https://cloud.tencent.com/developer/article/2013088" target="_blank" rel="noopener"><span class="zh">领先科技成果奖</span><span class="en">Leading Technology Achievement Award</span></a></div>
+                    <div class="honor-detail"><a href="https://mp.weixin.qq.com/s/TlNywcR4pCl1c84KLTpeNA" target="_blank" rel="noopener"><span class="zh">中国国际大数据产业博览会（数博会）</span><span class="en">China International Big Data Industry Expo</span></a></div>
+                  </div>
+                </li>
+              </ul>
+            </article>
+            <article class="awards-card" id="personal-honors">
+              <h2><span class="zh">个人荣誉</span><span class="en">Personal Honors</span></h2>
+              <ul class="honors">
+                <li><span aria-hidden="true"></span><div><span class="zh">国家级青年人才</span><span class="en">National Young Talent</span></div></li>
+                <li><span aria-hidden="true"></span><div><span class="zh">北京大学博雅青年学者</span><span class="en">Boya Young Scholar, Peking University</span></div></li>
+                <li><time datetime="2026">2026</time><div><a href="https://www.shlab.org.cn/news/5444242" target="_blank" rel="noopener"><span class="zh">浦江青年学者</span><span class="en">Pujiang Young Scholar</span></a></div></li>
+                <li><time datetime="2026">2026</time><div><a href="https://kw.beijing.gov.cn/xwdt/kcyx/xwdtshgg/202602/t20260212_4510418.html" target="_blank" rel="noopener"><span class="zh">智源学者</span><span class="en">Zhiyuan Scholar</span></a></div></li>
+                <li><time datetime="2025">2025</time><div><a href="https://china.acm.org/awards.html" target="_blank" rel="noopener"><span class="zh">ACM SIGMOD 中国新星奖</span><span class="en">ACM SIGMOD China Rising Star Award</span></a></div></li>
+                <li><time datetime="2025">2025</time><div><a href="https://www.sme-gov.cn/beijing-news-64898.html" target="_blank" rel="noopener"><span class="zh">高科技创新计划青年人才支持项目</span><span class="en">High-Tech Innovation Program Young Talent Support Project</span></a></div></li>
+                <li><time datetime="2025">2025</time><div><a href="https://news.qq.com/rain/a/20250710A03JS700" target="_blank" rel="noopener"><span class="zh">华为火花奖</span><span class="en">Huawei Spark Award</span></a></div></li>
+                <li><time datetime="2024">2024</time><div><a href="https://www.pku.edu.cn/" target="_blank" rel="noopener"><span class="zh">北京大学未名青年学者</span><span class="en">Weiming Young Scholar, Peking University</span></a></div></li>
+                <li><time datetime="2023">2023</time><div><a href="https://caai.cn/index.php?s=/home/article/detail/id/3463.html" target="_blank" rel="noopener"><span class="zh">中国人工智能学会优秀博士学位论文奖</span><span class="en">CAAI Outstanding Doctoral Dissertation Award</span></a></div></li>
+                <li><time datetime="2023">2023</time><div><a href="https://mp.weixin.qq.com/s/nCAuWHX3AlTkMIJL83DVzw" target="_blank" rel="noopener"><span class="zh">北京市优秀博士学位论文奖</span><span class="en">Beijing Outstanding Doctoral Dissertation Award</span></a></div></li>
+                <li><time datetime="2022">2022</time><div><a href="https://mp.weixin.qq.com/s/Lecza9L8zgZYDPdKpkP2XA" target="_blank" rel="noopener"><span class="zh">世界人工智能大会云帆奖</span><span class="en">World AI Conference Rising Star</span></a></div></li>
+                <li><span aria-hidden="true"></span><div><a href="https://ivado.ca/en/research-community/" target="_blank" rel="noopener"><span class="zh">IVADO 博士后奖学金，加拿大</span><span class="en">IVADO Postdoctoral Fellowship, Canada</span></a></div></li>
+                <li><time datetime="2022">2022</time><div><a href="https://grs.pku.edu.cn/xwgz11/xxgk11/xwsy111/364670.htm" target="_blank" rel="noopener"><span class="zh">北京大学优秀博士学位论文奖</span><span class="en">PKU Outstanding Doctoral Dissertation Award</span></a></div></li>
+                <li><time datetime="2022">2022</time><div><a href="https://xgb.pku.edu.cn/docs/2022-06/20220606163325764115.pdf" target="_blank" rel="noopener"><span class="zh">北京市优秀毕业生</span><span class="en">Outstanding Graduate of Beijing</span></a></div></li>
+                <li><time datetime="2021">2021</time><div><a href="https://xgb.pku.edu.cn/sylm/133002.htm" target="_blank" rel="noopener"><span class="zh">北京市三好学生</span><span class="en">Merit Student of Beijing</span></a></div></li>
+                <li><time datetime="2021">2021</time><div><a href="https://machinelearning.apple.com/updates/apple-scholars-aiml-2021" target="_blank" rel="noopener">Apple Scholar in AI/ML</a></div></li>
+              </ul>
+              <h3><span class="zh">论文奖</span><span class="en">Paper Awards</span></h3>
+              <ul class="honors">
+                <li><time datetime="2024">2024</time><div><a href="https://cikm2024.org/" target="_blank" rel="noopener"><span class="zh">CIKM 最佳学生长文奖</span><span class="en">CIKM · Best Student Full Paper Award</span></a></div></li>
+                <li><time datetime="2023">2023</time><div><a href="http://www.apweb-waim2023.com/" target="_blank" rel="noopener"><span class="zh">APWeb-WAIM 最佳论文亚军奖</span><span class="en">APWeb-WAIM · Best Paper Runner-Up Award</span></a></div></li>
+                <li><time datetime="2022">2022</time><div><a href="https://www2022.thewebconf.org/awards/" target="_blank" rel="noopener"><span class="zh">WWW 最佳学生论文奖</span><span class="en">WWW · Best Student Paper Award</span></a></div></li>
               </ul>
             </article>
             <article class="dense-card service-card">
@@ -3668,30 +3884,28 @@
       selected: null
     };
 
+    // The sticky header changes height as navigation wraps or the language changes.
+    var topbar = document.querySelector(".topbar");
+    function updateSectionOffset() {
+      var inset = parseFloat(getComputedStyle(topbar).top) || 0;
+      document.documentElement.style.setProperty("--section-offset", Math.ceil(topbar.offsetHeight + inset + 12) + "px");
+    }
+    updateSectionOffset();
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(updateSectionOffset).observe(topbar);
+    }
+
     var body = document.body;
     var langButtons = document.querySelectorAll("[data-lang]");
     var paperGrid = document.querySelector("[data-paper-grid]");
     var paperDetail = document.querySelector("[data-paper-detail]");
     var paperSection = document.querySelector("#papers");
     var newsTrack = document.querySelector("[data-news-track]");
-    var awardsCard = document.querySelector(".awards-card");
-    var serviceCard = document.querySelector(".service-card");
     var ecosystemItems = document.querySelectorAll("[data-eco-title-zh]");
     var ecosystemDetailKind = document.querySelector("[data-eco-detail-kind]");
     var ecosystemDetailTitle = document.querySelector("[data-eco-detail-title]");
     var ecosystemDetailDesc = document.querySelector("[data-eco-detail-desc]");
     var ecosystemActiveItem = null;
-    function syncAwardsHeights() {
-      if (!awardsCard || !serviceCard) return;
-      serviceCard.style.minHeight = "";
-      var awardsRect = awardsCard.getBoundingClientRect();
-      var serviceRect = serviceCard.getBoundingClientRect();
-      var isSideBySide = Math.abs(awardsRect.top - serviceRect.top) < 4;
-      if (isSideBySide) {
-        serviceCard.style.minHeight = Math.ceil(awardsRect.height) + "px";
-      }
-    }
-
     function setLanguage(lang) {
       body.classList.toggle("lang-zh", lang === "zh");
       body.classList.toggle("lang-en", lang === "en");
@@ -3706,7 +3920,6 @@
         renderPublicationExplorer();
       }
       renderEcosystemDetail();
-      window.requestAnimationFrame(syncAwardsHeights);
     }
 
     function showFeaturedPapers(shouldScroll) {
@@ -4369,8 +4582,6 @@
     var initialLang = new URLSearchParams(window.location.search).get("lang") || localStorage.getItem("homepage-preview-lang") || "zh";
     setLanguage(initialLang === "en" ? "en" : "zh");
     renderPublicationExplorer();
-    window.addEventListener("resize", syncAwardsHeights);
-    window.addEventListener("load", syncAwardsHeights);
   </script>
 </body>
 </html>
