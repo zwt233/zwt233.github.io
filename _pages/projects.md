@@ -161,7 +161,7 @@ Our recent open-source work centers on **Data-centric AI**: preparing high-quali
     <div>
       <h3>DataFlex</h3>
       <p><a href="https://github.com/OpenDCAI/DataFlex">DataFlex</a> is a data-centric dynamic training framework built on top of LLaMA-Factory. It supports three core paradigms of data optimization during training: sample selection, domain mixture adjustment, and sample reweighting. By integrating difficult-to-reproduce data selection and weighting methods into one framework, DataFlex improves reproducibility and enables more flexible model-data interaction.</p>
-      <p class="project-card__links"><a href="https://github.com/OpenDCAI/DataFlex">Code</a> / <a href="https://arxiv.org/abs/2603.26164">Technical Report</a> / <a href="https://opendcai.github.io/DataFlex-Doc/">Documentation</a></p>
+      <p class="project-card__links"><a href="https://github.com/OpenDCAI/DataFlex">Code</a> / <a href="https://openreview.net/forum?id=Uaf41CPesH">NeurIPS 2026</a> / <a href="https://opendcai.github.io/DataFlex-Doc/">Documentation</a></p>
     </div>
   </article>
 
@@ -215,7 +215,7 @@ Our recent open-source work centers on **Data-centric AI**: preparing high-quali
 | DataFlow-MM | Multimodal data preparation | [Code](https://github.com/OpenDCAI/DataFlow-MM) / [Docs](https://opendcai.github.io/DataFlow-MM-Doc/zh/mm_guide/intro/basicinfo/intro/) |
 | AgentFlow | Agent data synthesis framework | [Code](https://github.com/OpenDCAI/AgentFlow) |
 | RayOrch | Ray-based asynchronous model orchestration | [Code](https://github.com/OpenDCAI/RayOrch) |
-| DataFlex | Data selection, mixture, and reweighting during training | [Code](https://github.com/OpenDCAI/DataFlex) / [Technical Report](https://arxiv.org/abs/2603.26164) / [Docs](https://opendcai.github.io/DataFlex-Doc/) |
+| DataFlex | Data selection, mixture, and reweighting during training | [Code](https://github.com/OpenDCAI/DataFlex) / [NeurIPS 2026](https://openreview.net/forum?id=Uaf41CPesH) / [Docs](https://opendcai.github.io/DataFlex-Doc/) |
 | One-Eval | Agentic NL2Eval evaluation system | [Code](https://github.com/OpenDCAI/One-Eval) / [Technical Report](https://arxiv.org/abs/2603.09821) |
 | OpenWorldLib | Unified framework for advanced world models | [Code](https://github.com/OpenDCAI/OpenWorldLib) / [Technical Report](https://arxiv.org/abs/2604.04707) |
 | Paper2Any | Editable scientific figures, slides, and paper workflows | [Code](https://github.com/OpenDCAI/Paper2Any) / [Demo](http://dcai-paper2any.nas.cpolar.cn/) / [Paper2SysArch](https://arxiv.org/abs/2511.18036) / [SciFlow-Bench](https://arxiv.org/abs/2602.09809) |

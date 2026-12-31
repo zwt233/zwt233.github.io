@@ -1,0 +1,663 @@
+<style>
+  .full-news-panel {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    padding: 18px;
+  }
+
+  .full-news-head {
+    align-items: end;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+
+  .full-news-list {
+    display: grid;
+    gap: 10px;
+    max-height: 360px;
+    overflow-y: auto;
+    padding-right: 8px;
+    scrollbar-color: var(--navy) #dce7f1;
+  }
+
+  .full-news-card {
+    border-left: 4px solid var(--navy);
+    background: #fbfdff;
+    padding: 12px 14px;
+  }
+
+  .full-news-card time {
+    color: var(--pku);
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 900;
+    margin-bottom: 4px;
+  }
+
+  .full-news-card p {
+    margin: 0;
+    color: var(--ink);
+  }
+
+  .mark-red,
+  .mark-orange {
+    color: var(--pku);
+    font-weight: 900;
+  }
+
+  .full-news-card a:hover,
+  .full-news-card a:focus-visible {
+    color: var(--pku);
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+  }
+</style>
+
+<section class="section" id="news">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow"><span class="zh">近期动态</span><span class="en">Recent news</span></div>
+      <h2><span class="zh">近期动态</span><span class="en">Recent updates</span></h2>
+    </div>
+  </div>
+  <div class="full-news-panel">
+    <div class="full-news-head">
+      <div><strong>124</strong> <span class="zh">条动态</span><span class="en">updates</span></div>
+    </div>
+    <div class="full-news-list">
+        <article class="full-news-card">
+          <time>2026-12</time>
+          <p class="zh"><a href="https://openreview.net/forum?id=ca865DhnmA" target="_blank" rel="noopener"><strong>OmniaBench</strong></a>、<a href="https://openreview.net/forum?id=sWeIACQ9IK" target="_blank" rel="noopener"><strong>BrowseComp-V³</strong></a>、<a href="https://openreview.net/forum?id=6wGCmRrlUF" target="_blank" rel="noopener"><strong>ACE</strong></a> 和 <a href="https://openreview.net/forum?id=lYdjPNeLFn" target="_blank" rel="noopener"><strong>Execute–Verify–Commit</strong></a> 共 4 篇论文被 <strong>ICLR 2027</strong> 录用。</p>
+          <p class="en">Our four papers accepted at <strong>ICLR 2027</strong> are <a href="https://openreview.net/forum?id=ca865DhnmA" target="_blank" rel="noopener"><strong>OmniaBench</strong></a>, <a href="https://openreview.net/forum?id=sWeIACQ9IK" target="_blank" rel="noopener"><strong>BrowseComp-V³</strong></a>, <a href="https://openreview.net/forum?id=6wGCmRrlUF" target="_blank" rel="noopener"><strong>ACE</strong></a>, and <a href="https://openreview.net/forum?id=lYdjPNeLFn" target="_blank" rel="noopener"><strong>Execute–Verify–Commit</strong></a>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-12</time>
+          <p class="zh"><a href="https://doi.org/10.1145/3856326" target="_blank" rel="noopener"><strong>DataFlow</strong></a> 发表于 <strong>PACMMOD</strong> 第 4 卷第 6 期（文章号 331），入选 <strong>ACM SIGMOD 2027</strong>。</p>
+          <p class="en"><strong>PACMMOD</strong> published our <strong>SIGMOD 2027</strong> paper <a href="https://doi.org/10.1145/3856326" target="_blank" rel="noopener"><strong>DataFlow</strong></a> in volume 4, issue 6 (article 331).</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-12</time>
+          <p class="zh"><strong>IEEE TKDE</strong> 录用了我们关于图神经网络分层压缩训练的论文 <strong>Hierarchical Compression</strong>。<a href="https://doi.org/10.1109/TKDE.2026.3762537" target="_blank" rel="noopener"><strong>G-OSR</strong></a> 也已在该刊在线发表。</p>
+          <p class="en"><strong>IEEE TKDE</strong> accepted <strong>Hierarchical Compression for Efficient and Scalable Graph Neural Network Training</strong> and published <a href="https://doi.org/10.1109/TKDE.2026.3762537" target="_blank" rel="noopener"><strong>G-OSR</strong></a> online.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-12</time>
+          <p class="zh"><a href="https://arxiv.org/abs/2411.11706" target="_blank" rel="noopener"><strong>MC-LLaVA</strong></a> 和 <a href="https://arxiv.org/abs/2608.01827" target="_blank" rel="noopener"><strong>DeepVoyager-VL</strong></a> 两篇论文被 <strong>AAAI 2027</strong> 主会录用。</p>
+          <p class="en"><a href="https://arxiv.org/abs/2411.11706" target="_blank" rel="noopener"><strong>MC-LLaVA</strong></a> and <a href="https://arxiv.org/abs/2608.01827" target="_blank" rel="noopener"><strong>DeepVoyager-VL</strong></a> were accepted to the <strong>AAAI 2027</strong> Main Technical Track.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-11</time>
+          <p class="zh"><a href="https://doi.org/10.1109/TKDE.2026.3762537" target="_blank" rel="noopener"><strong>G-OSR</strong></a> 被 <strong>IEEE TKDE</strong> 录用为 Regular Paper。</p>
+          <p class="en"><strong>IEEE TKDE</strong> accepted <a href="https://doi.org/10.1109/TKDE.2026.3762537" target="_blank" rel="noopener"><strong>G-OSR</strong></a> as a regular paper.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-11</time>
+          <p class="zh">《软件学报》在线发表了<a href="https://rjxb.alljournals.cn/jos/article/abstract/7796" target="_blank" rel="noopener"><strong>《细粒度种子质量感知的无监督多模态实体对齐方法》</strong></a>。</p>
+          <p class="en"><strong>Journal of Software</strong> published <a href="https://rjxb.alljournals.cn/jos/article/abstract/7796" target="_blank" rel="noopener"><strong>Fine-Grained Seed Quality-Aware Unsupervised Multimodal Entity Alignment Method</strong></a> online.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-10</time>
+          <p class="zh"><a href="https://www.vldb.org/pvldb/vol20/p424-xie.pdf" target="_blank" rel="noopener"><strong>SQLGovernor</strong></a> 发表于 <strong>PVLDB</strong> 第 20 卷第 2 期，入选 VLDB 2027。</p>
+          <p class="en"><a href="https://www.vldb.org/pvldb/vol20/p424-xie.pdf" target="_blank" rel="noopener"><strong>SQLGovernor</strong></a> appeared in <strong>PVLDB</strong>, volume 20, issue 2, for VLDB 2027.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-10</time>
+          <p class="zh"><strong>MAMF-Syn</strong> 被 IEEE BIBM 2026 的 <strong>DLB2H Workshop</strong> 录用。</p>
+          <p class="en">The <strong>DLB2H Workshop</strong> at IEEE BIBM 2026 accepted <strong>MAMF-Syn</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-10</time>
+          <p class="zh"><a href="https://jcst.ict.ac.cn/article/doi/10.1007/s11390-026-6633-7" target="_blank" rel="noopener"><strong>Mitigating Error Propagation in LLM Mathematical Reasoning via Disambiguation and Back-Verification</strong></a> 被 <strong>JCST</strong> 录用。</p>
+          <p class="en"><strong>JCST</strong> accepted <a href="https://jcst.ict.ac.cn/article/doi/10.1007/s11390-026-6633-7" target="_blank" rel="noopener"><strong>Mitigating Error Propagation in LLM Mathematical Reasoning via Disambiguation and Back-Verification</strong></a>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-09</time>
+          <p class="zh"><strong>16 篇论文</strong>被 <strong>NeurIPS 2026</strong> 接收：Main Track 和 Evaluations and Datasets Track 各 8 篇，其中 <strong>MinerU2.5-Pro</strong> 获选 <strong class="mark-orange">Spotlight</strong>。</p>
+          <p class="en"><strong>16 papers</strong> were accepted by <strong>NeurIPS 2026</strong>: 8 in the Main Track and 8 in the Evaluations and Datasets Track, including <strong>MinerU2.5-Pro</strong> as a <strong class="mark-orange">Spotlight</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-09</time>
+          <p class="zh"><a href="https://www3.cs.stonybrook.edu/~bibm2026/documents/MainConference/sec6/papers/B1559.pdf" target="_blank" rel="noopener"><strong>PIAP-Mamba</strong></a> 被 <strong>IEEE BIBM 2026</strong> 主会录用为短文。</p>
+          <p class="en"><strong>IEEE BIBM 2026</strong> accepted <a href="https://www3.cs.stonybrook.edu/~bibm2026/documents/MainConference/sec6/papers/B1559.pdf" target="_blank" rel="noopener"><strong>PIAP-Mamba</strong></a> as a main-conference short paper.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-09</time>
+          <p class="zh"><a href="https://github.com/OpenDCAI/DataFlow" target="_blank" rel="noopener"><strong>DataFlow</strong></a> 被 <strong>ACM SIGMOD 2027</strong> 接收。</p>
+          <p class="en"><a href="https://github.com/OpenDCAI/DataFlow" target="_blank" rel="noopener"><strong>DataFlow</strong></a> was accepted by <strong>ACM SIGMOD 2027</strong>.</p>
+        </article>
+
+        <article class="full-news-card">
+          <time>2026-09</time>
+          <p class="zh">3 篇论文被 <strong>ICDE 2027</strong> 接收：<strong>REAL</strong>、<strong>PhyWorld-Align</strong>、<strong>CITBench</strong>。</p>
+          <p class="en">Three papers were accepted by <strong>ICDE 2027</strong>: <strong>REAL</strong>, <strong>PhyWorld-Align</strong>, and <strong>CITBench</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-08</time>
+          <p class="zh"><a href="https://doi.org/10.1109/TKDE.2026.3721629" target="_blank" rel="noopener"><strong>DEGNN</strong></a> 被 <strong>IEEE TKDE</strong> 录用。</p>
+          <p class="en"><strong>IEEE TKDE</strong> accepted <a href="https://doi.org/10.1109/TKDE.2026.3721629" target="_blank" rel="noopener"><strong>DEGNN</strong></a>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-08</time>
+          <p class="zh">12 篇论文被 <strong>EMNLP 2026</strong> 接收。</p>
+          <p class="en">12 papers were accepted by <strong>EMNLP 2026</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-07</time>
+          <p class="zh">4 篇论文被 <strong>ACM MM 2026</strong> 接收。</p>
+          <p class="en">4 papers were accepted by <strong>ACM MM 2026</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-07</time>
+          <p class="zh">1 篇论文被 <strong>COLM 2026</strong> 接收：<strong>Variational Co-Evolution via Reinforcement Learning</strong>。</p>
+          <p class="en">One paper was accepted by <strong>COLM 2026</strong>: <strong>Variational Co-Evolution via Reinforcement Learning</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-07</time>
+          <p class="zh">1 篇论文被 <strong>IEEE TPAMI</strong> 接收：<a href="https://doi.org/10.1109/TPAMI.2026.3711847" target="_blank" rel="noopener"><strong>Aligning Condensed Graph via Hashing: A New Insight for Federated Graph Learning</strong></a>。</p>
+          <p class="en">One paper was accepted by <strong>IEEE TPAMI</strong>: <a href="https://doi.org/10.1109/TPAMI.2026.3711847" target="_blank" rel="noopener"><strong>Aligning Condensed Graph via Hashing: A New Insight for Federated Graph Learning</strong></a>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-06</time>
+          <p class="zh">获 <strong><a href="https://www.sme-gov.cn/guangdong-news-173213.html" target="_blank" rel="noopener">广东省科技进步特等奖</a></strong>。</p>
+          <p class="en">Awarded the <strong><a href="https://www.sme-gov.cn/guangdong-news-173213.html" target="_blank" rel="noopener">Special Prize of Guangdong Science and Technology Progress Award</a></strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-06</time>
+          <p class="zh">4 篇论文被 <strong>ECCV 2026</strong> 接收：<strong>MinerU-Diffusion: Rethinking Document OCR as Inverse Rendering via Diffusion Decoding</strong>、<strong>Scientific Image Synthesis: Benchmarking, Methodologies, and Downstream Utility</strong>、<strong>Concept-as-Tree: A Controllable Synthetic Data Framework Makes Stronger Personalized VLMs</strong>、<strong>GRAN-TED: Generating Robust, Aligned, and Nuanced Text Embedding for Diffusion Models</strong>。</p>
+          <p class="en">Four papers were accepted by <strong>ECCV 2026</strong>: <strong>MinerU-Diffusion: Rethinking Document OCR as Inverse Rendering via Diffusion Decoding</strong>, <strong>Scientific Image Synthesis: Benchmarking, Methodologies, and Downstream Utility</strong>, <strong>Concept-as-Tree: A Controllable Synthetic Data Framework Makes Stronger Personalized VLMs</strong>, and <strong>GRAN-TED: Generating Robust, Aligned, and Nuanced Text Embedding for Diffusion Models</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-05</time>
+          <p class="zh">4 篇论文被 <strong>ICML 2026</strong> 接收。</p>
+          <p class="en">4 papers were accepted by <strong>ICML 2026</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-05</time>
+          <p class="zh">3 篇论文被 <strong>SIGKDD 2026</strong> 接收：<strong>RARE: Retrieval-Augmented Reasoning Modeling</strong>、<strong>Dripper: Token-Efficient Main HTML Extraction with a Lightweight LM</strong>、<strong>ProfiliTable: Profiling-Driven Tabular Data Processing via Agentic Workflows</strong>。</p>
+          <p class="en">Three papers were accepted by <strong>SIGKDD 2026</strong>: <strong>RARE: Retrieval-Augmented Reasoning Modeling</strong>, <strong>Dripper: Token-Efficient Main HTML Extraction with a Lightweight LM</strong>, and <strong>ProfiliTable: Profiling-Driven Tabular Data Processing via Agentic Workflows</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-05</time>
+          <p class="zh">1 篇论文被 <strong>VLDB 2026</strong> 接收：<strong>QA-GraphRAG: Query-Adaptive Plug-and-Play Retrieval Integration for Graph-based Retrieval-Augmented Generation</strong>。</p>
+          <p class="en">One paper was accepted by <strong>VLDB 2026</strong>: <strong>QA-GraphRAG: Query-Adaptive Plug-and-Play Retrieval Integration for Graph-based Retrieval-Augmented Generation</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-04</time>
+          <p class="zh"><a href="https://openaccess.thecvf.com/content/CVPR2026F/html/Hu_VADE_Variance-Aware_Dynamic_Sampling_via_Online_Sample-Level_Difficulty_Estimation_for_CVPRF_2026_paper.html" target="_blank" rel="noopener"><strong>VADE</strong></a> 和 <a href="https://openaccess.thecvf.com/content/CVPR2026F/html/Guo_Paper2SysArch_Structure-Constrained_System_Architecture_Generation_from_Scientific_Papers_CVPRF_2026_paper.html" target="_blank" rel="noopener"><strong>Paper2SysArch</strong></a> 被 <strong>CVPR 2026 Findings</strong> 录用。</p>
+          <p class="en"><strong>CVPR 2026 Findings</strong> accepted <a href="https://openaccess.thecvf.com/content/CVPR2026F/html/Hu_VADE_Variance-Aware_Dynamic_Sampling_via_Online_Sample-Level_Difficulty_Estimation_for_CVPRF_2026_paper.html" target="_blank" rel="noopener"><strong>VADE</strong></a> and <a href="https://openaccess.thecvf.com/content/CVPR2026F/html/Guo_Paper2SysArch_Structure-Constrained_System_Architecture_Generation_from_Scientific_Papers_CVPRF_2026_paper.html" target="_blank" rel="noopener"><strong>Paper2SysArch</strong></a>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-04</time>
+          <p class="zh">1 篇综述论文被 <strong>IJCAI-ECAI 2026 Survey Track</strong> 接收：<strong><a href="https://arxiv.org/abs/2601.15727" target="_blank" rel="noopener">Towards Automated Kernel Generation in the Era of LLMs</a></strong>。</p>
+          <p class="en">One survey paper was accepted by the <strong>IJCAI-ECAI 2026 Survey Track</strong>: <strong><a href="https://arxiv.org/abs/2601.15727" target="_blank" rel="noopener">Towards Automated Kernel Generation in the Era of LLMs</a></strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-04</time>
+          <p class="zh">1 篇论文被 <strong>ACL 2026 Industry Track</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>ACL 2026 Industry Track</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-04</time>
+          <p class="zh">10 篇论文被 <strong>ACL 2026 Findings</strong> 接收。</p>
+          <p class="en">10 papers were accepted by <strong>ACL 2026 Findings</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-04</time>
+          <p class="zh">8 篇论文被 <strong>ACL 2026 MainConference</strong> 接收。</p>
+          <p class="en">8 papers were accepted by <strong>ACL 2026 MainConference</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-02</time>
+          <p class="zh">获评 <strong><a href="https://www.shlab.org.cn/news/5444242" target="_blank" rel="noopener">浦江青年学者</a></strong>。</p>
+          <p class="en">Awarded <strong><a href="https://www.shlab.org.cn/news/5444242" target="_blank" rel="noopener">Pujiang Young Scholar</a></strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-02</time>
+          <p class="zh">2 篇论文被 <strong>ICDE 2026</strong> 接收。</p>
+          <p class="en">2 papers were accepted by <strong>ICDE 2026</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-02</time>
+          <p class="zh">5 篇论文被 <strong>CVPR 2026</strong> 主会接收。</p>
+          <p class="en">5 papers were accepted by the <strong>CVPR 2026</strong> main conference.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-02</time>
+          <p class="zh">获评 <strong><a href="https://kw.beijing.gov.cn/xwdt/kcyx/xwdtshgg/202602/t20260212_4510418.html" target="_blank" rel="noopener">智源学者</a></strong>。</p>
+          <p class="en">Awarded <strong><a href="https://kw.beijing.gov.cn/xwdt/kcyx/xwdtshgg/202602/t20260212_4510418.html" target="_blank" rel="noopener">Zhiyuan Scholar</a></strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-01</time>
+          <p class="zh">博士生徐明皓获 <strong><a href="https://mp.weixin.qq.com/s/3hHWkPc75njWA-R5GNAQyg" target="_blank" rel="noopener">腾讯青云奖学金</a></strong>。</p>
+          <p class="en">PhD student Minghao Xu received the <strong><a href="https://mp.weixin.qq.com/s/3hHWkPc75njWA-R5GNAQyg" target="_blank" rel="noopener">Tencent Qingyun Scholarship</a></strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-01</time>
+          <p class="zh">6 篇论文被 <strong>ICLR 2026</strong> 接收。</p>
+          <p class="en">6 papers were accepted by <strong>ICLR 2026</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2026-01</time>
+          <p class="zh">2 篇论文被 <strong>WWW 2026</strong> 接收。</p>
+          <p class="en">2 papers were accepted by <strong>WWW 2026</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-11</time>
+          <p class="zh">1 篇论文被 <strong>SIGKDD 2026</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>SIGKDD 2026</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-11</time>
+          <p class="zh">2 篇论文被 <strong>AAAI 2026</strong> 接收。</p>
+          <p class="en">2 papers were accepted by <strong>AAAI 2026</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-09</time>
+          <p class="zh">7 篇论文被 <strong>NeurIPS 2025</strong> 接收。</p>
+          <p class="en">7 papers were accepted by <strong>NeurIPS 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-08</time>
+          <p class="zh">6 篇论文被 <strong>EMNLP 2025</strong> 接收。</p>
+          <p class="en">6 papers were accepted by <strong>EMNLP 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-08</time>
+          <p>🏆 We win the <strong><span class="mark-orange">First Place Winner</span></strong>  in <strong><a href="https://www.codabench.org/competitions/7925/" target="_blank" rel="noopener">ICML 2025 Challenges on Automated Math Reasoning and Extensions</a></strong>!</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-07</time>
+          <p class="zh">5 篇论文被 <strong>ACM MM 2025</strong> 接收。</p>
+          <p class="en">5 papers were accepted by <strong>ACM MM 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-06</time>
+          <p class="zh">2 篇论文被 <strong>ICCV 2025</strong> 接收。</p>
+          <p class="en">2 papers were accepted by <strong>ICCV 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-06</time>
+          <p class="zh">1 篇论文被 <strong>VLDB 2025</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>VLDB 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-05</time>
+          <p class="zh">1 篇论文被 <strong>ECML 2025</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>ECML 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-05</time>
+          <p class="zh">6 篇论文被 <strong>ACL 2025 Main</strong> 接收。</p>
+          <p class="en">6 papers were accepted by <strong>ACL 2025 Main</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-05</time>
+          <p class="zh">1 篇论文被 <strong>ACL 2025 Findings</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>ACL 2025 Findings</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-05</time>
+          <p class="zh">3 篇论文被 <strong>SIGKDD 2025</strong> 接收。</p>
+          <p class="en">3 papers were accepted by <strong>SIGKDD 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-05</time>
+          <p class="zh">1 篇论文被 <strong>IEEE TKDE 2025</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>IEEE TKDE 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-05</time>
+          <p class="zh">2 篇论文被 <strong>ICML 2025</strong> 接收。</p>
+          <p class="en">2 papers were accepted by <strong>ICML 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-04</time>
+          <p class="zh">1 篇论文被 <strong>IJCAI 2025</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>IJCAI 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-04</time>
+          <p class="zh">1 篇论文被 <strong>ISSTA 2025</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>ISSTA 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-04</time>
+          <p class="zh">1 篇论文被 <strong>SIGIR 2025</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>SIGIR 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-04</time>
+          <p class="zh">1 篇论文被 <strong>ISSTA 2025</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>ISSTA 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-02</time>
+          <p class="zh">2 篇论文被 <strong>CVPR 2025</strong> 接收。</p>
+          <p class="en">2 papers were accepted by <strong>CVPR 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-02</time>
+          <p class="zh">1 篇论文被 <strong>ICDE 2025</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>ICDE 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-01</time>
+          <p class="zh">2 篇论文被 <strong>IEEE TKDE 2025</strong> 接收。</p>
+          <p class="en">2 papers were accepted by <strong>IEEE TKDE 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-01</time>
+          <p class="zh">4 篇论文被 <strong>ICLR 2025</strong> 接收。</p>
+          <p class="en">4 papers were accepted by <strong>ICLR 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-01</time>
+          <p class="zh">2 篇论文被 <strong>ICDE 2025</strong> 接收。</p>
+          <p class="en">2 papers were accepted by <strong>ICDE 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-01</time>
+          <p class="zh">2 篇论文被 <strong>WWW 2025</strong> 接收。</p>
+          <p class="en">2 papers were accepted by <strong>WWW 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2025-01</time>
+          <p class="zh">1 篇论文被 <strong>VLDB 2025</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>VLDB 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-12</time>
+          <p class="zh">2 篇论文被 <strong>AAAI 2025</strong> 接收。</p>
+          <p class="en">2 papers were accepted by <strong>AAAI 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-11</time>
+          <p class="zh">2 篇论文被 <strong>ICDE 2025</strong> 接收。</p>
+          <p class="en">2 papers were accepted by <strong>ICDE 2025</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-10</time>
+          <p>🏆 We win the <strong><span class="mark-orange">Best Student Full Paper Award </span></strong>  in <strong>CIKM 2024</strong>!</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-10</time>
+          <p class="zh">1 篇论文被 <strong>IEEE BIBM 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>IEEE BIBM 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-09</time>
+          <p class="zh">3 篇论文被 <strong>NeurIPS 2024</strong> 接收。</p>
+          <p class="en">3 papers were accepted by <strong>NeurIPS 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-06</time>
+          <p class="zh">1 篇论文被 <strong>CIKM 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>CIKM 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-06</time>
+          <p class="zh">1 篇论文被 <strong>VLDB 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>VLDB 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-05</time>
+          <p class="zh">1 篇论文被 <strong>SIGKDD 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>SIGKDD 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-05</time>
+          <p>One paper is accepted by the main track of <strong>ACL 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-04</time>
+          <p class="zh">1 篇论文被 <strong>ICML 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>ICML 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-04</time>
+          <p class="zh">1 篇论文被 <strong>JMLR 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>JMLR 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-04</time>
+          <p class="zh">1 篇论文被 <strong>TKDE 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>TKDE 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-03</time>
+          <p class="zh">4 篇论文被 <strong>ICDE 2024</strong> 接收。</p>
+          <p class="en">4 papers were accepted by <strong>ICDE 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-02</time>
+          <p>I am awared <strong><a href="https://www.cie.org.cn/list_43/12031.html" target="_blank" rel="noopener">First Prize of Scientific and Technological Progress Award</a></strong> of CIE due to the <a href="https://github.com/Angel-ML/angel" target="_blank" rel="noopener">Angel</a> Project.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-02</time>
+          <p class="zh">1 篇论文被 <strong>VLDB 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>VLDB 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-02</time>
+          <p class="zh">1 篇论文被 <strong>SIGMOD 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>SIGMOD 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-02</time>
+          <p>I am awared <strong><a href="https://caai.cn/index.php?s=/home/article/detail/id/3463.html" target="_blank" rel="noopener">2023 CAAI Doctoral Dissertation Award</a></strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-01</time>
+          <p class="zh">1 篇论文被 <strong>WWW 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>WWW 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-01</time>
+          <p class="zh">1 篇论文被 <strong>ACM Computing Survey 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>ACM Computing Survey 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2024-01</time>
+          <p class="zh">2 篇论文被 <strong>ICLR 2024</strong> 接收。</p>
+          <p class="en">2 papers were accepted by <strong>ICLR 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-12</time>
+          <p class="zh">1 篇论文被 <strong>AAAI 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>AAAI 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-12</time>
+          <p>I am awared <strong><a href="https://mp.weixin.qq.com/s/nCAuWHX3AlTkMIJL83DVzw" target="_blank" rel="noopener">2023 Beijing Doctoral Dissertation Award</a></strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-12</time>
+          <p class="zh">3 篇论文被 <strong>ICDE 2024</strong> 接收。</p>
+          <p class="en">3 papers were accepted by <strong>ICDE 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-10</time>
+          <p class="zh">1 篇论文被 <strong>ICDE 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>ICDE 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-10</time>
+          <p>🏆 We win the <strong><span class="mark-orange">Best Paper Runner Up Award </span></strong>  in <strong>APWeb-WAIM 2023</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-09</time>
+          <p class="zh">1 篇论文被 <strong>ACM Computing Survey 2023</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>ACM Computing Survey 2023</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-09</time>
+          <p class="zh">1 篇论文被 <strong>NeurIPS 2023</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>NeurIPS 2023</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-08</time>
+          <p class="zh">1 篇论文被 <strong>VLDB 2024</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>VLDB 2024</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-08</time>
+          <p class="zh">1 篇论文被 <strong>APWEB-WAIM 2023</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>APWEB-WAIM 2023</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-08</time>
+          <p class="zh">1 篇论文被 <strong>CIKM 2023</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>CIKM 2023</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-08</time>
+          <p>Our book about <a href="https://item.jd.com/10081252433153.html" target="_blank" rel="noopener">Diffusion Model</a> is now avaliable.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-05</time>
+          <p class="zh">1 篇论文被 <strong>TKDE 2023</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>TKDE 2023</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-05</time>
+          <p class="zh">1 篇论文被 <strong>SIGKDD 2023</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>SIGKDD 2023</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-05</time>
+          <p class="zh">1 篇论文被 <strong>VLDB 2023</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>VLDB 2023</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2023-03</time>
+          <p class="zh">1 篇论文被 <strong>SIGMOD 2023</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>SIGMOD 2023</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-11</time>
+          <p class="zh">1 篇论文被 <strong>AAAI 2023</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>AAAI 2023</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-11</time>
+          <p class="zh">1 篇论文被 <strong>ICDE 2023</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>ICDE 2023</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-10</time>
+          <p class="zh">1 篇论文被 <strong>VLDBJ 2022</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>VLDBJ 2022</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-09</time>
+          <p class="zh">1 篇论文被 <strong>NeurIPS 2022</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>NeurIPS 2022</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-09</time>
+          <p class="zh">获世界人工智能大会 <a href="https://mp.weixin.qq.com/s/Lecza9L8zgZYDPdKpkP2XA" target="_blank" rel="noopener">云帆奖-明日之星</a>，2022。</p>
+          <p class="en">Awarded <a href="https://mp.weixin.qq.com/s/Lecza9L8zgZYDPdKpkP2XA" target="_blank" rel="noopener">Rising Star</a> at the World AI Conference, 2022.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-06</time>
+          <p>I am honor to present the <a href="https://mp.weixin.qq.com/s/05TJIrxMcBeDnXoCvYnXbg" target="_blank" rel="noopener">valedictorian</a> for the class of 2022 in CS of PKU.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-06</time>
+          <p>I receive my Ph.D. degree in computer science from Peking University with <a href="https://grs.pku.edu.cn/xwgz11/xxgk11/xwsy111/364670.htm" target="_blank" rel="noopener">Outstanding Doctoral Dissertation Award</a>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-05</time>
+          <p class="zh">1 篇论文被 <strong>VLDBJ 2022</strong> 接收。</p>
+          <p class="en">One paper was accepted by <strong>VLDBJ 2022</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-05</time>
+          <p class="zh">4 篇论文被 <strong>SIGKDD 2022</strong> 接收。</p>
+          <p class="en">4 papers were accepted by <strong>SIGKDD 2022</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-05</time>
+          <p>Two papers as first author, have been accepted by <strong>ICML 2022</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-05</time>
+          <p>One paper related to AutoML, has been accepted by <strong>Bioinformatics 2022</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-04</time>
+          <p>🏆 We win the <strong><span class="mark-orange">Best Student Paper Award </span></strong>  in <strong>WWW 2022</strong> !</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-04</time>
+          <p>We release our first version of the scalable graph learning toolkit--<a href="https://github.com/PKU-DAIR/SGL" target="_blank" rel="noopener">SGL</a>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-03</time>
+          <p>One paper is selected as the Best Paper Award Nominees in <strong>WWW 2022</strong>. The corresponding PasCa system (integrated into SGL) will be open source next month!</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-03</time>
+          <p>One paper as corresponding author, related to GNN-based Recommendation, has been accepted by the journal <strong>ACM Computing Survey 2022</strong> .</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-01</time>
+          <p>One paper related to graph-based recommendation, has been accepted by the conference <strong>ICDE 2022</strong> .</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-01</time>
+          <p>One paper as first author, related to graph data annotation, has been accepted by the conference <strong>ICLR 2022</strong> .</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-01</time>
+          <p>One paper related to our large-scale hyperparameter tuning system, has been accepted by the conference <strong>VLDB 2022</strong> .</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-01</time>
+          <p>I accepted the invitation to serve as Program Committee member of the Research Track of ACM <strong>SIGKDD 2022</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2022-01</time>
+          <p>One paper as first author, related to our scalable graph NAS system, has been accepted by the conference <strong>WWW 2022</strong> .</p>
+        </article>
+        <article class="full-news-card">
+          <time>2021-12</time>
+          <p>Our OpenBox team won the “Outstanding Winner” at the openGCC contest in <a href="https://mp.weixin.qq.com/s/8JX5ymkUt5MvDcHLOjB3Xw" target="_blank" rel="noopener">CCF ChinaSoft 2021</a>. Congratulations!</p>
+        </article>
+        <article class="full-news-card">
+          <time>2021-09</time>
+          <p>Two papers as first author, related to scalable graph learning and graph data annotation, have been accepted by the conference <strong>NeurIPS 2021</strong> with <strong><span class="mark-orange">Spotlight (< 3%)</span></strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2021-08</time>
+          <p>We propose <a href="https://github.com/PKU-DAIR/GAMLP/blob/main/GAMLP.pdf" target="_blank" rel="noopener">GAMLP</a>, a scalable and efficient graph model, which achieves the <strong>top #1</strong> performance in three public and largest ogbn graphs (i.e., ogbn-papers100M, ogbn-products, and ogbn-mag)! See the <strong>leaderboards</strong> <a href="https://ogb.stanford.edu/docs/leader_nodeprop/" target="_blank" rel="noopener">here</a>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2021-07</time>
+          <p>One paper as first author, related to large-scale graph data selection, has been accepted by the conference <strong>VLDB 2021</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2021-07</time>
+          <p>One paper as co-first author, related to deep GNN, has been accepted by the journal <strong>TKDE 2021</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2021-06</time>
+          <p>One paper as third author, related to our AutoML system -- <a href="https://pypi.org/project/mindware/" target="_blank" rel="noopener">VolcanoML</a>, has been accepted by the conference <strong>VLDB 2021</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2021-05</time>
+          <p>Three papers, related to sparse graph, graph decomposition and our blackbox optimization (BBO) system -- <a href="https://open-box.readthedocs.io/en/latest/" target="_blank" rel="noopener">OpenBox</a>, are accepted by the conference <strong>SIGKDD 2021</strong>.</p>
+        </article>
+        <article class="full-news-card">
+          <time>2021-03</time>
+          <p>As the only person in China, I was selected as an <a href="https://machinelearning.apple.com/updates/apple-scholars-aiml-2021" target="_blank" rel="noopener">Apple Scholar in AI/ML</a>. Many thanks to Apple!</p>
+        </article>
+        <article class="full-news-card">
+          <time>2021-03</time>
+          <p>One paper as first author has been accepted by the conference <strong>SIGMOD 2021</strong>. Looking forward to the meeting in Xi'an this summer!</p>
+        </article>
+    </div>
+  </div>
+</section>

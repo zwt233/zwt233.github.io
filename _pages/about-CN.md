@@ -82,6 +82,7 @@ A summary of my recent works:
 	    - AutoML for biology [[AutoDC, ***Bioinformatics 22***](https://academic.oup.com/bioinformatics/article/38/13/3415/6588096)]
 
 
+{% comment %}
 **<font color=red>What's New</font>**
 ------
 * **2026-07**: 4 papers are accepted by ***ACM MM 2026***.
@@ -130,6 +131,8 @@ A summary of my recent works:
 * **2021-05**: Three papers, related to sparse graph, graph decomposition and our blackbox optimization (BBO) system -- [OpenBox](https://open-box.readthedocs.io/en/latest/), are accepted by the conference ***SIGKDD 2021***.
 * **2021-03**: As the only person in China, I was selected as an [Apple Scholar in AI/ML](https://machinelearning.apple.com/updates/apple-scholars-aiml-2021). Many thanks to Apple!
 * **2021-03**: One paper as first author has been accepted by the conference ***SIGMOD 2021***. Looking forward to the meeting in Xi'an this summer!  
+
+{% endcomment %}
 
 Contributed Open-source Projects
 ------

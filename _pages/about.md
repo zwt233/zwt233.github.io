@@ -68,7 +68,7 @@ Research Interests
 ### 1. 训练数据准备
 我们构建了面向大模型训练的数据准备系统，对数据算子、Prompt 和工作流进行统一抽象，形成了包括 [DataFlow](https://github.com/OpenDCAI/DataFlow)（[Technical Report](https://arxiv.org/abs/2512.16676)）、[DataFlow-MM](https://github.com/OpenDCAI/DataFlow-MM) 和 [AgentFlow](https://github.com/OpenDCAI/Agentflow) 在内的工具矩阵。系统集成 [MinerU](https://github.com/opendatalab/mineru)([Technical Report](https://arxiv.org/abs/2509.22186)) 作为文档解析引擎和MinerU-HMTL（[Technical Report](https://arxiv.org/abs/2511.23119)）作为网页解析引擎，并提出了 **DataFlow-EcoSystem** 生态概念——支持多个遵循 DataFlow 协议的仓库并行开发与协作，[DataFlow-WorldModel](https://github.com/OpenDCAI/OpenWorldLib) （[Technical Report](https://huggingface.co/papers/2604.04707)）即为一个World Model的生态示例。
 ### 2. 数据–模型交互训练
-训练数据就绪后，还需要对数据进行动态选择、配比与权重调整。为此，我们在 [LLaMA-Factory](https://github.com/hiyouga/LlamaFactory) 基础上扩展了数据管理模块，提出了统一的数据感知训练框架 [DataFlex](https://github.com/OpenDCAI/DataFlex)（[Technical Report](https://github.com/OpenDCAI/DataFlex)）。为了更低门槛和公平地评测训练后的模型性能，我们还提出了One-Eval（[Technical Report](https://arxiv.org/abs/2603.09821)）评估框架。
+训练数据就绪后，还需要对数据进行动态选择、配比与权重调整。为此，我们在 [LLaMA-Factory](https://github.com/hiyouga/LlamaFactory) 基础上扩展了数据管理模块，提出了统一的数据感知训练框架 [DataFlex](https://github.com/OpenDCAI/DataFlex)（[NeurIPS 2026](https://openreview.net/forum?id=Uaf41CPesH)）。为了更低门槛和公平地评测训练后的模型性能，我们还提出了One-Eval（[Technical Report](https://arxiv.org/abs/2603.09821)）评估框架。
 ### 3. 推理数据准备
 为使企业知识有效辅助模型推理，我们开发了 [DataMind](https://github.com/haolpku/DataMind)，支持 Agent 与知识库、图数据库、关系数据库的多源交互。同时，针对不同数据模态提供专项处理能力：文本与多模态数据由 [DataFlow](https://github.com/OpenDCAI/DataFlow) 处理，知识图谱由 [DataFlow-KG](https://github.com/OpenDCAI/DataFlow-KG) 处理，表格数据由 [DataFlow-Table](https://github.com/OpenDCAI/DataFlow-Table) 处理。
 ### 4. 数据智能体
@@ -85,7 +85,7 @@ Research Interests
 + **[DataFlow Agent](https://github.com/OpenDCAI/DataFlow-Agent)**：降低DataFlow使用门槛，自动化算子和Pipeline的生成和优化；
 + **[DataFlow-LoopAI](https://github.com/OpenDCAI/Dataflow-LoopAI)**：自动检测LLM缺陷并发现数据质量、多样性和数量问题，基于DataFlow自动获取、处理和评估数据并优化LLM效果；
 + **[AgentFlow](https://github.com/OpenDCAI/AgentFlow)**：首个包含RAG、MM-RAG、DeepResearch、Code和GUI等多种环境的Agent数据合成框架；
-+ **[DataFlex](https://github.com/OpenDCAI/DataFlex)**：Data-centric LLM训练框架，训练过程中动态选择和配比数据；[图文教程](https://opendcai.github.io/DataFlex-Doc/zh/)；[Technical Report](https://huggingface.co/papers/2603.26164)；
++ **[DataFlex](https://github.com/OpenDCAI/DataFlex)**：Data-centric LLM训练框架，训练过程中动态选择和配比数据；[图文教程](https://opendcai.github.io/DataFlex-Doc/zh/)；[NeurIPS 2026](https://openreview.net/forum?id=Uaf41CPesH)；
 + **[MinerU](https://github.com/opendatalab/MinerU)**：解析PDF为大模型可以使用的Markdown/Json格式数据；[Technical Report](https://arxiv.org/abs/2509.22186)；
 + **[MinerU-HTML](https://github.com/opendatalab/MinerU-HTML)**：抽取HTML为大模型可以使用的AI-Ready数据；[Technical Report](https://arxiv.org/abs/2511.23119)；
 + **[Paper2Any](https://github.com/OpenDCAI/Paper2Any)**：基于DataFlow-Agent搭建的应用，包含科研绘图和PPT生成等；[在线体验](https://dcai-paper2any.nas.cpolar.cn/)
@@ -126,6 +126,7 @@ Research Interests
   - 课题组的学术网络、合作资源、学校平台，将直接影响你的科研效率、合作机会与职业出口。
     
 
+{% comment %}
 **<font color=red>What's New</font>**
 ------
 * **2026-07**: 4 papers are accepted by ***ACM MM 2026***.
@@ -239,6 +240,8 @@ Research Interests
 * **2021-03**: One paper as first author has been accepted by the conference ***SIGMOD 2021***. Looking forward to the meeting in Xi'an this summer!  
 
 </details>
+
+{% endcomment %}
 
 Contributed Open-source Projects
 ------
