@@ -296,6 +296,7 @@
 
     .ecosystem-layer.l5 {
       border-color: #f6c58b;
+      container: applications / inline-size;
     }
 
     .ecosystem-layer.l3,
@@ -365,8 +366,13 @@
       padding: 10px 12px;
     }
 
-    .ecosystem-node-row.cols-2 {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+    .l5 .ecosystem-layer-copy {
+      padding-inline: 12px;
+    }
+
+    .l5 .ecosystem-node-row {
+      align-items: stretch;
+      grid-auto-rows: 1fr;
     }
 
     .ecosystem-node-row.cols-3 {
@@ -474,6 +480,33 @@
       display: block;
       font-size: 0.72rem;
       line-height: 1.24;
+    }
+
+    @container applications (max-width: 882px) {
+      .ecosystem-node {
+        gap: 5px;
+        grid-template-columns: 34px minmax(0, 1fr);
+        padding-inline: 6px;
+      }
+
+      .ecosystem-node-logo {
+        width: 34px;
+      }
+    }
+
+    @container applications (width < 710px) {
+      .ecosystem-node-row.cols-3 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @container applications (width < 268px) or (710px <= width <= 816px) {
+      .ecosystem-node {
+        align-content: start;
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+        text-align: center;
+      }
     }
 
     .ecosystem-source-row {
@@ -2472,7 +2505,6 @@
       }
 
       .ecosystem-node-row,
-      .ecosystem-node-row.cols-2,
       .ecosystem-node-row.cols-3,
       .ecosystem-node-row.cols-4,
       .ecosystem-source-row,
@@ -3337,10 +3369,10 @@
                     <div class="ecosystem-level">L5</div>
                     <div class="ecosystem-layer-copy">
                       <b><span class="zh">应用出口层</span><span class="en">Application layer</span></b>
-                      <span class="zh">科研生产力与世界模型赋能</span>
-                      <span class="en">Research productivity and world-model services</span>
+                      <span class="zh">科研、世界模型与游戏开发</span>
+                      <span class="en">Research, world models and game development</span>
                     </div>
-                    <div class="ecosystem-node-row cols-2">
+                    <div class="ecosystem-node-row cols-3">
                       <a class="ecosystem-node" href="https://github.com/OpenDCAI/Paper2Any" target="_blank" rel="noopener" data-eco-kind-zh="L5 · 应用出口层" data-eco-kind-en="L5 · Application layer" data-eco-title-zh="Paper2Any" data-eco-title-en="Paper2Any" data-eco-desc-zh="面向科研内容生成与转换的应用，把论文、文本、截图等材料转成可编辑的科研图、PPT、海报、视频和引用探索资产。" data-eco-desc-en="A research asset generation app that turns papers, text, and screenshots into editable figures, slides, posters, videos, and citation workflows." data-eco-tip-zh="科研内容生成与转换：点击打开 Paper2Any。" data-eco-tip-en="Research asset generation: click to open Paper2Any.">
                         <span class="ecosystem-node-logo"><img src="images/projects/paper2any-logo.png" alt=""></span>
                         <span class="ecosystem-node-text"><strong>Paper2Any</strong><span class="zh">科研内容生成与转换</span><span class="en">Research asset generation</span></span>
@@ -3348,6 +3380,10 @@
                       <a class="ecosystem-node" href="https://github.com/OpenDCAI/OpenWorldLib" target="_blank" rel="noopener" data-eco-kind-zh="L5 · 应用出口层" data-eco-kind-en="L5 · Application layer" data-eco-title-zh="OpenWorldLib" data-eco-title-en="OpenWorldLib" data-eco-desc-zh="面向世界模型的统一框架，把感知、交互、长期记忆、视觉生成与仿真任务纳入标准化研发流程。" data-eco-desc-en="A unified framework for advanced world models, covering perception, interaction, long-term memory, visual generation, and simulation workflows." data-eco-tip-zh="世界模型研发：点击打开 OpenWorldLib。" data-eco-tip-en="World model development: click to open OpenWorldLib.">
                         <span class="ecosystem-node-logo is-wide"><img src="images/projects/openworldlib-logo.png" alt=""></span>
                         <span class="ecosystem-node-text"><strong>OpenWorldLib</strong><span class="zh">世界模型研发</span><span class="en">World model development</span></span>
+                      </a>
+                      <a class="ecosystem-node" href="https://github.com/OpenDCAI/GameFactory-3A" target="_blank" rel="noopener" data-eco-kind-zh="L5 · 应用出口层" data-eco-kind-en="L5 · Application layer" data-eco-title-zh="GameFactory-3A" data-eco-title-en="GameFactory-3A" data-eco-desc-zh="3AGameFactory 根据游戏需求生成图像、3D 模型、动画和音频，并编写适用于 Unreal Engine 5、Unity 或 Godot 的游戏代码。" data-eco-desc-en="3AGameFactory uses a coding agent to turn game requirements into images, 3D models, animations, audio, and game code for Unreal Engine 5, Unity, or Godot." data-eco-tip-zh="点击打开 GameFactory-3A 项目仓库" data-eco-tip-en="Open the GameFactory-3A repository">
+                        <span class="ecosystem-node-logo"><img src="images/projects/gamefactory-3a-logo.png" alt=""></span>
+                        <span class="ecosystem-node-text"><strong>GameFactory-3A</strong><span class="zh">游戏资产与代码生成</span><span class="en">Game asset and code generation</span></span>
                       </a>
                     </div>
                   </article>
